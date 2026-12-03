@@ -68,7 +68,7 @@ It is NOT a SEBI-registered Investment Adviser, Research Analyst or PMS provider
     python3 checks/check_issue.py issues/<date>.json       # automated checks
     python3 render/publish.py issues/<date>.json           # copy deliverables into deliverables/
     python3 render/gmail_draft.py prepare issues/<date>.json   # files for the unsent Gmail draft
-    python3 render/gmail_draft.py verify issues/<date>.json <saved FULL_CONTENT draft>  # numbers, logo, PDF
+    python3 render/gmail_draft.py queries issues/<date>.json   # Gmail searches that check the saved draft
     python3 render/build.py tests/fixture-issue.json      # template smoke test
 
 ## Repository hygiene

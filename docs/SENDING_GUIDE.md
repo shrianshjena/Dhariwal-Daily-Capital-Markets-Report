@@ -5,7 +5,7 @@ GitHub, where the 14 most recent issues are kept):
 
 - `kubeerra-market-brief-<date>-gmail.html`: the email for Gmail, a summary of the issue that
   goes with the PDF attached (D-064). It fills the reading pane up to 1,160 px, with section
-  cards two to a row on a computer and one to a row on a phone, and stays around 55 KB, well
+  cards two to a row on a computer and one to a row on a phone, and stays around 40 KB, well
   under the point where Gmail clips an email (about 102 KB; attachments do not count).
 - `kubeerra-market-brief-<date>-outlook.html`: the email for Outlook, classic, new or on the web:
   the full issue (light masthead and footer, so it stays readable if Outlook drops text colours
@@ -17,9 +17,9 @@ GitHub, where the 14 most recent issues are kept):
 
 The morning run also leaves an unsent Gmail draft with the summary email and the PDF already in
 it (D-043, D-064), addressed to the firm's own address so that clients can be added in Bcc. The
-run checks every number in the draft against the Gmail file, and that the logo and the PDF are
-in place; if the logo could not be attached the draft shows a lettered gold K tile instead,
-never a broken picture.
+run checks with Gmail searches that the draft holds every number of the Gmail file, the
+registration line, the standard warning and the PDF; if the logo could not be attached the
+draft shows a lettered gold K tile instead, never a broken picture.
 
 ## Looking at the email before sending
 
@@ -75,7 +75,7 @@ check report for verification.
 
 - Classic Outlook ignores rounded corners and some letter spacing; the layout holds.
 - Gmail clips an email body above about 102 KB, which would hide the disclosures at the bottom;
-  the check script keeps the Gmail file under 96 KB, and the summary is usually 50 to 60 KB.
+  the check script keeps the Gmail file under 96 KB, and the summary is about 40 KB.
   The attached PDF does not count toward that limit. Outlook does not clip, but Word adds its
   own markup when you paste, so a Gmail reader of an Outlook-sent copy may see "View entire
   message"; the PDF carries the complete issue either way.

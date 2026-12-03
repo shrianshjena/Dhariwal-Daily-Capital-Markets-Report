@@ -156,8 +156,9 @@ first, as "The week", in every format and as a strip on the card.
    should break across lines; the card must end just below its footer, with no empty band, its
    key numbers in full rows (three across, or two across when there are four). The Gmail
    summary must stay under 96 KB (Gmail clips the email body at about 102 KB, which would hide
-   the disclosures; the attached PDF does not count toward that limit); it is usually 50 to
-   60 KB. The check report is written to
+   the disclosures; the attached PDF does not count toward that limit); it is about 40 KB, and
+   the check warns above 50 KB, because the draft agent copies the body into the Gmail tool by
+   hand: shorten text rather than let it grow. The check report is written to
    `deliverables/check-reports/<date>-check-report.md`.
 6. **Independent review.** Give `compliance-reviewer` the rendered `out/<date>/*.txt`, the
    Gmail summary (`-gmail.html`) and the WhatsApp caption. Run `fact-checker` three times in parallel, one per part of the issue
@@ -182,34 +183,24 @@ first, as "The week", in every format and as a strip on the card.
    approves and sends; see `docs/SENDING_GUIDE.md`.
 10. **Gmail draft (D-043, D-064).** After the hand-off:
    - Run `python3 render/gmail_draft.py prepare issues/<date>.json`. It writes
-     `out/<date>/gmail-draft/`: body.html, subject.txt, attachments.json (the logo, inline and
-     first, then the full PDF) and the fallbacks body-nologo.html and attachments-nologo.json.
-   - Call the Gmail `create_draft` tool with: `to` ["dhariwal.securities@kubeerra.com"] (the
-     firm's own address: the tool attaches files only to a draft with a recipient, and Shriansh
-     adds clients in Bcc); `subject` from subject.txt; `htmlBody` exactly the contents of
-     body.html; no plain `body`, `cc` or `bcc`; and `attachments` exactly the list in
-     attachments.json. Each `content` there is a file reference (`sha256:<hex>:<path>`) that the
-     tool fills in from the file itself, so never type or paste base64. body.html shows the logo
-     as `cid:att0`, the first attachment.
-   - Call `get_draft` with the new draft's id and `messageFormat` FULL_CONTENT. The result is
-     large, so the tool saves it to a file and gives you the path; run
-     `python3 render/gmail_draft.py verify issues/<date>.json <that path>`. It checks every
-     number against body.html and that the logo is in place. (Gmail refuses RAW for a draft
-     with attachments, so the old `verify-raw` is retired.) If the result is shown inline
-     instead of saved, write it to `out/<date>/gmail-draft/returned.json` with the Write tool
-     and run verify on that file.
-   - Confirm the PDF: call `list_drafts` with `query` `filename:kubeerra-market-brief-<date>.pdf`;
-     the new draft's id must be in the result.
-   - If the tool rejects the attachments or verify reports LOGO MISSING: delete the draft and
-     create it again with `htmlBody` body-nologo.html (a lettered K tile drawn in HTML) and
-     `attachments` attachments-nologo.json (the PDF alone), then verify again. If the PDF
-     cannot be attached at all, create the draft from body-nologo.html with no attachments and
-     tell Shriansh to attach the PDF before sending.
-   - If verify prints DRAFT OK and the PDF is confirmed, send Shriansh the draft's view link in
-     one line, saying that the PDF is attached and whether the masthead carries the logo or the
-     lettered tile. If the numbers
-     do not match or any step fails, delete the draft with `delete_draft` and tell Shriansh to
-     use the Gmail HTML file and the PDF instead. Never send the draft.
+     `out/<date>/gmail-draft/`: body.html (the summary, about 40 KB), subject.txt,
+     attachments.json (the logo, inline and first, then the full PDF, each a file reference the
+     Gmail tool fills in), the fallbacks body-nologo.html and attachments-nologo.json, and the
+     check queries.
+   - Launch the `gmail-drafter` agent with the issue file path. It starts fresh, so the body fits
+     in its context: from 19 Nov to 3 Dec the runs could not copy the 83 to 95 KB emails into the
+     draft tool near the end of a long session, and the tool takes the body only as typed text.
+     It creates the draft addressed to dhariwal.securities@kubeerra.com (the tool attaches files
+     only to a draft with a recipient; Shriansh adds clients in Bcc) with the summary as the body
+     and the logo and PDF attached, then checks it with the Gmail searches from
+     `python3 render/gmail_draft.py queries issues/<date>.json`: the new draft must match every
+     query, which together require the PDF, the registration line, the standard warning and
+     every number in body.html. It deletes and recreates a draft that fails, once, falls back to
+     the lettered K tile if the logo cannot be attached, and never sends anything.
+   - If it reports DRAFT OK, send Shriansh the draft's view link in one line, saying that the PDF
+     is attached and whether the masthead carries the logo or the lettered tile. If it reports
+     DRAFT DELETED, tell Shriansh to use the Gmail HTML file with the PDF attached instead, as
+     the sending guide says. Never send the draft.
 11. **Record.** Commit `issues/<date>.json`, `data/index-history.csv`, `learn/categories.json`,
     `deliverables/` (additions and deletions: `git add -A deliverables`) and the library update
     to `main` with the author

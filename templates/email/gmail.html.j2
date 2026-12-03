@@ -1,218 +1,156 @@
 {#- Kubeerra Market Brief: Gmail email, a summary sent with the full PDF attached (D-064).
+    Written to be short (about 35 KB), because the morning run types this body into the Gmail
+    draft tool by hand: the 83 to 95 KB emails of 19 Nov to 3 Dec could not be copied reliably.
+    So there is no style block and no class (Gmail removes both when it saves a draft), styles
+    are short and inherited where they can be, and each card is one bordered div.
     Fluid like the Monthly Review email (D-061): the content fills the reading pane up to 1,160 px
-    and stays centred beyond that; section cards sit two to a row on a computer and one to a row on
-    a phone. The layout works from inline styles alone, because pasting into Gmail or editing a
-    draft there drops the style block: cards are 50% wide with a 320 px floor and tiles 33% with a
-    160 px floor, so they wrap on narrow screens, and every table fits a 270 px card. The style
-    block only refines phones where it survives. The masthead logo cell keeps the form
-    render/gmail_draft.py looks for. Links go only to kubeerra.com pages and the firm's email;
-    sources are named, never linked. The registration line, the standard warning and the full
-    disclosures close the email. -#}
+    and stays centred; cards are 50% wide with a 320 px floor and key numbers 33% with a 160 px
+    floor, so they sit two (or three) to a row on a computer and wrap on a phone. The masthead
+    logo cell keeps the form render/gmail_draft.py looks for. Links go only to kubeerra.com pages
+    and the firm's email; sources are named, never linked. The registration line, the standard
+    warning and the full disclosures close the email. -#}
 {%- set C = tokens.color -%}
 {%- set meta = issue.meta -%}
 {%- set INK = C.text.primary -%}{%- set MUTED = C.text.secondary -%}{%- set LINE = C.border.default -%}
 {%- set UP = C.status.up -%}{%- set DN = C.status.down -%}{%- set CO = C.brand.cobalt -%}{%- set NAVY = C.brand.navy -%}
+{%- set BT = "border-top:1px solid " ~ LINE -%}{%- set TR = '<tr style="border-top:1px solid ' ~ LINE ~ '">' -%}
 {%- set today_key = meta.weekday[:3] ~ " " ~ date_short.split(" ")[0] ~ " " ~ date_short.split(" ")[1] -%}
 {%- set today = (issue.get("day_ahead") or [])|selectattr("time", "equalto", today_key)|list -%}
-{%- macro mono(text, color=MUTED) -%}<div style="font-family:Consolas,Menlo,monospace;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:{{ color }};">{{ text }}</div>{%- endmacro -%}
+{%- macro mono(text, color=MUTED) -%}<div style="font-family:Consolas,monospace;font-size:11px;letter-spacing:1px;color:{{ color }}">{{ text|upper }}</div>{%- endmacro -%}
 {%- macro dcol(v) -%}{{ UP if (v or 0) > 0 else (DN if (v or 0) < 0 else MUTED) }}{%- endmacro -%}
+{%- macro chg(v) -%}<b style="color:{{ dcol(v) }}">{{ v|arrow }}&nbsp;{{ v|pct }}</b>{%- endmacro -%}
 {%- macro names(items) -%}{{ items|map(attribute="name")|unique|join(", ") }}{%- endmacro -%}
-{%- macro src(items) -%}{% if items %}<div style="font-size:12px;color:{{ MUTED }};margin-top:8px;">{{ "Sources" if (items|map(attribute="name")|unique|list|length) > 1 else "Source" }}: {{ names(items) }}</div>{% endif %}{%- endmacro -%}
+{%- macro note(text) -%}<div style="font-size:12px;color:{{ MUTED }};margin-top:6px">{{ text }}</div>{%- endmacro -%}
+{%- macro src(items) -%}{% if items %}{{ note(("Sources" if (items|map(attribute="name")|unique|list|length) > 1 else "Source") ~ ": " ~ names(items)) }}{% endif %}{%- endmacro -%}
 {%- macro cardopen(num, label, headline) -%}
-<div class="col" style="display:inline-block;width:50%;min-width:320px;vertical-align:top;font-size:15px;line-height:1.55;text-align:left;">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td class="cw" style="padding:8px;">
-<table bgcolor="#FFFFFF" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid {{ LINE }};border-top:3px solid {{ CO }};background-color:#FFFFFF;"><tr><td class="ci" style="padding:18px 16px 20px;">
+<div style="display:inline-block;width:50%;min-width:320px;vertical-align:top;text-align:left;font-size:14px;line-height:1.5"><div style="margin:8px;padding:16px;border:1px solid {{ LINE }};border-top:3px solid {{ CO }}">
 {{ mono(num ~ " · " ~ label, CO) }}
-<div style="font-size:18px;line-height:1.3;font-weight:700;color:{{ INK }};margin-top:6px;">{{ headline|t }}</div>
+<div style="font-size:17px;line-height:1.3;font-weight:700;margin:4px 0 8px">{{ headline|t }}</div>
 {%- endmacro -%}
-{%- macro cardclose() -%}</td></tr></table></td></tr></table></div>{%- endmacro -%}
-{%- macro hbar(label, v, vmax) -%}
-<tr><td style="font-size:13px;padding:4px 10px 4px 0;">{{ label|replace("Nifty ", "") }}</td><td width="45%" style="padding:4px 0;"><div style="height:10px;background-color:{{ C.chart.track }};"><div style="height:10px;width:{{ ((v|abs) / vmax * 100)|round(1) if vmax else 0 }}%;background-color:{{ UP if v >= 0 else DN }};"></div></div></td><td style="font-size:13px;font-weight:700;padding:4px 0 4px 10px;text-align:right;white-space:nowrap;color:{{ dcol(v) }};">{{ v|pct }}</td></tr>
-{%- endmacro -%}
+{%- macro cardclose() -%}</div></div>{%- endmacro -%}
+{%- macro row(left, val, extra="") -%}{{ TR|safe }}<td style="padding:4px 0">{{ left }}</td><td align="right" style="padding:4px 0 4px 8px;white-space:nowrap"><b>{{ val }}</b>{% if extra %} {{ extra }}{% endif %}</td></tr>{%- endmacro -%}
+{%- macro fchip(f) -%}{% if f|chip %}<b style="color:{{ (f|movement)|mvcolor }}">{{ f|chip }}</b>{% endif %}{%- endmacro -%}
+{%- macro tab() -%}<table width="100%" cellpadding="0" cellspacing="0" style="font-size:14px;border-collapse:collapse">{%- endmacro -%}
 <!DOCTYPE html>
 <html lang="en-IN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="x-apple-disable-message-reformatting">
-<title>{{ pub.name }} · {{ date_short }}</title>
-<style>
-@media screen and (max-width: 760px) {
-  .col { display: block !important; width: 100% !important; min-width: 0 !important; }
-  .kt { width: 50% !important; min-width: 0 !important; }
-  .px { padding-left: 8px !important; padding-right: 8px !important; }
-  .hx { padding-left: 18px !important; padding-right: 18px !important; }
-  .h1 { font-size: 24px !important; }
-  .cw { padding: 8px 0 !important; }
-  .ci { padding: 16px 14px 18px !important; }
-  .kv { font-size: 18px !important; }
-  .dt { width: 96px !important; }
-  .ox { padding: 10px 0 !important; }
-  .ti { padding: 14px !important; }
-}
-@media screen and (max-width: 340px) {
-  .ci { padding: 14px 10px 16px !important; }
-  .ml { font-size: 13px !important; }
-}
-</style>
-</head>
-<body style="margin:0;padding:0;background-color:{{ C.surface.canvas }};">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{{ pub.name }} · {{ date_short }}</title></head>
+<body style="margin:0;padding:0;background-color:{{ C.surface.canvas }}">
 <div style="display:none;font-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all;">{{ meta.preheader }}</div>
-<table bgcolor="{{ C.surface.canvas }}" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:{{ C.surface.canvas }};">
-<tr><td class="ox" align="center" style="padding:20px 8px;">
-<table bgcolor="#FFFFFF" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:1160px;background-color:#FFFFFF;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;color:{{ INK }};">
-
-<tr><td bgcolor="{{ NAVY }}" class="hx" style="background-color:{{ NAVY }};padding:24px 30px 22px;">
-<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+<table width="100%" cellpadding="0" cellspacing="0" bgcolor="{{ C.surface.canvas }}" style="background-color:{{ C.surface.canvas }}"><tr><td align="center" style="padding:16px 6px">
+<table width="100%" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF" style="max-width:1160px;background-color:#FFFFFF;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;color:{{ INK }};font-size:15px;line-height:1.55">
+<tr><td bgcolor="{{ NAVY }}" style="background-color:{{ NAVY }};padding:22px 24px;color:#FFFFFF">
+<table cellpadding="0" cellspacing="0"><tr>
 {% if logo_src %}<td width="48" valign="middle" style="width:48px;"><img src="{{ logo_src }}" width="48" height="48" alt="Kubeerra" style="display:block;width:48px;height:48px;border:0;outline:none;text-decoration:none;font-size:13px;font-weight:700;color:#FFFFFF;"></td>{% elif logo_tile %}<td width="48" height="48" valign="middle" align="center" bgcolor="#0A0A0A" style="width:48px;height:48px;background-color:#0A0A0A;border:2px solid #C9A227;text-align:center;font-family:Georgia,'Times New Roman',serif;font-size:30px;line-height:44px;font-weight:700;color:#D4AF37;">K</td>{% endif %}
-<td style="padding-left:14px;vertical-align:middle;">{{ mono(("Morning snapshot" if edition_name == pub.edition_name or edition_name == "Morning edition" else edition_name.split(" · ")[0]) ~ " · " ~ meta.weekday ~ " " ~ date_short, C.text.inverseSoft) }}<div class="h1" style="font-size:28px;line-height:1.15;font-weight:700;color:#FFFFFF;margin-top:4px;">{{ pub.name }}</div></td>
+<td style="padding-left:14px">{{ mono(("Morning snapshot" if edition_name == pub.edition_name or edition_name == "Morning edition" else edition_name.split(" · ")[0]) ~ " · " ~ meta.weekday ~ " " ~ date_short, C.text.inverseSoft) }}<div style="font-size:26px;line-height:1.15;font-weight:700;color:#FFFFFF">{{ pub.name }}</div></td>
 </tr></table>
-<div style="width:48px;height:3px;background-color:{{ CO }};margin:16px 0 10px;"></div>
-<div style="font-size:21px;line-height:1.35;font-weight:600;color:#FFFFFF;">{{ issue.snapshot.headline|t }}</div>
-<div style="font-size:13px;color:{{ C.text.inverseSoft }};margin-top:6px;">India: {{ meta.india_as_of }} · Global: {{ meta.global_as_of }}</div>
+<div style="width:48px;height:3px;background-color:{{ CO }};margin:14px 0 10px"></div>
+<div style="font-size:20px;line-height:1.35;font-weight:600;color:#FFFFFF">{{ issue.snapshot.headline|t }}</div>
+<div style="font-size:13px;color:{{ C.text.inverseSoft }};margin-top:6px">India: {{ meta.india_as_of }} · Global: {{ meta.global_as_of }}</div>
 </td></tr>
-
-<tr><td bgcolor="{{ C.surface.soft }}" class="hx" style="background-color:{{ C.surface.soft }};padding:12px 30px;">
-<div style="font-size:13px;line-height:1.5;color:{{ MUTED }};"><strong style="color:{{ NAVY }};">This email is the summary; the complete brief, with every section, chart and table, is in the attached PDF.</strong> Flows are provisional exchange figures; sources are named in each section.</div>
+<tr><td bgcolor="{{ C.surface.soft }}" style="background-color:{{ C.surface.soft }};padding:10px 24px;font-size:13px;color:{{ MUTED }}"><b style="color:{{ NAVY }}">This email is the summary; the complete brief, with every section, chart and table, is in the attached PDF.</b> Flows are provisional exchange figures; sources are named in each section.</td></tr>
+<tr><td style="padding:20px 24px 4px">
+<div style="font-size:21px;font-weight:700">At a glance</div>
+<table cellpadding="0" cellspacing="0" style="margin-top:4px">
+{% for item in issue.brief %}<tr><td width="16" valign="top" style="color:{{ CO }};font-size:10px;padding-top:6px">■</td><td style="padding:2px 0 4px">{{ item|t }}</td></tr>
+{% endfor %}</table>
 </td></tr>
-
-<tr><td class="hx" style="padding:24px 30px 6px;">
-<div style="font-size:22px;font-weight:700;">At a glance</div>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:6px;">
-{% for item in issue.brief %}<tr><td width="18" valign="top" style="padding-top:9px;"><div style="width:7px;height:7px;background-color:{{ CO }};"></div></td><td style="font-size:15px;line-height:1.55;padding:3px 0;">{{ item|t }}</td></tr>
-{% endfor %}
-</table>
-</td></tr>
-
-{% if glance %}<tr><td class="px" style="padding:14px 12px 4px;font-size:0;text-align:center;">
-{% for t in glance %}<div class="kt" style="display:inline-block;width:33.33%;min-width:160px;vertical-align:top;font-size:14px;text-align:left;"><div style="margin:0 10px 12px;border-top:1px solid {{ LINE }};padding-top:9px;">{{ mono(t.get("card_label") or t.label) }}{% if t.get("card_sub") %}<div style="font-size:12px;color:{{ MUTED }};">{{ t.card_sub|t }}</div>{% endif %}<div class="kv" style="font-size:20px;font-weight:700;margin-top:3px;white-space:nowrap;">{{ t.value|t }}</div>{% if t.change_pct is not none %}<div style="font-size:13px;font-weight:700;color:{{ dcol(t.change_pct) }};white-space:nowrap;">{{ t.change_pct|arrow }}&nbsp;{{ t.get("change_prefix", "")|nb }}{{ t.change_pct|pct }}</div>{% endif %}</div></div>{% endfor %}
-<div style="font-size:12px;line-height:1.5;color:{{ MUTED }};text-align:left;padding:0 10px 4px;">Index closes for {{ issue.snapshot.as_of|replace("Close, ", "")|replace("close, ", "") }}{% if metals %}; gold is the IBJA {{ metals.session }} rate for {{ metals.date }}{% endif %}{% if glance|selectattr("label", "equalto", "USD/INR")|list %} and USD/INR the rupee's close, with the rupee's change{% endif %}.</div>
+{% if glance %}<tr><td style="padding:12px 14px 4px;font-size:0;text-align:center">
+{% for t in glance %}<div style="display:inline-block;width:33.33%;min-width:160px;vertical-align:top;text-align:left;font-size:14px"><div style="margin:0 10px 10px;{{ BT }};padding-top:8px">{{ mono(t.get("card_label") or t.label) }}{% if t.get("card_sub") %}<div style="font-size:12px;color:{{ MUTED }}">{{ t.card_sub|t }}</div>{% endif %}<div style="font-size:20px;font-weight:700">{{ t.value|t }}</div>{% if t.change_pct is not none %}<b style="font-size:13px;color:{{ dcol(t.change_pct) }}">{{ t.change_pct|arrow }}&nbsp;{{ t.get("change_prefix", "")|nb }}{{ t.change_pct|pct }}</b>{% endif %}</div></div>{% endfor %}
+<div style="font-size:12px;color:{{ MUTED }};text-align:left;padding:0 10px 4px">Index closes for {{ issue.snapshot.as_of|replace("Close, ", "")|replace("close, ", "") }}{% if metals %}; gold is the IBJA {{ metals.session }} rate for {{ metals.date }}{% endif %}{% if glance|selectattr("label", "equalto", "USD/INR")|list %} and USD/INR the rupee's close, with the rupee's change{% endif %}.</div>
 </td></tr>{% endif %}
-
-{% if today %}<tr><td class="hx" style="padding:6px 30px 10px;">
-<table bgcolor="{{ C.brand.paleBlue }}" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:{{ C.brand.paleBlue }};border-left:4px solid {{ CO }};"><tr><td class="ti" style="padding:14px 18px;">
-{{ mono("Today · " ~ today_key, CO) }}
-{% for d in today %}<div style="font-size:16px;line-height:1.5;font-weight:600;color:{{ NAVY }};margin-top:4px;">{{ d.event|t }} <span style="font-size:12px;font-weight:400;color:{{ MUTED }};">{{ names(d|srcs) }}</span></div>{% endfor %}
-</td></tr></table>
-</td></tr>{% endif %}
-
-<tr><td class="px" style="padding:6px 12px 0;font-size:0;text-align:center;">
-
-{%- set SN = issue.snapshot -%}
+{% if today %}<tr><td style="padding:4px 24px 8px"><div style="background-color:{{ C.brand.paleBlue }};border-left:4px solid {{ CO }};padding:12px 16px">{{ mono("Today · " ~ today_key, CO) }}
+{% for d in today %}<div style="font-size:16px;font-weight:600;color:{{ NAVY }};margin-top:4px">{{ d.event|t }} <span style="font-size:12px;font-weight:400;color:{{ MUTED }}">{{ names(d|srcs) }}</span></div>{% endfor %}
+</div></td></tr>{% endif %}
+<tr><td style="padding:4px 10px 0;font-size:0;text-align:center">
+{%- set SN = issue.snapshot %}
 {{ cardopen(S.snapshot.num, S.snapshot.title, "Index closes, " ~ SN.as_of|replace("Close, ", "")|replace("close, ", "")) }}
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:10px;">
-{% for r in SN.indices %}<tr><td style="font-size:14px;padding:5px 0;border-top:1px solid {{ LINE }};">{{ r.name }}</td><td align="right" style="font-size:14px;font-weight:700;padding:5px 0 5px 8px;border-top:1px solid {{ LINE }};white-space:nowrap;">{{ r.close|level }}</td><td align="right" style="font-size:13px;font-weight:700;padding:5px 0 5px 8px;border-top:1px solid {{ LINE }};white-space:nowrap;color:{{ dcol(r.change_pct) }};">{{ r.change_pct|arrow }}&nbsp;{{ r.change_pct|pct }}</td></tr>
-{% endfor %}
-</table>
-{% if SN.get("breadth") %}<div style="font-size:13px;color:{{ MUTED }};margin-top:6px;">NSE breadth: {{ SN.breadth.advances|group }} advanced, {{ SN.breadth.declines|group }} declined</div>{% endif %}
+{{ tab() }}
+{% for r in SN.indices %}{{ row(r.name, r.close|level, chg(r.change_pct)) }}
+{% endfor %}</table>
+{% if SN.get("breadth") %}{{ note("NSE breadth: " ~ (SN.breadth.advances|group) ~ " advanced, " ~ (SN.breadth.declines|group) ~ " declined") }}{% endif %}
 {% if issue.get("movers") %}{%- set MV = issue.movers -%}
-<div style="margin-top:12px;">{{ mono(MV.universe ~ " · top gainers and losers") }}</div>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:4px;">
-{% for i in range([MV.gainers|length, MV.losers|length]|max) %}{% set g = MV.gainers[i] if i < MV.gainers|length else none %}{% set l = MV.losers[i] if i < MV.losers|length else none %}<tr>
-<td width="50%" valign="top" style="font-size:13px;padding:4px 8px 4px 0;border-top:1px solid {{ LINE }};">{% if g %}{{ g.name }} <span style="font-weight:700;white-space:nowrap;color:{{ dcol(g.change_pct) }};">{{ g.change_pct|pct }}</span>{% endif %}</td>
-<td width="50%" valign="top" style="font-size:13px;padding:4px 0 4px 8px;border-top:1px solid {{ LINE }};">{% if l %}{{ l.name }} <span style="font-weight:700;white-space:nowrap;color:{{ dcol(l.change_pct) }};">{{ l.change_pct|pct }}</span>{% endif %}</td></tr>
-{% endfor %}
-</table>
-<div style="font-size:12px;color:{{ MUTED }};margin-top:4px;">Ranked by the day's change; not a recommendation.</div>
+<div style="margin-top:10px">{{ mono(MV.universe ~ " · top gainers and losers") }}</div>
+{{ tab() }}
+{% for i in range([MV.gainers|length, MV.losers|length]|max) %}{% set g = MV.gainers[i] if i < MV.gainers|length else none %}{% set l = MV.losers[i] if i < MV.losers|length else none %}{{ TR|safe }}<td width="50%" valign="top" style="font-size:13px;padding:4px 8px 4px 0">{% if g %}{{ g.name }} <b style="color:{{ dcol(g.change_pct) }}">{{ g.change_pct|pct }}</b>{% endif %}</td><td width="50%" valign="top" style="font-size:13px;padding:4px 0 4px 8px">{% if l %}{{ l.name }} <b style="color:{{ dcol(l.change_pct) }}">{{ l.change_pct|pct }}</b>{% endif %}</td></tr>
+{% endfor %}</table>
+{{ note("Ranked by the day's change; not a recommendation.") }}
 {% endif %}
 {{ src(SN.indices|map("srcs")|sum(start=[]) + ((issue.movers|srcs) if issue.get("movers") else [])) }}
 {{ cardclose() }}
-
-{%- set SC = issue.sectors -%}
+{%- set SC = issue.sectors %}
 {{ cardopen(S.sectors.num, S.sectors.title, SC.headline) }}
-{% if sectors %}<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:10px;">
-{% for s in sectors.top + sectors.bottom %}{{ hbar(s.name, s.change_pct, sectors.max) }}
-{% endfor %}
-</table>{% endif %}
-<div style="font-size:12px;color:{{ MUTED }};margin-top:4px;">The four strongest and four weakest NSE sector indices on the day; the PDF has the full scoreboard.</div>
+{% if sectors %}{{ tab() }}
+{% for s in sectors.top + sectors.bottom %}<tr><td style="font-size:13px;padding:3px 8px 3px 0">{{ s.name|replace("Nifty ", "") }}</td><td width="45%"><div style="height:10px;width:{{ ((s.change_pct|abs) / sectors.max * 100)|round(1) if sectors.max else 0 }}%;background-color:{{ UP if s.change_pct >= 0 else DN }}"></div></td><td align="right" style="font-size:13px;padding-left:8px">{{ chg(s.change_pct) }}</td></tr>
+{% endfor %}</table>{% endif %}
+{{ note("The four strongest and four weakest NSE sector indices on the day; the PDF has the full scoreboard.") }}
 {{ src(SC|srcs) }}
 {{ cardclose() }}
-
-{%- set FL = issue.flows -%}
+{%- set FL = issue.flows %}
 {{ cardopen(S.flows.num, S.flows.title, FL.headline) }}
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:10px;">
-{% for f in FL.tiles %}<tr><td valign="top" style="font-size:14px;padding:6px 0;border-top:1px solid {{ LINE }};">{{ f.label|t }}{% if f.get("provisional") %} <span style="font-size:12px;color:{{ MUTED }};">(provisional)</span>{% endif %}<div style="font-size:12px;line-height:1.45;color:{{ MUTED }};">{{ f.detail|t }}</div></td><td align="right" valign="top" style="font-size:14px;font-weight:700;padding:6px 0 6px 10px;border-top:1px solid {{ LINE }};"><span style="white-space:nowrap;color:{{ f|figcolor }};">{{ f|figure }}</span>{% if f|chip %}<div style="font-size:12px;white-space:nowrap;color:{{ (f|movement)|mvcolor }};">{{ f|chip }}</div>{% endif %}</td></tr>
-{% endfor %}
-</table>
+{{ tab() }}
+{% for f in FL.tiles %}{{ TR|safe }}<td valign="top" style="padding:5px 0">{{ f.label|t }}{% if f.get("provisional") %} <span style="font-size:12px;color:{{ MUTED }}">(provisional)</span>{% endif %}<div style="font-size:12px;line-height:1.45;color:{{ MUTED }}">{{ f.detail|t }}</div></td><td align="right" valign="top" style="padding:5px 0 5px 10px;white-space:nowrap"><b style="color:{{ f|figcolor }}">{{ f|figure }}</b>{% if f|chip %}<div style="font-size:12px;color:{{ (f|movement)|mvcolor }}">{{ f|chip }}</div>{% endif %}</td></tr>
+{% endfor %}</table>
 {{ src(FL.tiles|map("srcs")|sum(start=[])) }}
 {{ cardclose() }}
-
-{%- set OL = issue.get("outlook") -%}
+{%- set OL = issue.get("outlook") %}
 {% if OL and S.get("drivers") %}{{ cardopen(S.drivers.num, S.drivers.title, OL.headline) }}
-{% for dv in OL.drivers %}<div style="margin-top:10px;"><strong>{{ dv.title|t }}.</strong> {{ dv.text|t }}</div>
+{% for dv in OL.drivers %}<div style="margin-top:8px"><b>{{ dv.title|t }}.</b> {{ dv.text|t }}</div>
 {% endfor %}
-<div style="font-size:12px;color:{{ MUTED }};margin-top:8px;">Expectations are those of the named sources, not of Kubeerra.</div>
+{{ note("Expectations are those of the named sources, not of Kubeerra.") }}
 {{ src(OL.drivers|map("srcs")|sum(start=[])) }}
 {{ cardclose() }}{% endif %}
-
-{%- set GL = issue["global"] -%}
+{%- set GL = issue["global"] %}
 {{ cardopen(S.world.num, S.world.title, GL.headline) }}
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:10px;">
-{% for gr in world_groups %}<tr><td colspan="3" style="padding:8px 0 2px;">{{ mono(gr.region ~ ((" · " ~ gr.as_of) if gr.as_of else "")) }}</td></tr>
-{% for row in gr.rows %}{% set x = row.x %}<tr><td style="font-size:14px;padding:4px 0;border-top:1px solid {{ LINE }};">{{ (x.name if row.kind == "index" else x.label)|t }}</td><td align="right" style="font-size:14px;font-weight:700;padding:4px 0 4px 8px;border-top:1px solid {{ LINE }};white-space:nowrap;">{{ x.close|level if row.kind == "index" else x|figure }}</td><td align="right" style="font-size:13px;font-weight:700;padding:4px 0 4px 8px;border-top:1px solid {{ LINE }};white-space:nowrap;color:{{ dcol(x.change_pct) if row.kind == "index" else (x|movement)|mvcolor }};">{% if row.kind == "index" %}{% if x.change_pct is not none %}{{ x.change_pct|arrow }}&nbsp;{{ x.change_pct|pct }}{% endif %}{% else %}{{ x|chip }}{% endif %}</td></tr>
-{% endfor %}{% endfor %}
-</table>
-{% if GL.get("note") %}<div style="font-size:12px;color:{{ MUTED }};margin-top:6px;">{{ GL.note|t }}</div>{% endif %}
+{{ tab() }}
+{% for gr in world_groups %}<tr><td colspan="2" style="padding:6px 0 2px">{{ mono(gr.region ~ ((" · " ~ gr.as_of) if gr.as_of else "")) }}</td></tr>
+{% for rw in gr.rows %}{% set x = rw.x %}{% if rw.kind == "index" %}{{ row(x.name|t, x.close|level, chg(x.change_pct) if x.change_pct is not none else "") }}{% else %}{{ row(x.label|t, x|figure, fchip(x)) }}{% endif %}
+{% endfor %}{% endfor %}</table>
+{% if GL.get("note") %}{{ note(GL.note|t) }}{% endif %}
 {{ src(GL["items"]|map("srcs")|sum(start=[]) + (GL.get("extras") or [])|map("srcs")|sum(start=[]) + (GL.get("note_sources") or [])) }}
 {{ cardclose() }}
-
-{%- set MT = issue.get("metals") -%}
+{%- set MT = issue.get("metals") %}
 {% if MT and metals and S.get("metals") %}{{ cardopen(S.metals.num, S.metals.title, MT.headline) }}
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:10px;">
-<tr><td style="font-size:14px;padding:6px 0;border-top:1px solid {{ LINE }};">Gold 999, IBJA {{ metals.session }}, {{ metals.date|t }}<div style="font-size:12px;color:{{ MUTED }};">Per 10 g</div></td><td align="right" style="font-size:14px;font-weight:700;padding:6px 0 6px 10px;border-top:1px solid {{ LINE }};white-space:nowrap;">₹{{ metals.gold|group }}{% if metals.gold_pct is not none %}<div style="font-size:12px;color:{{ dcol(metals.gold_pct) }};">{{ metals.gold_pct|arrow }}&nbsp;{{ metals.gold_pct|pct }}</div>{% endif %}</td></tr>
-<tr><td style="font-size:14px;padding:6px 0;border-top:1px solid {{ LINE }};">Silver 999, IBJA {{ metals.session }}, {{ metals.date|t }}<div style="font-size:12px;color:{{ MUTED }};">Per kg</div></td><td align="right" style="font-size:14px;font-weight:700;padding:6px 0 6px 10px;border-top:1px solid {{ LINE }};white-space:nowrap;">₹{{ metals.silver|group }}{% if metals.silver_pct is not none %}<div style="font-size:12px;color:{{ dcol(metals.silver_pct) }};">{{ metals.silver_pct|arrow }}&nbsp;{{ metals.silver_pct|pct }}</div>{% endif %}</td></tr>
-{% for f in MT.get("international", []) %}<tr><td style="font-size:14px;padding:6px 0;border-top:1px solid {{ LINE }};">{{ f.label|t }}</td><td align="right" style="font-size:14px;font-weight:700;padding:6px 0 6px 10px;border-top:1px solid {{ LINE }};white-space:nowrap;">{{ f|figure }}{% if f|chip %}<div style="font-size:12px;color:{{ (f|movement)|mvcolor }};">{{ f|chip }}</div>{% endif %}</td></tr>
-{% endfor %}
-</table>
+{{ tab() }}
+{{ row(("Gold 999, IBJA " ~ metals.session ~ ", " ~ metals.date ~ ", per 10 g")|t, "₹" ~ (metals.gold|group), chg(metals.gold_pct) if metals.gold_pct is not none else "") }}
+{{ row(("Silver 999, IBJA " ~ metals.session ~ ", " ~ metals.date ~ ", per kg")|t, "₹" ~ (metals.silver|group), chg(metals.silver_pct) if metals.silver_pct is not none else "") }}
+{% for f in MT.get("international", []) %}{{ row(f.label|t, f|figure, fchip(f)) }}
+{% endfor %}</table>
 {{ src((MT.ibja|srcs) + (MT.get("international") or [])|map("srcs")|sum(start=[])) }}
 {{ cardclose() }}{% endif %}
-
-{%- set MF = issue.mf -%}
+{%- set MF = issue.mf %}
 {{ cardopen(S.mf.num, S.mf.title, MF.headline) }}
-{% if MF.get("period") %}<div style="margin-top:10px;">{{ mono("Industry data · " ~ MF.period) }}</div>{% endif %}
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:4px;">
-{% for f in MF.get("stats", [])[:4] %}<tr><td valign="top" style="font-size:14px;padding:6px 0;border-top:1px solid {{ LINE }};">{{ f.label|t }}<div style="font-size:12px;line-height:1.45;color:{{ MUTED }};">{{ f.detail|t }}</div></td><td align="right" valign="top" style="font-size:14px;font-weight:700;padding:6px 0 6px 10px;border-top:1px solid {{ LINE }};"><span style="white-space:nowrap;color:{{ f|figcolor }};">{{ f|figure }}</span>{% if f|chip %}<div style="font-size:12px;white-space:nowrap;color:{{ (f|movement)|mvcolor }};">{{ f|chip }}</div>{% endif %}</td></tr>
-{% endfor %}
-</table>
-<div style="font-size:12px;color:{{ MUTED }};margin-top:6px;">Industry figures are reported facts, not a recommendation of any category or scheme; the PDF has the full corner.</div>
+{% if MF.get("period") %}{{ mono("Industry data · " ~ MF.period) }}{% endif %}
+{{ tab() }}
+{% for f in MF.get("stats", [])[:4] %}{{ TR|safe }}<td valign="top" style="padding:5px 0">{{ f.label|t }}<div style="font-size:12px;line-height:1.45;color:{{ MUTED }}">{{ f.detail|t }}</div></td><td align="right" valign="top" style="padding:5px 0 5px 10px;white-space:nowrap"><b style="color:{{ f|figcolor }}">{{ f|figure }}</b>{% if f|chip %}<div style="font-size:12px;color:{{ (f|movement)|mvcolor }}">{{ f|chip }}</div>{% endif %}</td></tr>
+{% endfor %}</table>
+{{ note("Industry figures are reported facts, not a recommendation of any category or scheme; the PDF has the full corner.") }}
 {{ src(MF.get("stats", [])[:4]|map("srcs")|sum(start=[])) }}
 {{ cardclose() }}
-
 {{ cardopen(S.dayahead.num, S.dayahead.title, issue.get("day_ahead_title") or ("On the calendar for " ~ meta.weekday ~ " " ~ date_short)) }}
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:10px;">
-{% for d in issue.day_ahead %}<tr><td class="dt" width="104" valign="top" style="font-family:Consolas,Menlo,monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;padding:7px 10px 7px 0;border-top:1px solid {{ LINE }};color:{{ CO if d.time == today_key else MUTED }};{% if d.time == today_key %}font-weight:700;{% endif %}">{{ d.time }}</td><td style="font-size:14px;line-height:1.5;padding:6px 0;border-top:1px solid {{ LINE }};">{{ d.event|t }}</td></tr>
-{% endfor %}
-</table>
+{{ tab() }}
+{% for d in issue.day_ahead %}{{ TR|safe }}<td width="92" valign="top" style="padding:6px 8px 6px 0;font-family:Consolas,monospace;font-size:11px;color:{{ CO if d.time == today_key else MUTED }}">{{ d.time|upper }}</td><td style="padding:5px 0">{{ d.event|t }}</td></tr>
+{% endfor %}</table>
 {{ src(issue.day_ahead|map("srcs")|sum(start=[])) }}
 {{ cardclose() }}
-
 </td></tr>
-
-<tr><td class="hx" style="padding:14px 30px 6px;">
-{%- set more = [] -%}{%- for k in ("week", "technicals", "cues", "events", "us", "gevents", "results", "bigmovers", "actions", "ipos", "stories", "learn") -%}{%- if S.get(k) %}{% set _ = more.append(S[k]) %}{% endif -%}{%- endfor %}
-<div style="font-size:14px;line-height:1.55;color:{{ MUTED }};"><strong style="color:{{ INK }};">Also in the attached PDF:</strong> {% for x in more %}{{ x.num }}&nbsp;{{ x.title|nb }}{% if not loop.last %} · {% endif %}{% endfor %}{{ "; and " if more else "" }}the full list of sources.</div>
+{%- set more = [] -%}{%- for k in ("week", "technicals", "cues", "events", "us", "gevents", "results", "bigmovers", "actions", "ipos", "stories", "learn") -%}{%- if S.get(k) %}{% set _ = more.append(S[k].num ~ " " ~ S[k].title) %}{% endif -%}{%- endfor %}
+<tr><td style="padding:12px 24px 4px;font-size:14px;color:{{ MUTED }}"><b style="color:{{ INK }}">Also in the attached PDF:</b> {{ more|join(" · ") }}{{ "; and " if more else "" }}the full list of sources.</td></tr>
+<tr><td style="padding:12px 24px 22px"><div style="background-color:{{ C.brand.paleBlue }};border-left:4px solid {{ CO }};padding:14px 16px">
+<div style="font-size:17px;font-weight:700;color:{{ NAVY }}">{{ pub.talk.title }}</div>
+<div style="margin-top:6px">{{ pub.talk.text }}</div>
+<div style="font-size:14px;margin-top:8px">{% for k in pub.talk.links %}<a href="{{ kb[k].url }}" style="color:{{ CO }}">{{ kb[k].name }}</a> · {% endfor %}<a href="mailto:{{ pub.contacts.email }}" style="color:{{ CO }}">{{ pub.contacts.email }}</a></div>
+</div></td></tr>
+<tr><td bgcolor="{{ NAVY }}" style="background-color:{{ NAVY }};padding:24px;color:{{ C.text.inverseSoft }};font-size:12px;line-height:1.5">
+<div style="font-size:19px;font-weight:700;color:#FFFFFF">Important disclosures</div>
+{% for d in pub.disclosures %}<div style="margin-top:10px">{{ mono(d.title, "#FFFFFF") }}{% for ptxt in d.paras %}<div style="margin-top:3px">{{ ptxt }}</div>{% endfor %}</div>
+{% endfor %}
+<div style="margin-top:12px;line-height:1.6">Phone {{ pub.contacts.phone|t }} · WhatsApp {{ pub.contacts.whatsapp|t }} · <a href="mailto:{{ pub.contacts.email }}" style="color:{{ C.text.inverseLink }}">{{ pub.contacts.email }}</a> · {{ pub.contacts.hours }}<br>{{ pub.contacts.address }}</div>
+<div style="margin-top:8px">{% for l in pub.links %}<a href="{{ l.url }}" style="color:{{ C.text.inverseLink }}">{{ l.label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</div>
+<div style="margin-top:8px">{{ pub.unsubscribe }} <a href="mailto:{{ pub.contacts.email }}?subject=Unsubscribe" style="color:{{ C.text.inverseLink }}">{{ pub.contacts.email }}</a>.</div>
+<div style="font-size:16px;line-height:1.4;font-weight:600;color:#FFFFFF;margin-top:16px;padding-top:12px;border-top:1px solid {{ C.border.inverse }}">{{ pub.publisher }}<br>{{ pub.registration.tagline }} · {{ pub.registration.arn }} · EUIN {{ pub.registration.euin }}</div>
+<div style="font-size:16px;line-height:1.4;font-weight:700;color:#FFFFFF;margin-top:10px">{{ pub.standard_warning }}</div>
 </td></tr>
-
-<tr><td class="hx" style="padding:14px 30px 24px;">
-<table bgcolor="{{ C.brand.paleBlue }}" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:{{ C.brand.paleBlue }};border-left:4px solid {{ CO }};"><tr><td class="ti" style="padding:16px 18px;">
-<div style="font-size:18px;font-weight:700;color:{{ NAVY }};">{{ pub.talk.title }}</div>
-<div style="font-size:15px;line-height:1.55;margin-top:6px;">{{ pub.talk.text }}</div>
-<div class="ml" style="font-size:14px;margin-top:8px;">{% for k in pub.talk.links %}<a href="{{ kb[k].url }}" style="color:{{ CO }};">{{ kb[k].name }}</a> · {% endfor %}<a href="mailto:{{ pub.contacts.email }}" style="color:{{ CO }};">{{ pub.contacts.email }}</a></div>
+</table>
 </td></tr></table>
-</td></tr>
-
-<tr><td bgcolor="{{ NAVY }}" class="hx" style="background-color:{{ NAVY }};padding:26px 30px 28px;color:{{ C.text.inverseSoft }};">
-<div style="font-size:20px;font-weight:700;color:#FFFFFF;">Important disclosures</div>
-{% for d in pub.disclosures %}<div style="margin-top:10px;"><span style="font-family:Consolas,Menlo,monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#FFFFFF;">{{ d.title }}</span>{% for ptxt in d.paras %}<div style="font-size:12px;line-height:1.5;margin-top:3px;">{{ ptxt }}</div>{% endfor %}</div>{% endfor %}
-<div style="font-size:12px;line-height:1.6;margin-top:12px;">Phone {{ pub.contacts.phone|t }} · WhatsApp {{ pub.contacts.whatsapp|t }} · <a href="mailto:{{ pub.contacts.email }}" style="color:{{ C.text.inverseLink }};">{{ pub.contacts.email }}</a> · {{ pub.contacts.hours }}<br>{{ pub.contacts.address }}</div>
-<div style="font-size:12px;margin-top:8px;">{% for l in pub.links %}<a href="{{ l.url }}" style="color:{{ C.text.inverseLink }};">{{ l.label|nb }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</div>
-<div style="font-size:12px;margin-top:8px;">{{ pub.unsubscribe }} <a href="mailto:{{ pub.contacts.email }}?subject=Unsubscribe" style="color:{{ C.text.inverseLink }};">{{ pub.contacts.email }}</a>.</div>
-<div style="font-size:16px;line-height:1.4;font-weight:600;color:#FFFFFF;margin-top:16px;padding-top:12px;border-top:1px solid {{ C.border.inverse }};">{{ pub.publisher }}<br>{{ pub.registration.tagline }} · {{ pub.registration.arn }} · EUIN {{ pub.registration.euin }}</div>
-<div style="font-size:16px;line-height:1.4;font-weight:700;color:#FFFFFF;margin-top:10px;">{{ pub.standard_warning }}</div>
-</td></tr>
-
-</table>
-</td></tr>
-</table>
 </body>
 </html>

@@ -2,6 +2,7 @@
 """Prepare the morning Gmail draft (D-043, D-064) and check it once Gmail has saved it.
 
     python3 render/gmail_draft.py prepare issues/2026-12-04.json
+    python3 render/gmail_draft.py queries issues/2026-12-04.json
     python3 render/gmail_draft.py verify issues/2026-12-04.json <saved get_draft FULL_CONTENT result>
 
 prepare writes out/<date>/gmail-draft/:
@@ -16,10 +17,13 @@ prepare writes out/<date>/gmail-draft/:
     attachments-nologo.json   the PDF alone, for body-nologo.html
     subject.txt, expected-numbers.txt
 
-verify reads the draft as Gmail saved it (get_draft with FULL_CONTENT; the tool saves a large result
-to a file) and checks that every number matches body.html and that the logo is in place. get_draft
-does not list a draft's attachments, so the PDF is confirmed with list_drafts and the query
-filename:kubeerra-market-brief-<date>.pdf, which must return the new draft (tested 4 Dec 2026).
+queries prints Gmail search queries (also saved as queries.txt) that check the saved draft without
+reading it back: run list_drafts with each; the new draft's id must be in every result. Together
+they require the PDF attachment, the registration line, the standard warning and every number in
+body.html (tested 4 Dec 2026).
+
+verify is the fuller check for when get_draft FULL_CONTENT is saved to a file by the tool (a large
+result): every number with its count, and the logo. get_draft does not list a draft's attachments.
 Gmail refuses the RAW format for drafts with attachments, so the old verify-raw check (which
 compared the logo byte for byte) no longer applies: with file references the logo cannot be
 miscopied. Any failure means the draft is deleted; the HTML files stay the source of truth.
@@ -125,6 +129,37 @@ def prepare(issue_path):
           f"{sum(expected.values())} numbers")
 
 
+# A number as Gmail's search sees it: digits with their commas and decimals, not glued to letters
+# ("68th", "24K" and "Q2" are left out, since Gmail indexes them as words, and so are clock times)
+SEARCH_NUMBER = re.compile(r"(?<![\w.,:])\d(?:[\d,]*\d)?(?:\.\d+)?(?![\w:])")   # not times such as 7:00
+REQUIRED_PHRASES = ("AMFI-registered Mutual Fund Distributor", "read all scheme related documents carefully")
+
+
+def queries(issue_path, per_query=24):
+    """Gmail search queries that find the new draft only if it holds every number of body.html,
+    the registration line, the standard warning and the attached PDF. The run checks the draft
+    with these instead of reading it back: a body typed into the draft tool cannot be read back
+    and compared without typing it out again (tested 4 Dec 2026: quoted numbers such as
+    "25,670.00" and "1,23,996" match exactly, and a number not in the draft matches nothing)."""
+    issue = json.loads(Path(issue_path).read_text(encoding="utf-8"))
+    date = issue["meta"].get("edition_id") or issue["meta"]["date"]
+    folder = ROOT / "out" / date / "gmail-draft"
+    text = visible_text((folder / "body.html").read_text(encoding="utf-8"))
+    seen, nums = set(), []
+    for n in SEARCH_NUMBER.findall(text):
+        if len(n.replace(",", "").replace(".", "")) >= 2 and n not in seen:
+            seen.add(n)
+            nums.append(n)
+    terms = [f'filename:kubeerra-market-brief-{date}.pdf'] + [f'"{p}"' for p in REQUIRED_PHRASES]
+    terms += [f'"{n}"' for n in nums]
+    lines = [" ".join(terms[i:i + per_query]) for i in range(0, len(terms), per_query)]
+    (folder / "queries.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    for line in lines:
+        print(line)
+    print(f"# {len(lines)} queries, {len(nums)} numbers: run list_drafts with each; "
+          f"the new draft's id must be in every result", file=sys.stderr)
+
+
 def draft_parts(text):
     """The HTML body and attachment names from a saved get_draft result: JSON (a draft holding a
     message, or the message itself), or the HTML on its own."""
@@ -206,6 +241,8 @@ if __name__ == "__main__":
     elif len(sys.argv) >= 4 and sys.argv[1] == "verify-raw":
         sys.exit("verify-raw is retired (Gmail refuses RAW for drafts with attachments): "
                  "save get_draft FULL_CONTENT and run verify")
+    elif len(sys.argv) >= 3 and sys.argv[1] == "queries":
+        queries(sys.argv[2])
     elif len(sys.argv) >= 4 and sys.argv[1] == "verify":
         verify(sys.argv[2], sys.argv[3])
     else:

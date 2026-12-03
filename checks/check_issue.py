@@ -54,6 +54,7 @@ SOURCE_WARN = {"indianopinion.org": "AI-written summary of other outlets, not wi
 LINK_OK = re.compile(r"^(https://(www\.)?kubeerra\.com(/|$)|mailto:dhariwal\.securities@kubeerra\.com|#[A-Za-z0-9_-]+$)")
 EMAIL_FAIL_BYTES = 102_000      # Gmail clips the Gmail version above about 102 KB
 EMAIL_WARN_BYTES = 96_000
+DRAFT_WARN_BYTES = 50_000       # the Gmail summary is typed into the draft tool by hand (D-064)
 OUTLOOK_WARN_BYTES = 150_000    # Outlook does not clip; a Gmail reader of an Outlook-sent copy might
 PDF_PAGES_OK = (7, 14)          # D-055: the issue runs beyond six pages; 16 is the hard limit
 
@@ -208,8 +209,12 @@ def main():
         fails.append(f"Gmail email HTML is {size:,} bytes; Gmail clips above about 102 KB and would hide the disclosures")
     elif size > EMAIL_WARN_BYTES:
         warns.append(f"Gmail email HTML is {size:,} bytes; budget is under {EMAIL_WARN_BYTES // 1000} KB")
+    elif size > DRAFT_WARN_BYTES:
+        warns.append(f"Gmail email HTML is {size:,} bytes; above {DRAFT_WARN_BYTES // 1000} KB the draft agent may not "
+                     "copy it reliably into the Gmail draft tool: shorten the text")
     else:
-        passes.append(f"Gmail email HTML size {size:,} bytes (budget under {EMAIL_WARN_BYTES // 1000} KB)")
+        passes.append(f"Gmail email HTML size {size:,} bytes (under {DRAFT_WARN_BYTES // 1000} KB, so the draft "
+                      f"agent can copy it; Gmail clips above about 102 KB)")
     size = len(emails["outlook"][0].encode("utf-8"))
     if size > OUTLOOK_WARN_BYTES:
         warns.append(f"Outlook email HTML is {size:,} bytes; above {OUTLOOK_WARN_BYTES // 1000} KB a Gmail reader of the sent copy may see it clipped")
