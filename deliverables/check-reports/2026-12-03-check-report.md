@@ -10,8 +10,8 @@ Suggested subject: Kubeerra Market Brief · Thu 3 Dec: NIFTY 50 falls 0.86% to 2
 - PASS: ARN present in both emails, text and PDF
 - PASS: standard warning (exact) present in both emails, text and PDF
 - PASS: not an Investment Adviser present in both emails, text and PDF
-- PASS: Gmail email HTML size 94,219 bytes (budget under 96 KB)
-- PASS: Outlook email HTML size 144,448 bytes
+- PASS: Gmail email HTML size 94,225 bytes (budget under 96 KB)
+- PASS: Outlook email HTML size 144,454 bytes
 - PASS: Outlook email: all text on light backgrounds (readable if Outlook drops colours)
 - PASS: All 85 links in the emails and PDF go to kubeerra.com or the firm's email address
 - PASS: Sources list covers all 56 URLs used
@@ -19,7 +19,7 @@ Suggested subject: Kubeerra Market Brief · Thu 3 Dec: NIFTY 50 falls 0.86% to 2
 - PASS: WhatsApp caption opens with the registered name and ARN
 - PASS: WhatsApp caption carries the standard warning and only kubeerra.com links
 - PASS: Client edition: no internal labels; registration at the bottom
-- PASS: PDF text is selectable (28,397 characters)
+- PASS: PDF text is selectable (28,403 characters)
 - PASS: PDF length 12 pages
 - PASS: All PDF fonts embedded
 

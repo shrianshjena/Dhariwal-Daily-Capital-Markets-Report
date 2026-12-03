@@ -29,7 +29,7 @@ deliverables were rebuilt and checked afterwards.
 | 14 | Direct plan definition too narrow | "Bought without a distributor, for example on the fund house's website"; glossary adds Growth option, annualised return and hawkish |
 | 15 | Chart note mentioned the daily brief's internal store | Reworded |
 | 16 | A guide's address uses suitability wording | SIP or lump sum guide removed from the guides row |
-| To confirm | Whether the Grievance Redressal Officer named in config/publication.json is current | Raised with the owner; not changed here |
+| To confirm | Whether the Grievance Redressal Officer named in config/publication.json is current | Owner, 3 Dec: the officer has left. The name is removed and the grievance and WhatsApp number is now +91 77383 03185 (D-062); PDF and email re-rendered |
 
 The reviewer's accuracy notes were also applied: debt inflows "led by" liquid and overnight funds
 (the two exceeded the debt total), small cap inflow ₹6,408 crore in text and chart, chart titled
@@ -72,9 +72,11 @@ Growth option.
 
 ## Figures to confirm before sending
 
-- IBJA 999 closing rates: gold ₹1,40,054 (30 Oct) and ₹1,25,131 (30 Nov) per 10 g; silver
-  ₹1,81,344 and ₹1,52,369 per kg. They match data/ibja-rates.csv; ibjarates.com needed an
-  approval the reviewers could not get.
+- IBJA 999 closing rates: the 30 Nov PM rates (gold ₹1,25,131 per 10 g, silver ₹1,52,369 per kg)
+  were confirmed on ibjarates.com on the evening of 3 Dec, once the owner approved the site.
+  The page no longer shows 30 Oct; those rates (₹1,40,054 and ₹1,81,344) are the ones the daily
+  run stored from IBJA at the time (data/ibja-rates.csv).
+- The gross inflow and outflow figures were confirmed again by opening AMFI's October report.
 - The Fed odds of about 91.5% (Kitco, 2 Dec) move daily; Kitco's 30 Nov report gave 96.4%.
 
 ## Checks after the changes
