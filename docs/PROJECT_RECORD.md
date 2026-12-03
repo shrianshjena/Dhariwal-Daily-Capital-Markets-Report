@@ -242,6 +242,8 @@ kubeerra-market-brief/
   schema/issue.schema.json         the shape every issue file must match
   issues/<date>.json               one data file per issue (dry run 001 onward)
   issues/monthly/<YYYY-MM>.json    one data file per Monthly Review (D-061)
+  data/index-history.csv           NSE index closes kept between runs (D-048, D-060)
+  data/ibja-rates.csv              IBJA gold and silver rates kept between runs (D-060)
   data/monthly/                    category averages worked out from AMFI's NAV history
   deliverables/                    each issue's files for collaborators: pdf, gmail, outlook,
                                    whatsapp, text (14 most recent issues), check-reports, reviews;
@@ -252,6 +254,7 @@ kubeerra-market-brief/
   templates/monthly/               Monthly Review PDF, Gmail email, WhatsApp card and message
   render/build.py, render/fmt.py   renderer and Indian number formatting
   render/fill_sources.py           rebuilds an issue's sources list
+  render/technicals.py             NSE index history and the technical snapshot (D-048, D-060)
   render/publish.py                copies deliverables into deliverables/ and prunes old ones
   render/gmail_draft.py            prepares the morning Gmail draft (summary, logo and PDF attachments) and verifies it
   render/monthly.py                renders the Monthly Review and runs its checks
@@ -259,6 +262,7 @@ kubeerra-market-brief/
   .claude/settings.json            allows web fetching and search for the unattended run
   checks/check_issue.py            style, disclosure, size, link and PDF checks
   learn/library.json               learning library, L-001 onward
+  learn/categories.json            fund category explainers, one per issue in turn
   hosting/                         static folder for Vercel (email logo)
   assets/logo/, assets/fonts/      logo sizes; Hanken Grotesk, JetBrains Mono
   tests/fixture-issue.json         synthetic issue for template smoke tests
