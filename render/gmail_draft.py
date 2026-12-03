@@ -1,25 +1,30 @@
 #!/usr/bin/env python3
-"""Prepare the morning Gmail draft (D-043) and check it once Gmail has saved it.
+"""Prepare the morning Gmail draft (D-043, D-064) and check it once Gmail has saved it.
 
-    python3 render/gmail_draft.py prepare issues/2026-11-04.json
-    python3 render/gmail_draft.py verify-raw issues/2026-11-04.json <saved get_draft RAW result>
-    python3 render/gmail_draft.py verify issues/2026-11-04.json out/2026-11-04/gmail-draft/returned.txt
+    python3 render/gmail_draft.py prepare issues/2026-12-04.json
+    python3 render/gmail_draft.py verify issues/2026-12-04.json <saved get_draft FULL_CONTENT result>
 
-prepare writes out/<date>/gmail-draft/: body.html (the Gmail email with the logo pointing at the
-first inline attachment, cid:att0, because Gmail drafts drop images hosted elsewhere), logo.b64 (a
-small logo for that attachment, in 76-character lines to be joined without breaks), body-nologo.html
-(the fallback if Gmail rejects the attachment), subject.txt and expected-numbers.txt.
+prepare writes out/<date>/gmail-draft/:
+    body.html          the Gmail summary email, its logo pointing at the first attachment (cid:att0),
+                       because Gmail drafts drop images hosted elsewhere
+    body-nologo.html   the fallback: a lettered K tile drawn in HTML instead of the logo image
+    logo.png           the 48 px logo for that inline attachment
+    attachments.json   the create_draft attachments: the logo (inline, first) and the full PDF.
+                       Each content field is a file reference, sha256:<hex>:<absolute path>, which
+                       the Gmail tool fills in from the file itself, so nothing is copied by hand
+                       (on 4 Nov 2026 two miscopied characters left a corrupt logo in the email)
+    attachments-nologo.json   the PDF alone, for body-nologo.html
+    subject.txt, expected-numbers.txt
 
-verify-raw reads the draft as Gmail stored it (get_draft with RAW; the tool saves a large result to
-a file) and checks two things: the inline logo is byte-for-byte the logo in logo.b64 (on 4 Nov 2026
-two miscopied characters left a corrupt image in the email), and every number matches body.html.
-verify does the number check alone on the text from get_draft PLAIN_TEXT.
-Any failure means the draft is deleted; the HTML files stay the source of truth.
+verify reads the draft as Gmail saved it (get_draft with FULL_CONTENT; the tool saves a large result
+to a file) and checks that every number matches body.html and that the logo is in place. get_draft
+does not list a draft's attachments, so the PDF is confirmed with list_drafts and the query
+filename:kubeerra-market-brief-<date>.pdf, which must return the new draft (tested 4 Dec 2026).
+Gmail refuses the RAW format for drafts with attachments, so the old verify-raw check (which
+compared the logo byte for byte) no longer applies: with file references the logo cannot be
+miscopied. Any failure means the draft is deleted; the HTML files stay the source of truth.
 """
-import base64
-import email
 import hashlib
-import io
 import json
 import re
 import sys
@@ -90,91 +95,100 @@ def prepare(issue_path):
 
     from PIL import Image
     pub = json.loads((ROOT / "config" / "publication.json").read_text(encoding="utf-8"))
-    # 48 px and 16 colours keeps the encoded logo near 1,200 characters, short enough to copy
-    # into the tool call reliably (a 4,600-character version failed on 3 Nov 2026)
+    # 48 px and 16 colours on the navy masthead colour: about 1 KB, sharp at the size shown
     logo = Image.open(ROOT / pub["assets"]["logo_email_local"]).convert("RGBA").resize((48, 48), Image.LANCZOS)
     flat = Image.new("RGB", logo.size, (11, 31, 51))  # navy, the Gmail masthead colour
     flat.paste(logo, mask=logo.split()[3])
-    buf = io.BytesIO()
-    flat.quantize(colors=16).save(buf, format="PNG", optimize=True)
-    b64 = base64.b64encode(buf.getvalue()).decode()
-    (folder / "logo.sha256").write_text(hashlib.sha256(buf.getvalue()).hexdigest() + "\n", encoding="ascii")
-    # 76-character lines so the file reads whole; join the lines (no breaks) for the attachment
-    (folder / "logo.b64").write_text("\n".join(b64[i:i + 76] for i in range(0, len(b64), 76)) + "\n",
-                                     encoding="ascii")
+    flat.quantize(colors=16).save(folder / "logo.png", format="PNG", optimize=True)
+    for stale in ("logo.b64", "logo.sha256"):   # the hand-copied logo before file references
+        (folder / stale).unlink(missing_ok=True)
+
+    pdf = out / f"kubeerra-market-brief-{date}.pdf"
+    if not pdf.exists():
+        sys.exit(f"missing {pdf.relative_to(ROOT)}: run render/build.py first")
+    def ref(path):
+        return f"sha256:{hashlib.sha256(path.read_bytes()).hexdigest()}:{path.resolve().as_posix()}"
+    logo_att = {"filename": "kubeerra-logo.png", "mimeType": "image/png", "inline": True,
+                "content": ref(folder / "logo.png")}
+    pdf_att = {"filename": pdf.name, "mimeType": "application/pdf", "content": ref(pdf)}
+    # the logo must stay first: body.html shows it as cid:att0 (zero-based position, all attachments)
+    (folder / "attachments.json").write_text(json.dumps([logo_att, pdf_att], indent=2) + "\n", encoding="utf-8")
+    (folder / "attachments-nologo.json").write_text(json.dumps([pdf_att], indent=2) + "\n", encoding="utf-8")
 
     subject = issue["meta"].get("subject") or f"Kubeerra Market Brief · {issue['meta']['weekday']} {date}"
     (folder / "subject.txt").write_text(subject + "\n", encoding="utf-8")
     expected = numbers(visible_text(html))
     (folder / "expected-numbers.txt").write_text(
         "\n".join(f"{k} x{v}" for k, v in sorted(expected.items())) + "\n", encoding="utf-8")
-    print(f"prepared {folder.relative_to(ROOT)}: body.html {len(html):,} bytes, "
-          f"logo.b64 {(folder / 'logo.b64').stat().st_size:,} characters, {sum(expected.values())} numbers")
+    print(f"prepared {folder.relative_to(ROOT)}: body.html {len(html.encode('utf-8')):,} bytes "
+          f"(Gmail clips above about 102 KB), PDF {pdf.stat().st_size:,} bytes attached by file reference, "
+          f"{sum(expected.values())} numbers")
+
+
+def draft_parts(text):
+    """The HTML body and attachment names from a saved get_draft result: JSON (a draft holding a
+    message, or the message itself), or the HTML on its own."""
+    names = []
+    try:
+        data = json.loads(text)
+    except ValueError:
+        return text, None
+    found = {"html": None}
+    def walk(node):
+        if isinstance(node, dict):
+            for k, v in node.items():
+                if k in ("htmlBody", "html_body") and isinstance(v, str) and found["html"] is None:
+                    found["html"] = v
+                elif k in ("filename", "fileName", "name") and isinstance(v, str) and "." in v:
+                    names.append(v)
+                walk(v)
+        elif isinstance(node, list):
+            for v in node:
+                walk(v)
+        elif isinstance(node, str) and node.lstrip().startswith("{") and "htmlBody" in node:
+            try:   # a saved tool result can wrap the draft's JSON in a text field
+                walk(json.loads(node))
+            except ValueError:
+                pass
+    walk(data)
+    return found["html"], names
 
 
 def verify(issue_path, returned_path):
     issue = json.loads(Path(issue_path).read_text(encoding="utf-8"))
-    folder = ROOT / "out" / (issue["meta"].get("edition_id") or issue["meta"]["date"]) / "gmail-draft"
+    date = issue["meta"].get("edition_id") or issue["meta"]["date"]
+    folder = ROOT / "out" / date / "gmail-draft"
     expected = numbers(visible_text((folder / "body.html").read_text(encoding="utf-8")))
     returned = Path(returned_path).read_text(encoding="utf-8")
-    # get_draft returns Gmail's own HTML when the draft has no plain-text part: read its text
-    got = numbers(visible_text(returned) if re.search(r"<(td|p|table)\b", returned) else returned)
-    missing, extra = expected - got, got - expected
-    if missing or extra:
-        print("DRAFT MISMATCH: delete the draft and say so in the hand-off")
-        for k, v in sorted(missing.items()):
-            print(f"  missing from draft: {k} (x{v})")
-        for k, v in sorted(extra.items()):
-            print(f"  extra in draft:     {k} (x{v})")
-        sys.exit(1)
-    print(f"DRAFT OK: all {sum(expected.values())} numbers match the Gmail email")
-
-
-def raw_message(path):
-    """The draft's MIME message from a saved get_draft RAW result: JSON holding a base64url
-    'raw' field (possibly nested under 'message'), or the raw .eml text itself."""
-    text = Path(path).read_text(encoding="utf-8", errors="replace").strip()
-    if text.startswith("{"):
-        data = json.loads(text)
-        raw = data.get("raw") or (data.get("message") or {}).get("raw")
-        if not raw:
-            sys.exit("no 'raw' field in the saved get_draft result")
-        return email.message_from_bytes(base64.urlsafe_b64decode(raw + "=" * (-len(raw) % 4)))
-    return email.message_from_string(text)
-
-
-def verify_raw(issue_path, raw_path):
-    issue = json.loads(Path(issue_path).read_text(encoding="utf-8"))
-    folder = ROOT / "out" / (issue["meta"].get("edition_id") or issue["meta"]["date"]) / "gmail-draft"
-    msg = raw_message(raw_path)
-    html, pngs = None, []
-    for part in msg.walk():
-        ctype = part.get_content_type()
-        if ctype == "text/html" and html is None:
-            html = part.get_payload(decode=True).decode(part.get_content_charset() or "utf-8", errors="replace")
-        elif ctype == "image/png":
-            pngs.append(part.get_payload(decode=True))
-    if html is None:
-        sys.exit("DRAFT MISMATCH: the draft has no HTML part")
+    html, names = draft_parts(returned)
     ok = True
-    uses_logo = "cid:" in html
-    if uses_logo:
-        want = (folder / "logo.sha256").read_text(encoding="ascii").strip()
-        got = [hashlib.sha256(b).hexdigest() for b in pngs]
-        if want in got:
-            print("LOGO OK: the inline logo matches logo.b64 byte for byte")
+    if html is None:
+        # a PLAIN_TEXT result: numbers only
+        got = numbers(visible_text(returned) if re.search(r"<(td|p|table)\b", returned) else returned)
+        print("NOTE: no HTML body in the saved result; checked the text only. Use FULL_CONTENT.")
+    else:
+        got = numbers(visible_text(html))
+        if re.search(r'<img[^>]+src="(?:cid:|https://mail\.google\.com|https://[^"]*googleusercontent)', html):
+            print("LOGO OK: the masthead logo is an inline attachment")
+        elif ">K</td>" in html:
+            print("LOGO TILE: the draft uses the lettered tile")
         else:
             ok = False
-            print("LOGO CORRUPT: the inline image differs from logo.b64 (a miscopied character); "
-                  "delete the draft and create it again")
-    else:
-        print("LOGO TILE: the draft uses the lettered tile, no image to check")
-    expected = numbers(visible_text((folder / "body.html").read_text(encoding="utf-8")))
-    got_n = numbers(visible_text(html))
-    missing, extra = expected - got_n, got_n - expected
+            print("LOGO MISSING: no inline logo and no lettered tile in the draft")
+    pdf_name = f"kubeerra-market-brief-{date}.pdf"
+    if names is not None and names:
+        if pdf_name in names:
+            print(f"PDF OK: {pdf_name} is attached")
+        else:
+            ok = False
+            print(f"PDF MISSING: {pdf_name} is not among the draft's attachments ({', '.join(names)})")
+    elif names is not None:
+        print(f"NOTE: get_draft does not list a draft's attachments; confirm the PDF with list_drafts, "
+              f"query filename:{pdf_name}: the new draft's id must be in the result")
+    missing, extra = expected - got, got - expected
     if missing or extra:
         ok = False
-        print("DRAFT MISMATCH: numbers differ from the Gmail email")
+        print("DRAFT MISMATCH: numbers differ from the Gmail email; delete the draft and say so in the hand-off")
         for k, v in sorted(missing.items()):
             print(f"  missing from draft: {k} (x{v})")
         for k, v in sorted(extra.items()):
@@ -190,7 +204,8 @@ if __name__ == "__main__":
     if len(sys.argv) >= 3 and sys.argv[1] == "prepare":
         prepare(sys.argv[2])
     elif len(sys.argv) >= 4 and sys.argv[1] == "verify-raw":
-        verify_raw(sys.argv[2], sys.argv[3])
+        sys.exit("verify-raw is retired (Gmail refuses RAW for drafts with attachments): "
+                 "save get_draft FULL_CONTENT and run verify")
     elif len(sys.argv) >= 4 and sys.argv[1] == "verify":
         verify(sys.argv[2], sys.argv[3])
     else:

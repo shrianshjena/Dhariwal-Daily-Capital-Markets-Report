@@ -1,23 +1,26 @@
 # Rules shared by every gatherer (referenced by each agent file)
 
-- Web access: the owner authorises opening any public website the work needs (3 Nov 2026).
-  The morning run is unattended and cannot answer permission prompts: on 4 Nov every address
-  typed by hand (NSE, IBJA, AMFI, Upstox's FII/DII page, kubeerra.com/blogs) waited for an
-  approval that never came. So reach every page through a WebSearch result or a link on a page
-  you have already opened, never by typing its address. If a fetch still asks for permission,
-  move on to the next source rather than waiting. Search routes that work:
-  - NSE daily index file: search "NSE Indices daily reports", open
-    niftyindices.com/reports/daily-reports, then its "Daily Snapshot (csv)" link for the date, or
-    nsearchives.nseindia.com/content/indices/ind_close_all_DDMMYYYY.csv. If neither opens (on 5
-    and 6 Nov both waited on permission prompts), return each index's close, points change and
-    percent change from a reputable market-close report, with a second outlet's close, as
-    `outlet_index_rows` (D-060); the run adds them with `technicals.py add --outlet`.
-  - IBJA gold and silver: search "ibjarates.com IBJA gold silver rates" ("IBJA rates today"
-    returned no ibjarates.com link on 4 Nov) and open ibjarates.com from the results. The page's
-    two history tables are AM then PM; IBJA's linked 30-day PDF labels them. Units: gold per
-    10 g, silver per kg, without GST and making charges.
-  - FII/DII: search "Upstox FII DII data", open upstox.com/fii-dii-data from the results.
-  - AMFI monthly data: search "AMFI monthly data", open the amfiindia.com page from the results.
+- Web access (D-044, D-065): the owner authorises opening any public website the work needs,
+  and since 4 Dec 2026 the scheduled run skips permission prompts, so open a page directly by
+  its address. (From 4 to 6 Nov typed addresses waited on prompts nobody could answer, which is
+  why the search routes below exist; they stay as fallbacks.) If a page fails or is refused,
+  move on to the next source rather than retrying the same address. Some sites refuse
+  automated access whatever the permissions (BSE on 3 Dec). Never follow a redirect to a
+  different, unfamiliar domain (on 3 Dec nseindia.com redirected to an unverified nseindia.in).
+  - NSE daily index file: nsearchives.nseindia.com/content/indices/ind_close_all_DDMMYYYY.csv,
+    published in the evening after the session; or NSE Indices' daily reports page
+    (niftyindices.com/reports/daily-reports, found by searching "NSE Indices daily reports"),
+    whose "Daily Snapshot (csv)" link carries the same rows. If neither opens, return each
+    index's close, points change and percent change from a reputable market-close report, with
+    a second outlet's close, as `outlet_index_rows` (D-060); the run adds them with
+    `technicals.py add --outlet`.
+  - IBJA gold and silver: ibjarates.com (or search "ibjarates.com IBJA gold silver rates" and
+    open it from the results). The page's two history tables are AM then PM; IBJA's linked
+    30-day PDF labels them. Units: gold per 10 g, silver per kg, without GST and making charges.
+  - FII/DII: upstox.com/fii-dii-data (or search "Upstox FII DII data").
+  - USD/INR: the session close and the previous session's close (the key numbers show the
+    rupee's change against it), from a reputable market report (PTI, Reuters) or FBIL.
+  - AMFI monthly data: amfiindia.com (or search "AMFI monthly data").
   - kubeerra.com pages: use the list in `config/publication.json`; no fetch is needed.
 - Technical data is descriptive only (D-048): levels, ranges and moving averages as numbers.
   Never bullish, bearish, support, resistance, breakout, overbought, oversold, signal, target or

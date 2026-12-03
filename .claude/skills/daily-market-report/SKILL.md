@@ -1,6 +1,6 @@
 ---
 name: daily-market-report
-description: Produce one issue of the Kubeerra Market Brief: gather verified data with four agents, update the NSE index history, write the issue file, render the Gmail and Outlook emails, PDF, WhatsApp card and message, run the checks and an independent review, publish the deliverables to GitHub, hand Shriansh an approval pack and save an unsent Gmail draft with a verified logo. Use for the scheduled morning run or a manual run.
+description: Produce one issue of the Kubeerra Market Brief: gather verified data with four agents, update the NSE index history, write the issue file, render the Gmail summary email, the full Outlook email, the PDF, the WhatsApp card and message, run the checks and an independent review, publish the deliverables to GitHub, hand Shriansh an approval pack and save an unsent Gmail draft with the PDF attached. Use for the scheduled morning run or a manual run.
 ---
 
 # Daily Kubeerra Market Brief
@@ -23,13 +23,13 @@ after the hand-off, so it never delays the pack.
 
 ## Web access
 
-The owner authorises opening any public website the work needs (D-044). The run is unattended
-and cannot answer permission prompts: on 4 Nov every address typed by hand waited for an approval
-that never came. Reach every page through a WebSearch result or a link on a page already opened,
-never by typing its address; `docs/AGENT_RULES.md` lists search routes that work (NSE's daily
-index file through niftyindices.com's daily reports page, IBJA, Upstox's FII/DII page, AMFI). If
-a fetch still asks for permission, move on to the next source. List any page that could not be
-opened in the review log.
+The owner authorises opening any public website the work needs (D-044), and since 4 Dec 2026 the
+scheduled run skips permission prompts (D-065), so pages can be opened directly by their address:
+NSE's daily index file, ibjarates.com, Upstox's FII/DII page, AMFI. The search routes in
+`docs/AGENT_RULES.md` (used from 4 Nov, when typed addresses waited on prompts nobody could
+answer) stay as fallbacks. If a page fails or is refused, move on to the next source; never
+follow a redirect to a different, unfamiliar domain. List any page that could not be opened in
+the review log.
 
 ## Structure (D-046, from 5 Nov 2026)
 
@@ -41,6 +41,18 @@ ahead), 3 Global markets (the US session, world markets with US yields and the d
 events), 4 Gold and silver, 5 Companies (results, big movers, corporate actions, IPO desk, more
 news), 6 Mutual funds (corner, talk to us, learn), 7 Calendar. The PDF ends with a full page of
 disclosures (D-053) and runs seven to fourteen pages (D-055).
+
+The PDF is the complete issue. The **Gmail email is a summary sent with the PDF attached**
+(D-064): masthead and headline, At a glance with the six key numbers, today's scheduled events,
+eight section cards numbered as in the PDF (snapshot and movers, sectors, flows, drivers, world
+markets, gold and silver, the fund corner, the day ahead), a list of what else the PDF holds, the
+"Talk to us" box and the full disclosures. It is fluid, like the Monthly Review email (D-061),
+and works from inline styles alone, because Gmail drops the style block when it saves a draft.
+The **Outlook email** is the full issue. The **key numbers** (email tiles, PDF and card) are
+NIFTY 50, Sensex, NIFTY Midcap 100, NIFTY Smallcap 100, IBJA gold and USD/INR with the rupee's
+change; silver stays in the Gold and silver section (owner, 4 Dec; D-063). The **WhatsApp card**
+is 1080 px wide and only as tall as its content, with a "Today" box of the day's scheduled
+events (D-063).
 
 ## The client edition (from 30 Oct 2026)
 
@@ -119,7 +131,9 @@ first, as "The week", in every format and as a strip on the card.
 3. **Write the issue.** Create `issues/<edition-date>.json` against `schema/issue.schema.json`,
    using the latest issue file as the pattern. Use only figures an agent returned with a URL.
    Where two sources disagree, prefer the primary source and say which in the detail line.
-   Give level figures a `change_pct` so their direction shows in green or red. The snapshot
+   Give level figures a `change_pct` so their direction shows in green or red. Give the USD/INR
+   tile `prev`, the previous session's close: the key numbers show the rupee's change from it
+   (without it the build reads "weaker than 92.42" from the detail line, or shows no change). The snapshot
    lists NIFTY 50, BSE Sensex, Nifty Bank, NIFTY Midcap 100 and NIFTY Smallcap 100. Fill the new
    sections from the gatherers: `movers`, `outlook`, `metals`, `results`, `big_movers`,
    `corporate_actions`, `global.us`, `global.extras`, `global.events` and
@@ -129,19 +143,24 @@ first, as "The week", in every format and as a strip on the card.
    `python3 render/technicals.py compute issues/<date>.json` (writes `technicals`) and
    `python3 render/fill_sources.py issues/<date>.json` (rebuilds the sources list).
 4. **Render.** `python3 render/build.py issues/<date>.json`. It writes
-   `out/<date>/kubeerra-market-brief-<date>-gmail.html`, `-outlook.html`, the text edition, the
-   PDF, the WhatsApp card and caption, and previews.
+   `out/<date>/kubeerra-market-brief-<date>-gmail.html` (the summary email,
+   `templates/email/gmail.html.j2`), `-outlook.html` (the full email), the text edition, the
+   PDF, the WhatsApp card (cropped to its content) and caption, and small PDF page images in
+   `out/<date>/preview/` for the layout check. It makes no email previews: the owner does not
+   need them (4 Dec 2026). It stops if the card's content reaches the bottom of its page.
 5. **Check.** `python3 checks/check_issue.py issues/<date>.json`. Fix every FAIL (it fails on
    any link outside kubeerra.com and on text over a dark background in the Outlook file). Read
    every review word in context and rewrite any that read as advice or alarm. Look at
-   `out/<date>/preview/` (Gmail at desktop and phone width, Outlook, Outlook with colours
-   stripped, PDF pages): the PDF should run seven to fourteen pages, the last one the full
-   disclosures, with no half-empty page, and no figure should break across lines. The Gmail
-   file must stay under 96 KB (Gmail clips at about 102 KB, which would hide the disclosures):
-   shorten text before dropping a section. The check report is written to
+   the PDF pages in `out/<date>/preview/` and at the WhatsApp card: the PDF should run seven to
+   fourteen pages, the last one the full disclosures, with no half-empty page, and no figure
+   should break across lines; the card must end just below its footer, with no empty band, its
+   key numbers in full rows (three across, or two across when there are four). The Gmail
+   summary must stay under 96 KB (Gmail clips the email body at about 102 KB, which would hide
+   the disclosures; the attached PDF does not count toward that limit); it is usually 50 to
+   60 KB. The check report is written to
    `deliverables/check-reports/<date>-check-report.md`.
-6. **Independent review.** Give `compliance-reviewer` the rendered `out/<date>/*.txt` and the
-   WhatsApp caption. Run `fact-checker` three times in parallel, one per part of the issue
+6. **Independent review.** Give `compliance-reviewer` the rendered `out/<date>/*.txt`, the
+   Gmail summary (`-gmail.html`) and the WhatsApp caption. Run `fact-checker` three times in parallel, one per part of the issue
    file: (a) brief, snapshot, movers, flows, sectors, metals and global (including `global.us`,
    `extras` and `events`); (b) outlook, results, big movers, corporate actions, stories and day
    ahead; (c) IPOs, mutual fund corner (including every named scheme's figure and riskometer and
@@ -156,32 +175,41 @@ first, as "The week", in every format and as a strip on the card.
    files older than the 14 most recent issues (D-041). Check reports, review logs and issue
    files are never deleted.
 9. **Hand off.** Send Shriansh the PDF and the WhatsApp card for viewing
-   (`display: "render"`), the Gmail preview images `out/<date>/preview/gmail-desktop-part-*.png`
-   (the app's preview cannot load the hosted logo, so view the email as images; one tall image
-   would be shrunk to fit the chat), and as attachments
-   (`display: "attach"`) the Gmail and Outlook HTML files, the WhatsApp message, the check report
-   (suggested subject and the figures to confirm) and the review log, with a three-line summary.
-   Shriansh approves and sends; see `docs/SENDING_GUIDE.md`.
-10. **Gmail draft (D-043).** After the hand-off:
-   - Run `python3 render/gmail_draft.py prepare issues/<date>.json`.
-   - Read `out/<date>/gmail-draft/body.html`, `logo.b64` and `subject.txt`, and call the Gmail
-     `create_draft` tool with: `subject` from subject.txt; `htmlBody` exactly the contents of
-     body.html; no `to`, `cc`, `bcc` or plain `body`; and `attachments` holding one item:
-     `content` the lines of logo.b64 joined with no breaks, `filename` "kubeerra-logo.png", `mimeType`
-     "image/png", `inline` true. (body.html already points the logo at `cid:att0`.)
-   - Call `get_draft` with the new draft's id and `messageFormat` RAW. The result is large, so
-     the tool saves it to a file and gives you the path; run
-     `python3 render/gmail_draft.py verify-raw issues/<date>.json <that path>`. It checks the
-     inline logo byte for byte against logo.b64 (on 4 Nov two miscopied characters left a broken
-     image in the sent email) and every number against body.html.
-   - LOGO CORRUPT: delete the draft and create it again, copying logo.b64 with care; at most
-     three attempts. After a third failure, create it with `htmlBody` the contents of
-     `body-nologo.html` (a lettered K tile drawn in HTML, no image) and no attachments, and
-     verify that draft the same way.
-   - If it prints DRAFT OK, send Shriansh the draft's view link in one line, saying whether it
-     carries the logo or the lettered tile. If the numbers do not match or any step fails, delete
-     the draft with `delete_draft` and tell Shriansh to use the Gmail HTML file instead. Never
-     send the draft.
+   (`display: "render"`), and as attachments (`display: "attach"`) the Gmail and Outlook HTML
+   files, the WhatsApp message, the check report (suggested subject and the figures to confirm)
+   and the review log, with a three-line summary. No email preview images: the owner does not
+   need them (4 Dec 2026); the Gmail draft shows the email as readers will see it. Shriansh
+   approves and sends; see `docs/SENDING_GUIDE.md`.
+10. **Gmail draft (D-043, D-064).** After the hand-off:
+   - Run `python3 render/gmail_draft.py prepare issues/<date>.json`. It writes
+     `out/<date>/gmail-draft/`: body.html, subject.txt, attachments.json (the logo, inline and
+     first, then the full PDF) and the fallbacks body-nologo.html and attachments-nologo.json.
+   - Call the Gmail `create_draft` tool with: `to` ["dhariwal.securities@kubeerra.com"] (the
+     firm's own address: the tool attaches files only to a draft with a recipient, and Shriansh
+     adds clients in Bcc); `subject` from subject.txt; `htmlBody` exactly the contents of
+     body.html; no plain `body`, `cc` or `bcc`; and `attachments` exactly the list in
+     attachments.json. Each `content` there is a file reference (`sha256:<hex>:<path>`) that the
+     tool fills in from the file itself, so never type or paste base64. body.html shows the logo
+     as `cid:att0`, the first attachment.
+   - Call `get_draft` with the new draft's id and `messageFormat` FULL_CONTENT. The result is
+     large, so the tool saves it to a file and gives you the path; run
+     `python3 render/gmail_draft.py verify issues/<date>.json <that path>`. It checks every
+     number against body.html and that the logo is in place. (Gmail refuses RAW for a draft
+     with attachments, so the old `verify-raw` is retired.) If the result is shown inline
+     instead of saved, write it to `out/<date>/gmail-draft/returned.json` with the Write tool
+     and run verify on that file.
+   - Confirm the PDF: call `list_drafts` with `query` `filename:kubeerra-market-brief-<date>.pdf`;
+     the new draft's id must be in the result.
+   - If the tool rejects the attachments or verify reports LOGO MISSING: delete the draft and
+     create it again with `htmlBody` body-nologo.html (a lettered K tile drawn in HTML) and
+     `attachments` attachments-nologo.json (the PDF alone), then verify again. If the PDF
+     cannot be attached at all, create the draft from body-nologo.html with no attachments and
+     tell Shriansh to attach the PDF before sending.
+   - If verify prints DRAFT OK and the PDF is confirmed, send Shriansh the draft's view link in
+     one line, saying that the PDF is attached and whether the masthead carries the logo or the
+     lettered tile. If the numbers
+     do not match or any step fails, delete the draft with `delete_draft` and tell Shriansh to
+     use the Gmail HTML file and the PDF instead. Never send the draft.
 11. **Record.** Commit `issues/<date>.json`, `data/index-history.csv`, `learn/categories.json`,
     `deliverables/` (additions and deletions: `git add -A deliverables`) and the library update
     to `main` with the author

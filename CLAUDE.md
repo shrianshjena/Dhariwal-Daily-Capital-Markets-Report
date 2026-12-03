@@ -64,11 +64,11 @@ It is NOT a SEBI-registered Investment Adviser, Research Analyst or PMS provider
     python3 render/technicals.py add <rows.csv> --url <report URL> --outlet   # fallback: a market-close report
     python3 render/technicals.py from-snapshot issues/<date>.json # last resort: the issue's own snapshot rows
     python3 render/technicals.py compute issues/<date>.json # technical snapshot from data/index-history.csv
-    python3 render/build.py issues/<date>.json            # Gmail and Outlook HTML, text, PDF, card
+    python3 render/build.py issues/<date>.json            # Gmail summary and full Outlook HTML, text, PDF, card
     python3 checks/check_issue.py issues/<date>.json       # automated checks
     python3 render/publish.py issues/<date>.json           # copy deliverables into deliverables/
     python3 render/gmail_draft.py prepare issues/<date>.json   # files for the unsent Gmail draft
-    python3 render/gmail_draft.py verify-raw issues/<date>.json <saved RAW draft>  # logo and numbers
+    python3 render/gmail_draft.py verify issues/<date>.json <saved FULL_CONTENT draft>  # numbers, logo, PDF
     python3 render/build.py tests/fixture-issue.json      # template smoke test
 
 ## Repository hygiene

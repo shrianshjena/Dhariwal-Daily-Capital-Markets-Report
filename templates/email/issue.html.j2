@@ -96,7 +96,7 @@
 <td class="stack" width="{{ (100 / cols)|int }}%" valign="top" style="width:{{ (100 / cols)|int }}%;padding:12px {{ 12 if not loop.last else 0 }}px 12px 0;border-top:1px solid {{ C.border.default }};">
 {{ label(t.label, C.text.secondary) }}
 <p style="margin:4px 0 0;{{ SANS }}font-size:21px;line-height:27px;font-weight:700;{% if t.get('color') %}color:{{ t.color }};{% else %}{{ PC }}{% endif %}white-space:nowrap;{{ LH }}">{{ t.value }}</p>
-{% if t.get('change_pct') is not none %}<p style="margin:1px 0 0;{{ SANS }}font-size:13px;line-height:19px;font-weight:700;color:{{ t.change_pct|dircolor(t.get('neutral', False)) }};white-space:nowrap;{{ LH }}">{{ t.change_pct|arrow }}&nbsp;{{ t.change_pct|pct }}</p>{% elif t.get('chip') %}<p style="margin:1px 0 0;{{ SANS }}font-size:13px;line-height:19px;font-weight:700;color:{{ t.chip_color }};white-space:nowrap;{{ LH }}">{{ t.chip|nb }}</p>{% endif %}
+{% if t.get('change_pct') is not none %}<p style="margin:1px 0 0;{{ SANS }}font-size:13px;line-height:19px;font-weight:700;color:{{ t.change_pct|dircolor(t.get('neutral', False)) }};white-space:nowrap;{{ LH }}">{{ t.change_pct|arrow }}&nbsp;{{ t.get('change_prefix', '')|nb }}{{ t.change_pct|pct }}</p>{% elif t.get('chip') %}<p style="margin:1px 0 0;{{ SANS }}font-size:13px;line-height:19px;font-weight:700;color:{{ t.chip_color }};white-space:nowrap;{{ LH }}">{{ t.chip|nb }}</p>{% endif %}
 {% if t.get('detail') %}<p style="margin:3px 0 0;{{ SANS }}font-size:13px;line-height:19px;color:{{ C.text.secondary }};{{ LH }}">{{ t.detail|t }}</p>{% endif %}
 </td>
 {% endfor %}
@@ -158,7 +158,7 @@ a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!important
 <td valign="top" style="padding-top:{{ 10 if loop.first else 4 }}px;{{ SANS }}font-size:16px;line-height:25px;{{ PC }}{{ LH }}">{{ b|t }}</td></tr>
 {% endfor %}
 </table>
-{% if glance %}{{ para("Index closes for " ~ issue.snapshot.as_of|replace("close, ", "") ~ (("; gold and silver are IBJA " ~ metals.session ~ " rates for " ~ metals.date) if metals else "") ~ ". Sources are named in each section.", 12, 13, C.text.secondary) }}{% endif %}
+{% if glance %}{{ para("Index closes for " ~ issue.snapshot.as_of|replace("Close, ", "")|replace("close, ", "") ~ (("; gold is the IBJA " ~ metals.session ~ " rate for " ~ metals.date ~ " and USD/INR the rupee's close") if metals else "") ~ ". Sources are named in each section.", 12, 13, C.text.secondary) }}{% endif %}
 </td></tr>
 
 {#- In this issue -#}

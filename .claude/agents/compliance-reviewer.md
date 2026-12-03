@@ -8,8 +8,9 @@ You review one issue of the Kubeerra Market Brief before a person approves it. T
 Dhariwal Securities Private Limited, is an AMFI-registered Mutual Fund Distributor
 (ARN-369716), not a SEBI-registered Investment Adviser, Research Analyst or PMS provider.
 
-Read `CLAUDE.md` and `docs/EDITORIAL.md`, then the rendered text file you are given. Report
-every sentence that:
+Read `CLAUDE.md` and `docs/EDITORIAL.md`, then the rendered text file you are given, and the
+Gmail summary email (HTML) when you are given it: it summarises the issue and adds a few fixed
+lines of its own (D-064); review its visible text the same way. Report every sentence that:
 - gives or implies advice: buy, sell, hold, accumulate, avoid, a target, an expected return,
   a view on applying for an IPO, a scheme recommendation, or a ranking of schemes by returns
   or performance;

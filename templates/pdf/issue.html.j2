@@ -214,11 +214,11 @@ table.agenda td.t.accent { color: {{ C.brand.cobalt }}; }
 <h2>At a glance</h2>
 {% if glance %}
 <table class="keys">
-{% for row in glance|batch(3) %}<tr>{% for t in row %}<td><p class="mono k-label">{{ t.label }}</p><p class="k-value num">{{ t.value }}</p>{% if t.change_pct is not none %}<p class="k-chg num {{ dcls(t.change_pct) }}">{{ t.change_pct|arrow }} {{ t.change_pct|pct }}</p>{% endif %}</td>{% endfor %}{% for _ in range(3 - row|length) %}<td></td>{% endfor %}</tr>{% endfor %}
+{% for row in glance|batch(3) %}<tr>{% for t in row %}<td><p class="mono k-label">{{ t.label }}</p><p class="k-value num">{{ t.value }}</p>{% if t.change_pct is not none %}<p class="k-chg num {{ dcls(t.change_pct) }}">{{ t.change_pct|arrow }} {{ t.get('change_prefix', '') }}{{ t.change_pct|pct }}</p>{% endif %}</td>{% endfor %}{% for _ in range(3 - row|length) %}<td></td>{% endfor %}</tr>{% endfor %}
 </table>
 {% endif %}
 <ul>{% for b in issue.brief %}<li>{{ b|t }}</li>{% endfor %}</ul>
-{% if glance %}<p class="note">Index closes for {{ issue.snapshot.as_of|replace("close, ", "") }}{% if metals %}; gold and silver are IBJA {{ metals.session }} rates for {{ metals.date }}{% endif %}. Sources are named in each section.</p>{% endif %}
+{% if glance %}<p class="note">Index closes for {{ issue.snapshot.as_of|replace("Close, ", "")|replace("close, ", "") }}{% if metals %}; gold is the IBJA {{ metals.session }} rate for {{ metals.date }} and USD/INR the rupee's close{% endif %}. Sources are named in each section.</p>{% endif %}
 </section>
 
 <section class="contents">

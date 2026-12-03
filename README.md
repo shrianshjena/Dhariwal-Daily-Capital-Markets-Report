@@ -28,9 +28,9 @@ Status: dry run 001 (29 Oct 2026) built and reviewed; RM pilot next. Owner and a
 
 ## Commands
 
-    pip install jinja2 jsonschema weasyprint pypdf pillow     # plus poppler-utils for previews
+    pip install jinja2 jsonschema weasyprint pypdf pillow     # plus poppler-utils for the card and PDF page images
     python3 render/fill_sources.py issues/2026-10-29.json    # rebuild the sources list from the issue
-    python3 render/build.py issues/2026-10-29.json             # Gmail and Outlook HTML, text, PDF, card
+    python3 render/build.py issues/2026-10-29.json             # Gmail summary and full Outlook HTML, text, PDF, card
     python3 checks/check_issue.py issues/2026-10-29.json
     python3 render/publish.py issues/2026-10-29.json           # copy deliverables into deliverables/
     python3 render/gmail_draft.py prepare issues/2026-10-29.json  # files for the unsent Gmail draft

@@ -317,7 +317,12 @@ def main():
                 (fails if where == "fails" else warns).append(
                     f"clock time in a client edition at {path}: '{clock.search(value).group(0)}'")
         tag = REQUIRED["AMFI tagline"]
-        if tag in html_text and html_text.index(tag) < 0.6 * len(html_text):
+        # The Gmail email is a short summary (D-064), so its closing "Talk to us" box (which states
+        # the firm's capacity, D-058) and the disclosures can start before 60% of its text: the
+        # line must not appear before whichever comes first
+        ends = [p for p in (html_text.rfind((pub.get("talk") or {}).get("title") or "\0"),
+                            html_text.rfind("Important disclosures")) if p > 0]
+        if tag in html_text and html_text.index(tag) < min([0.6 * len(html_text)] + ends):
             fails.append("registration line appears near the top of the email; it belongs in the footer")
         if len(reader.pages) > 1 and "ARN-369716" in (reader.pages[0].extract_text() or ""):
             fails.append("registration line appears on page 1 of the PDF; it belongs at the end")

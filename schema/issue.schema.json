@@ -111,6 +111,10 @@
         "change_bp": {
           "type": "number",
           "description": "Change in basis points, for yields; used when change_pct is absent"
+        },
+        "prev": {
+          "type": "number",
+          "description": "The previous close, for USD/INR: the key numbers show the rupee's change against it (owner, 4 Dec 2026)"
         }
       }
     },

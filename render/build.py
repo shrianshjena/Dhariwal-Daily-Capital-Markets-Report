@@ -4,15 +4,16 @@
     python3 render/build.py issues/2026-10-29.json [--logo-url URL] [--no-previews]
 
 Outputs go to out/<date>/:
-    kubeerra-market-brief-<date>.html   email HTML (inline styles; Outlook and Gmail safe)
-    kubeerra-market-brief-<date>.txt    plain-text alternative
-    kubeerra-market-brief-<date>.pdf    A4 PDF
-    preview/                            PNG previews of the email (704 and 390 px, the Gmail one also in
-                                        parts for the hand-off) and PDF pages
-    manifest.json                       file sizes and checksums
+    kubeerra-market-brief-<date>-gmail.html     Gmail email: a fluid summary, sent with the PDF attached
+    kubeerra-market-brief-<date>-outlook.html   Outlook email: the full issue, light masthead
+    kubeerra-market-brief-<date>.txt            plain-text alternative
+    kubeerra-market-brief-<date>.pdf            A4 PDF, the complete brief
+    kubeerra-market-brief-<date>-whatsapp-card.png and -whatsapp-caption.txt
+    preview/pdf-page-*.png                      small PDF page images for the run's layout check
+                                                (no email previews: not needed, owner, 4 Dec 2026)
+    manifest.json                               file sizes and checksums
 """
 import argparse
-import base64
 import datetime
 import hashlib
 import json
@@ -133,9 +134,37 @@ def glance(issue):
         tag = ""
         if m["date"] and m["date"] not in (issue["meta"].get("india_as_of") or ""):
             tag = " · IBJA " + " ".join(m["date"].split()[:2])
-        tiles.append({"label": "Gold 24K · ₹/10 g" + tag, "value": "₹" + fmt.group_indian(m["gold"], 0), "change_pct": m["gold_pct"]})
-        tiles.append({"label": "Silver · ₹/kg" + tag, "value": "₹" + fmt.group_indian(m["silver"], 0), "change_pct": m["silver_pct"]})
+        tiles.append({"label": "Gold 24K · ₹/10 g" + tag, "value": "₹" + fmt.group_indian(m["gold"], 0), "change_pct": m["gold_pct"],
+                      "card_label": "Gold 24K · IBJA", "card_sub": "₹/10 g · " + " ".join(m["date"].split()[:2]) + " " + m["session"]})
+    fx = fx_view(issue)
+    if fx:
+        # USD/INR in place of silver (owner, 4 Dec 2026): the change shown is the rupee's, so a
+        # weaker rupee reads red, as on the Monthly Review card
+        tiles.append({"label": "USD/INR", "value": fx["value_s"], "change_pct": fx["rupee_pct"], "change_prefix": "Rupee ",
+                      "card_label": "USD/INR", "card_sub": fx["card_sub"]})
     return tiles
+
+
+FX_PREV = re.compile(r"\b(?:than|from)\s+(\d{2,3}\.\d{2})\b")
+
+
+def fx_view(issue):
+    """USD/INR from the flows tiles, with the rupee's change against the previous close: the tile's
+    prev field, or failing that the "weaker than 92.42" figure in its detail."""
+    t = next((x for x in (issue.get("flows") or {}).get("tiles", []) if x["label"].upper().startswith("USD/INR")), None)
+    if not t:
+        return None
+    prev = t.get("prev")
+    if prev is None:
+        m = FX_PREV.search(t.get("detail", ""))
+        prev = float(m.group(1)) if m else None
+    rupee_pct = round((prev / t["value"] - 1) * 100, 2) if prev else None
+    if rupee_pct is not None and abs(rupee_pct) > 5:   # a misread previous close, not a one-day move
+        rupee_pct = None
+    when = (issue["meta"].get("india_as_of") or "").replace("Close, ", "").replace("close, ", "")
+    when = " ".join(when.split()[1:3]) if when[:3].isalpha() else " ".join(when.split()[:2])
+    return {"value": t["value"], "value_s": f"{t['value']:.2f}", "prev": prev, "rupee_pct": rupee_pct,
+            "card_sub": ("Close · " + when) if when else "Close"}
 
 
 def metals_view(issue):
@@ -383,26 +412,19 @@ def run(cmd):
     subprocess.run(cmd, check=True, capture_output=True)
 
 
-def trim_png(path, background=(243, 246, 250)):
+def crop_card(path, navy_hex, bottom=60):
+    """Crop the card just below its footer: the page is tall so nothing is ever cut off, and the
+    empty navy below the content is removed (the 20 and 23 Nov cards had a band of it)."""
     from PIL import Image, ImageChops
     image = Image.open(path).convert("RGB")
-    diff = ImageChops.difference(image, Image.new("RGB", image.size, background))
+    navy = tuple(int(navy_hex.lstrip("#")[i:i + 2], 16) for i in (0, 2, 4))
+    diff = ImageChops.difference(image, Image.new("RGB", image.size, navy)).convert("L").point(lambda v: 255 if v > 12 else 0)
     box = diff.getbbox()
-    if box:
-        image.crop((0, 0, image.width, min(image.height, box[3] + 24))).save(path, optimize=True)
-
-
-def split_png(path, max_height=3800):
-    """Cut a tall preview into parts the chat shows at full size (it shrinks images over 8,000 px)."""
-    from PIL import Image
-    for stale in path.parent.glob(f"{path.stem}-part-*.png"):
-        stale.unlink()
-    image = Image.open(path)
-    n = -(-image.height // max_height)
-    step = -(-image.height // n)
-    for i in range(n):
-        part = image.crop((0, i * step, image.width, min(image.height, (i + 1) * step)))
-        part.save(path.parent / f"{path.stem}-part-{i + 1}-of-{n}.png", optimize=True)
+    if not box:
+        raise SystemExit("WhatsApp card is empty")
+    if box[3] >= image.height - 4:
+        raise SystemExit("WhatsApp card content reaches the bottom of its page; raise the page height in card.html.j2")
+    image.crop((0, 0, image.width, min(image.height, box[3] + bottom))).save(path, optimize=True)
 
 
 def main():
@@ -458,18 +480,21 @@ def main():
                nfo_unnamed_note=nfo_unnamed_note, kb=pub["kubeerra_links"],
                date_long=f"{day.day} {day:%B %Y}", date_short=f"{day.day} {day:%b %Y}")
 
-    # Email HTML in two versions (D-040): Gmail keeps the navy masthead; Outlook uses a light one so
-    # its text stays readable when Outlook drops colours on paste. The old single file is removed.
+    # Email HTML in two versions (D-040, D-064). Gmail: a fluid summary sent with the full PDF
+    # attached, well inside Gmail's clipping limit. Outlook: the full issue with a light masthead,
+    # so its text stays readable when Outlook drops colours on paste. The old single file is removed.
+    gmail = env.get_template("email/gmail.html.j2")
+    html = compact(gmail.render(**ctx, logo_src=logo_url or "", logo_tile=False))
+    (out / f"{stem}-gmail.html").write_text(html, encoding="utf-8")
     email = env.get_template("email/issue.html.j2")
-    for variant in ("gmail", "outlook"):
-        html = compact(email.render(**ctx, variant=variant, logo_src=logo_url or "", logo_tile=False))
-        (out / f"{stem}-{variant}.html").write_text(html, encoding="utf-8")
+    html = compact(email.render(**ctx, variant="outlook", logo_src=logo_url or "", logo_tile=False))
+    (out / f"{stem}-outlook.html").write_text(html, encoding="utf-8")
     (out / f"{stem}.html").unlink(missing_ok=True)
     text = env.get_template("email/issue.txt.j2").render(**ctx)
     (out / f"{stem}.txt").write_text(text.strip() + "\n", encoding="utf-8")
 
     # A4 PDF
-    from weasyprint import CSS, HTML
+    from weasyprint import HTML
     pdf_html = env.get_template("pdf/issue.html.j2").render(**ctx, font_faces=font_faces())
     (out / f"{stem}.pdf.html").write_text(pdf_html, encoding="utf-8")
     document = HTML(string=pdf_html, base_url=str(ROOT))
@@ -479,40 +504,22 @@ def main():
         print(f"WARN tagged PDF failed ({exc}); writing a standard PDF", file=sys.stderr)
         document.write_pdf(out / f"{stem}.pdf")
 
-    # WhatsApp snapshot card (1080 x 1350 PNG) and its caption; the caption opens with the
-    # registered name and ARN, as SEBI's social media disclosure rule requires
+    # WhatsApp snapshot card (1080 px wide PNG, as tall as its content, D-063) and its caption; the
+    # caption opens with the registered name and ARN, as SEBI's social media disclosure rule requires
     card_pdf = out / f"{stem}-card.pdf"
     card_html = env.get_template("card/card.html.j2").render(**ctx, font_faces=font_faces())
     HTML(string=card_html, base_url=str(ROOT)).write_pdf(card_pdf)
     run(["pdftoppm", "-png", "-r", "96", "-singlefile", str(card_pdf), str(out / f"{stem}-whatsapp-card")])
     card_pdf.unlink()
+    crop_card(out / f"{stem}-whatsapp-card.png", tokens["color"]["brand"]["navy"])
     caption = env.get_template("card/caption.txt.j2").render(**ctx)
     (out / f"{stem}-whatsapp-caption.txt").write_text(caption.strip() + "\n", encoding="utf-8")
 
+    # No email previews (owner, 3 and 4 Dec 2026: not needed); any left by an earlier build are
+    # removed. Small PDF page images stay, for the run's own layout check; they are never sent.
+    for stale in (out / "preview").glob("*.png"):   # the page count can also shrink between builds
+        stale.unlink()
     if not args.no_previews:
-        local_logo = (ROOT / pub["assets"]["logo_email_local"]).resolve()
-        data_uri = "data:image/png;base64," + base64.b64encode(local_logo.read_bytes()).decode()
-        for stale in ("email-desktop.png", "email-phone.png"):  # single-version previews before D-040
-            (out / "preview" / stale).unlink(missing_ok=True)
-        previews = {}
-        for variant in ("gmail", "outlook"):
-            previews[variant] = compact(email.render(**ctx, variant=variant, logo_src=data_uri, logo_tile=False))
-        # What a reader sees if Outlook drops every text colour on paste: all text falls back to black
-        previews["outlook-nocolour"] = re.sub(r"(?<![-\w])color:[^;\"]*;?", "", previews["outlook"])
-        jobs = (("gmail", 704, "gmail-desktop"), ("gmail", 390, "gmail-phone"),
-                ("outlook", 704, "outlook-desktop"), ("outlook-nocolour", 704, "outlook-nocolour"))
-        for key, width, name in jobs:
-            pdf_path = out / "preview" / f"{name}.pdf"
-            # presentational_hints: honour width, bgcolor and align attributes as email clients do
-            HTML(string=previews[key], base_url=str(ROOT)).write_pdf(
-                pdf_path, presentational_hints=True,
-                stylesheets=[CSS(string=f"@page {{ size: {width}px 40000px; margin: 0 }}")])
-            run(["pdftoppm", "-png", "-r", "96", "-singlefile", str(pdf_path), str(out / "preview" / name)])
-            pdf_path.unlink()
-            trim_png(out / "preview" / f"{name}.png", background=(255, 255, 255))
-        split_png(out / "preview" / "gmail-desktop.png")   # for the hand-off: one tall image is shrunk
-        for stale in (out / "preview").glob("pdf-page-*.png"):  # page count can shrink between builds
-            stale.unlink()
         run(["pdftoppm", "-png", "-r", "60", str(out / f"{stem}.pdf"), str(out / "preview" / "pdf-page")])
 
     manifest = {}

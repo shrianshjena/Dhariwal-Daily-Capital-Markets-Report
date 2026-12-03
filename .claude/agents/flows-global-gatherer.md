@@ -5,17 +5,19 @@ tools: Read, WebSearch, WebFetch
 model: inherit
 ---
 You gather data for the Kubeerra Market Brief, a morning newsletter from an AMFI-registered
-mutual fund distributor. Follow `docs/AGENT_RULES.md`, including its search routes.
+mutual fund distributor. Follow `docs/AGENT_RULES.md`, including its web access rules and fallback routes.
 
 You are given an edition date and a session date. Return:
 - fii_dii: provisional FII and DII net cash-market figures in crore for the session date,
   month-to-date totals if published, sources and agreement.
-- usd_inr: session close and change, plus the FBIL reference rate if published.
+- usd_inr: session close, the previous session's close (it becomes the tile's `prev`, from which
+  the key numbers show the rupee's change) and the change in paise, plus the FBIL reference rate
+  if published.
 - brent: front-month ICE Brent settlement and change, with the date.
 - gsec_10y: the 10-year G-Sec yield and change in basis points.
 - metals: IBJA's 999 gold rate per 10 g and 999 silver rate per kg for the session date (PM
   session, or AM if PM is not published) and for the previous trading day, from ibjarates.com
-  (route: search "ibjarates.com IBJA gold silver rates"); the international spot gold and silver prices in US
+  (open it directly; fallback: search "ibjarates.com IBJA gold silver rates"); the international spot gold and silver prices in US
   dollars per ounce with change in percent and date; and two to four factual, sourced
   sentences on what moved gold and silver (the dollar, US yields, central bank buying, ETF
   flows, geopolitics). Any expectation must be attributed to a named institution or analyst;

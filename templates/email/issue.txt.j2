@@ -16,7 +16,7 @@ INTERNAL · NOT FOR CLIENTS
 
 AT A GLANCE
 {% for t in glance %}
-{{ "%-22s"|format(t.label) }}{{ "%14s"|format(t.value) }}  {{ t.change_pct|arrow }} {{ t.change_pct|pct }}
+{{ "%-22s"|format(t.label) }}{{ "%14s"|format(t.value) }}{% if t.change_pct is not none %}  {{ t.change_pct|arrow }} {{ t.get('change_prefix', '') }}{{ t.change_pct|pct }}{% endif +%}
 {% endfor %}
 {% for item in issue.brief %}
 - {{ item }}
