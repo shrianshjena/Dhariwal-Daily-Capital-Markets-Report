@@ -2,3 +2,7 @@ out/
 __pycache__/
 *.pyc
 .DS_Store
+
+# Monthly Review: scheme-level working files stay out of the repository
+*-internal.csv
+*_internal.csv

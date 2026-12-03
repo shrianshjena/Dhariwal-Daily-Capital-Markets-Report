@@ -1,0 +1,247 @@
+{#- Kubeerra Market Brief · Monthly Review: Gmail email (summary). Fluid: the content fills the
+    reading pane up to 1,160 px and stays centred beyond that; section cards sit two to a row on a
+    computer and one to a row on a phone. The layout works from inline styles alone, because
+    pasting into Gmail or editing a draft there drops the style block: cards are 50% wide with a
+    320 px floor and tiles 25% with a 160 px floor, so they wrap on narrow screens, and every table
+    fits a 270 px card. The style block only refines phones (full-width cards) where it survives.
+    Charts are table bars (no images besides the logo). Links only to kubeerra.com pages and the
+    firm's email; sources are named. -#}
+{%- set M = issue.meta -%}
+{%- set INK = C.text.primary -%}{%- set MUTED = C.text.secondary -%}{%- set LINE = C.border.default -%}
+{%- set UP = C.status.up -%}{%- set DN = C.status.down -%}{%- set CO = C.brand.cobalt -%}{%- set NAVY = C.brand.navy -%}
+{%- macro srcs(ids) -%}{{ srcnames(ids)|join(", ") }}{%- endmacro -%}
+{%- macro mono(text, color=MUTED) -%}<div style="font-family:Consolas,Menlo,monospace;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:{{ color }};">{{ text }}</div>{%- endmacro -%}
+{%- macro dcol(v) -%}{{ UP if v > 0 else (DN if v < 0 else MUTED) }}{%- endmacro -%}
+{%- macro src(ids) -%}<div style="font-size:12px;color:{{ MUTED }};margin-top:8px;">{{ "Sources" if srcnames(ids)|length > 1 else "Source" }}: {{ srcs(ids) }}</div>{%- endmacro -%}
+{%- macro cardopen(num, label, headline) -%}
+<div class="col" style="display:inline-block;width:50%;min-width:320px;vertical-align:top;font-size:15px;line-height:1.55;text-align:left;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td class="cw" style="padding:8px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid {{ LINE }};border-top:3px solid {{ CO }};background:#FFFFFF;"><tr><td class="ci" style="padding:18px 16px 20px;">
+{{ mono(num ~ " · " ~ label, CO) }}
+<div style="font-size:18px;line-height:1.3;font-weight:700;color:{{ INK }};margin-top:6px;">{{ headline|t }}</div>
+{%- endmacro -%}
+{%- macro cardclose() -%}</td></tr></table></td></tr></table></div>{%- endmacro -%}
+{%- macro hbar(label, v, vmax, color=None, valtext=None) -%}
+<tr><td style="font-size:13px;padding:4px 10px 4px 0;white-space:nowrap;">{{ label }}</td><td width="55%" style="padding:4px 0;"><div style="height:10px;background:{{ C.chart.track }};"><div style="height:10px;width:{{ (v / vmax * 100)|round(1) }}%;background:{{ color or (UP if v >= 0 else DN) }};"></div></div></td><td style="font-size:13px;font-weight:700;padding:4px 0 4px 10px;text-align:right;white-space:nowrap;color:{{ color and INK or dcol(v) }};">{{ valtext or v|pct }}</td></tr>
+{%- endmacro -%}
+{%- macro dbar(label, v, vmax) -%}
+<tr><td style="font-family:Consolas,Menlo,monospace;font-size:12px;letter-spacing:1px;color:{{ MUTED }};padding:3px 8px 3px 0;">{{ label|upper }}</td><td width="34%" align="right" style="padding:3px 0;">{% if v < 0 %}<div style="display:inline-block;height:10px;width:{{ (-v / vmax * 100)|round(1) }}%;background:{{ DN }};"></div>{% endif %}</td><td width="34%" style="padding:3px 0;border-left:1px solid {{ LINE }};">{% if v > 0 %}<div style="height:10px;width:{{ (v / vmax * 100)|round(1) }}%;background:{{ UP }};"></div>{% endif %}</td><td style="font-size:13px;font-weight:700;text-align:right;padding:3px 0 3px 8px;white-space:nowrap;color:{{ dcol(v) }};">{{ v|pct }}</td></tr>
+{%- endmacro -%}
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="x-apple-disable-message-reformatting">
+<title>{{ M.subject }}</title>
+<style>
+@media screen and (max-width: 760px) {
+  .col { display: block !important; width: 100% !important; min-width: 0 !important; }
+  .kt { width: 50% !important; min-width: 0 !important; }
+  .px { padding-left: 8px !important; padding-right: 8px !important; }
+  .hx { padding-left: 18px !important; padding-right: 18px !important; }
+  .h1 { font-size: 26px !important; }
+  .cw { padding: 8px 0 !important; }
+  .ci { padding: 16px 14px 18px !important; }
+  .kv { font-size: 18px !important; }
+  .dt { width: 116px !important; }
+  .ox { padding: 10px 0 !important; }
+  .cv { font-size: 12px !important; padding-left: 4px !important; }
+  .cb { padding-left: 4px !important; }
+  .ti { padding: 14px !important; }
+}
+@media screen and (max-width: 340px) {
+  .ci { padding: 14px 10px 16px !important; }
+  .cv { font-size: 11px !important; padding-left: 3px !important; }
+  .fv { font-size: 12px !important; padding-left: 4px !important; }
+  .ml { font-size: 14px !important; }
+}
+</style>
+</head>
+<body style="margin:0;padding:0;background:{{ C.surface.canvas }};">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">{{ M.preheader }}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:{{ C.surface.canvas }};">
+<tr><td class="ox" align="center" style="padding:20px 8px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:1160px;background:#FFFFFF;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;color:{{ INK }};">
+
+<tr><td class="hx" style="background:{{ NAVY }};padding:26px 30px 24px;">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+<td style="padding-right:16px;vertical-align:middle;"><img src="{{ pub.assets.logo_email_url }}" width="56" height="56" alt="Kubeerra" style="display:block;border:0;width:56px;height:56px;"></td>
+<td style="vertical-align:middle;">{{ mono("Kubeerra Market Brief · " ~ M.period, C.text.inverseSoft) }}<div class="h1" style="font-size:32px;line-height:1.15;font-weight:700;color:#FFFFFF;margin-top:4px;">{{ M.masthead }}</div></td>
+</tr></table>
+<div style="width:48px;height:3px;background:{{ CO }};margin:16px 0 10px;"></div>
+<div style="font-size:21px;line-height:1.35;font-weight:600;color:#FFFFFF;">{{ M.headline|t }}</div>
+<div style="font-size:13px;color:{{ C.text.inverseSoft }};margin-top:6px;">Published {{ M.published }} · Markets, policy and mutual funds</div>
+</td></tr>
+
+<tr><td class="hx" style="background:{{ C.surface.soft }};padding:12px 30px;">
+<div style="font-size:13px;line-height:1.5;color:{{ MUTED }};">{{ M.data_note }} <strong style="color:{{ NAVY }};">The complete newsletter, with every chart, table and a glossary, is in the attached PDF.</strong></div>
+</td></tr>
+
+<tr><td class="hx" style="padding:24px 30px 6px;">
+<div style="font-size:22px;font-weight:700;">At a glance</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:6px;">
+{% for g in issue.glance %}<tr><td width="18" valign="top" style="padding-top:9px;"><div style="width:7px;height:7px;background:{{ CO }};"></div></td><td style="font-size:15px;line-height:1.55;padding:3px 0;">{{ g.text|t }} <span style="font-size:12px;color:{{ MUTED }};">{{ srcs(g.src) }}</span></td></tr>
+{% endfor %}
+</table>
+</td></tr>
+
+{%- set gold = issue.commodities.tiles[2] -%}
+{%- set tiles = [(idx[0].name, idx[0].nov|level, idx[0].chg|pct, idx[0].chg), (idx[1].name, idx[1].nov|level, idx[1].chg|pct, idx[1].chg), (idx[2].name, idx[2].nov|level, idx[2].chg|pct, idx[2].chg), (idx[3].name, idx[3].nov|level, idx[3].chg|pct, idx[3].chg), (idx[4].name, idx[4].nov|level, idx[4].chg|pct, idx[4].chg), ("Gold 999 (IBJA), 10 g", gold.value, gold.change, -1), ("USD/INR, 30 Nov", "92.35", "Rupee +2.79%", 1), ("Foreign investors, Nov", "₹1,35,884 cr", "net buying, provisional", 0)] -%}
+<tr><td class="px" style="padding:14px 12px 4px;font-size:0;text-align:center;">
+{% for name, val, ch, d in tiles %}<div class="kt" style="display:inline-block;width:25%;min-width:160px;vertical-align:top;font-size:14px;text-align:left;"><div style="margin:0 10px 12px;border-top:1px solid {{ LINE }};padding-top:9px;">{{ mono(name) }}<div class="kv" style="font-size:20px;font-weight:700;margin-top:3px;white-space:nowrap;">{{ val|t }}</div><div style="font-size:13px;font-weight:700;color:{{ dcol(d) }};">{% if d > 0 %}▲ {% elif d < 0 %}▼ {% endif %}{{ ch|t }}{% if loop.index <= 6 %} <span style="font-weight:400;color:{{ MUTED }};">in Nov</span>{% endif %}</div></div></div>{% endfor %}
+</td></tr>
+
+{%- set KD = issue.key_date -%}
+<tr><td class="hx" style="padding:6px 30px 10px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:{{ C.brand.paleBlue }};border-left:4px solid {{ CO }};"><tr><td class="ti" style="padding:14px 18px;">
+{{ mono(KD.kicker, CO) }}
+<div style="font-size:16px;line-height:1.5;font-weight:600;color:{{ NAVY }};margin-top:4px;">{{ KD.text|t }} <span style="font-size:12px;font-weight:400;color:{{ MUTED }};">{{ srcs(KD.src) }}</span></div>
+<div style="font-size:12px;color:{{ MUTED }};margin-top:4px;">{{ KD.more|replace("in Part 2", "in section 7") }}</div>
+</td></tr></table>
+</td></tr>
+
+<tr><td class="px" style="padding:6px 12px 0;font-size:0;text-align:center;">
+
+{%- set T = issue.turnaround -%}
+{{ cardopen("1", "From the October low", T.headline) }}
+<div style="margin-top:8px;">{{ T.paras[0].text|t }}</div>
+<div style="margin-top:12px;">{{ mono("NIFTY 50, change in each month, February to November 2026") }}</div>
+{%- set mmax = monthly|map(attribute=1)|map("abs")|max -%}
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:6px;">
+{% for lab, v in monthly %}{{ dbar(lab, v, mmax) }}
+{% endfor %}
+</table>
+{{ src(["nse_hist", "finology_30nov", "marketcalls"]) }}
+{{ cardclose() }}
+
+{%- set SC = issue.sectors -%}
+{{ cardopen("2", "Sectors", SC.headline) }}
+<div style="margin-top:8px;">{{ issue.turnaround.paras[2].text|t }}</div>
+<div style="margin-top:12px;">{{ mono("November total return, NSE Indices") }}</div>
+{%- set smax = SC.rows|map(attribute="nov")|max -%}
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:6px;">
+{% for r in SC.rows %}{{ hbar(r.name|replace("Nifty ", ""), r.nov, smax) }}
+{% endfor %}
+</table>
+{{ src(SC.src) }}
+{{ cardclose() }}
+
+{%- set FL = issue.flows -%}
+{{ cardopen("3", "Money flows", FL.headline) }}
+<div style="margin-top:10px;">{{ mono("Net buying in the cash market, ₹ crore, provisional") }}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:4px;">
+<tr><td style="font-family:Consolas,Menlo,monospace;font-size:11px;letter-spacing:1px;color:{{ MUTED }};padding-bottom:4px;">MONTH</td><td align="right" style="font-family:Consolas,Menlo,monospace;font-size:11px;letter-spacing:1px;color:{{ MUTED }};padding-bottom:4px;">FOREIGN</td><td align="right" style="font-family:Consolas,Menlo,monospace;font-size:11px;letter-spacing:1px;color:{{ MUTED }};padding-bottom:4px;">DOMESTIC</td></tr>
+{% set mnames = {"Sep": "September", "Oct": "October", "Nov": "November"} %}{% for m in FL.months %}<tr><td style="font-size:14px;font-weight:600;padding:6px 0;border-top:1px solid {{ LINE }};">{{ mnames.get(m.label, m.label) }}</td>{% for key in ["fii", "dii"] %}<td class="fv" align="right" style="font-size:14px;font-weight:700;padding:6px 0 6px 10px;border-top:1px solid {{ LINE }};color:{{ dcol(m[key]) }};white-space:nowrap;">{{ crore_short(m[key]) }}</td>{% endfor %}</tr>
+{% endfor %}
+</table>
+<div style="margin-top:10px;">{{ FL.paras[1].text|t }}</div>
+{{ src(["tapetide", "zeebiz_fii", "pti_fpi"]) }}
+{{ cardclose() }}
+
+{%- set G = issue.policy.growth -%}
+{{ cardopen("4", "Growth and tax collections", G.headline) }}
+{% for p in G.paras %}<div style="margin-top:8px;">{{ p.text|t }}</div>{% endfor %}
+{{ src(["dd_gdp", "dd_gst"]) }}
+{{ cardclose() }}
+
+{%- set RB = issue.rupee_bonds -%}{%- set CM = issue.commodities -%}
+{{ cardopen("5", "Rupee, bonds and commodities", "The rupee strengthened 2.79%; crude fell almost a fifth") }}
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:10px;">
+{% for t in RB.tiles[:2] + CM.tiles %}<tr><td style="font-size:14px;padding:6px 0;border-top:1px solid {{ LINE }};">{{ t.label|t }}<div style="font-size:12px;color:{{ MUTED }};">{{ t.detail|t }}</div></td><td align="right" valign="top" style="font-size:14px;font-weight:700;padding:6px 0 6px 10px;border-top:1px solid {{ LINE }};"><span style="white-space:nowrap;">{{ t.value|t }}</span><div style="font-size:12px;color:{{ UP if t.dir == 'up' else (DN if t.dir == 'down' else MUTED) }};">{{ t.change|t }}</div></td></tr>
+{% endfor %}
+</table>
+{{ src(["pti_rupee_30oct", "pti_rupee_30nov", "amfi_note", "te_yield", "reuters_oil", "ibja"]) }}
+{{ cardclose() }}
+
+{%- set GL = issue.global -%}
+{{ cardopen("6", "World markets", GL.headline) }}
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:10px;">
+{% for r in GL.rows %}<tr><td style="font-family:Consolas,Menlo,monospace;font-size:11px;letter-spacing:1px;color:{{ MUTED }};padding:5px 8px 5px 0;border-top:1px solid {{ LINE }};">{{ r.region|upper }}</td><td style="font-size:14px;padding:5px 0;border-top:1px solid {{ LINE }};">{{ r.name }}</td><td align="right" style="font-size:14px;font-weight:700;padding:5px 0;border-top:1px solid {{ LINE }};color:{{ dcol(r.nov) }};white-space:nowrap;">{{ r.nov|pct(r.get("dec", 2)) }}</td></tr>
+{% endfor %}
+</table>
+<div style="margin-top:10px;">{{ GL.paras[0].text|t }}</div>
+{{ src(["ycharts", "sumitrust", "shanghai_30oct", "shanghai_30nov", "reuters_us", "kitco_fed"]) }}
+{{ cardclose() }}
+
+{%- set R = issue.policy.rbi -%}
+{{ cardopen("7", "Friday: RBI decision", R.headline) }}
+<div style="margin-top:8px;">{{ R.paras[0].text|t }} {{ R.paras[1].text|t }}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:10px;background:{{ C.brand.paleBlue }};border-left:4px solid {{ CO }};"><tr><td style="padding:12px 14px;">
+{{ mono("What economists and analysts expect", CO) }}
+{% for e in R.expectations[:4] %}<div style="margin-top:6px;font-size:14px;">{{ e.text|t }} <span style="font-size:12px;color:{{ MUTED }};">{{ srcs(e.src) }}</span></div>{% endfor %}
+<div style="font-size:12px;color:{{ MUTED }};margin-top:8px;">Expectations are those of the named sources, not of Kubeerra, which makes no forecast.</div>
+</td></tr></table>
+{{ src(["univest_rbi", "amfi_note", "dd_cpi", "newsbytes_poll"]) }}
+{{ cardclose() }}
+
+{%- set CA = issue.policy.cas -%}
+{{ cardopen("8", "Market structure", CA.headline) }}
+{% for pt in CA.points %}<div style="margin-top:8px;"><span style="font-family:Consolas,Menlo,monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:{{ CO }};">{{ pt.label }}</span><br>{{ pt.text|t }}</div>{% endfor %}
+{{ src(["bs_cas", "findoc_cas", "outlook_cas"]) }}
+{{ cardclose() }}
+
+{%- set MF = issue.mf -%}
+{{ cardopen("9", "Mutual fund industry, " ~ MF.month, MF.headline) }}
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:10px;">
+{% for t in MF.tiles %}<tr><td style="font-size:14px;padding:5px 0;border-top:1px solid {{ LINE }};">{{ t.label }}</td><td align="right" style="font-size:14px;font-weight:700;padding:5px 0 5px 10px;border-top:1px solid {{ LINE }};"><span style="white-space:nowrap;">{{ t.value|t }}</span><div style="font-size:12px;font-weight:400;color:{{ MUTED }};">{{ t.change|t }}</div></td></tr>
+{% endfor %}
+</table>
+<div style="margin-top:12px;">{{ mono("Net flow in October, ₹ crore") }}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:4px;">
+<tr><td style="font-family:Consolas,Menlo,monospace;font-size:11px;color:{{ MUTED }};">FUND TYPE</td><td align="right" style="font-family:Consolas,Menlo,monospace;font-size:11px;color:{{ MUTED }};">IN</td><td align="right" style="font-family:Consolas,Menlo,monospace;font-size:11px;color:{{ MUTED }};">OUT</td><td align="right" style="font-family:Consolas,Menlo,monospace;font-size:11px;color:{{ MUTED }};">NET</td></tr>
+{% for f in MF.flows[:3] %}<tr><td style="font-size:14px;padding:5px 0;border-top:1px solid {{ LINE }};">{{ f.name }}</td><td align="right" style="font-size:12px;padding:5px 0 5px 6px;border-top:1px solid {{ LINE }};white-space:nowrap;">{{ f.gross_in|ind }}</td><td align="right" style="font-size:12px;padding:5px 0 5px 6px;border-top:1px solid {{ LINE }};white-space:nowrap;">{{ f.out|ind }}</td><td align="right" style="font-size:13px;font-weight:700;padding:5px 0 5px 6px;border-top:1px solid {{ LINE }};white-space:nowrap;color:{{ dcol(f.net) }};">{{ fmt.sign(f.net) }}{{ f.net|ind }}</td></tr>
+{% endfor %}
+</table>
+<div style="font-size:12px;color:{{ MUTED }};margin-top:6px;">{{ MF.next }} SIP instalments are part of the money in, with lump sums and switches.</div>
+{{ src(["amfi_note", "amfi_report"]) }}
+{{ cardclose() }}
+
+{%- set CT = issue.categories -%}
+{{ cardopen("10", "Equity categories", CT.headline) }}
+<div style="margin-top:8px;font-size:14px;">Average returns of the schemes in each category with a Regular plan, Growth option, to 30 Nov 2026, from AMFI's NAVs, in the order of SEBI's categorisation circular. No scheme is named.</div>
+<div style="margin-top:10px;">{{ mono("Average return, %") }}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:4px;">
+<tr>{% for h in ["Category", "Nov", "1 yr", "3 yr", "5 yr"] %}<td {% if not loop.first %}align="right" {% endif %}style="font-family:Consolas,Menlo,monospace;font-size:11px;letter-spacing:1px;color:{{ MUTED }};padding-bottom:4px;">{{ h|upper }}</td>{% endfor %}</tr>
+{% for r in cat_rows %}<tr><td style="font-size:14px;font-weight:600;padding:5px 0 0;border-top:1px solid {{ LINE }};">{{ r.name }}</td>{% for k in ["nov", "y1", "y3", "y5"] %}<td class="cv" align="right" style="font-size:13px;font-weight:700;padding:5px 0 0 6px;border-top:1px solid {{ LINE }};color:{{ dcol(r.vals[k]) }};white-space:nowrap;">{{ r.vals[k]|pct|replace("%", "") }}</td>{% endfor %}</tr>
+<tr><td style="font-size:11px;line-height:1.35;color:{{ MUTED }};padding:1px 0 6px;">{{ r.bench.name }}</td>{% for k in ["nov", "y1", "y3", "y5"] %}<td class="cb" align="right" valign="top" style="font-size:11px;color:{{ MUTED }};padding:1px 0 6px 6px;white-space:nowrap;">{{ r.bench[k]|pct|replace("%", "") }}</td>{% endfor %}</tr>
+{% endfor %}
+</table>
+<div style="font-size:12px;color:{{ MUTED }};margin-top:6px;">3 and 5 years are annualised. Benchmarks are total return indices (NSE Indices). {{ CT.notes[3]|t }}</div>
+{{ src(CT.src) }}
+{{ cardclose() }}
+
+</td></tr>
+
+<tr><td class="hx" style="padding:14px 30px 6px;">
+<div style="font-size:20px;font-weight:700;">Dates ahead</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:6px;">
+{% for c in issue.calendar %}<tr><td class="dt" width="150" valign="top" style="font-family:Consolas,Menlo,monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;padding:8px 12px 8px 0;border-top:1px solid {{ LINE }};color:{{ CO if c.get('key') else MUTED }};{% if c.get('key') %}font-weight:700;{% endif %}">{{ c.when }}</td><td style="font-size:14px;padding:7px 0;border-top:1px solid {{ LINE }};">{{ c.what|t }}{% if c.src %} <span style="font-size:12px;color:{{ MUTED }};">{{ srcs(c.src) }}</span>{% endif %}</td></tr>
+{% endfor %}
+</table>
+</td></tr>
+
+<tr><td class="hx" style="padding:16px 30px 24px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:{{ C.brand.paleBlue }};border-left:4px solid {{ CO }};"><tr><td class="ti" style="padding:16px 18px;">
+<div style="font-size:18px;font-weight:700;color:{{ NAVY }};">{{ pub.talk.title }}</div>
+<div style="font-size:15px;line-height:1.55;margin-top:6px;">{{ pub.talk.text }}</div>
+<div class="ml" style="font-size:14px;margin-top:8px;">{% for k in pub.talk.links %}<a href="{{ kb[k].url }}" style="color:{{ CO }};">{{ kb[k].name }}</a> · {% endfor %}<a href="mailto:{{ pub.contacts.email }}" style="color:{{ CO }};">{{ pub.contacts.email }}</a></div>
+<div style="font-size:13px;margin-top:10px;color:{{ MUTED }};"><span style="font-family:Consolas,Menlo,monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;">Kubeerra guides</span>&nbsp; {% for b in kb.blogs if b.url in issue.glossary.learn %}<a href="{{ b.url }}" style="color:{{ CO }};">{{ b.name|replace("Kubeerra guide: ", "") }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</div>
+</td></tr></table>
+</td></tr>
+
+<tr><td class="hx" style="background:{{ NAVY }};padding:26px 30px 28px;color:{{ C.text.inverseSoft }};">
+<div style="font-size:20px;font-weight:700;color:#FFFFFF;">Important disclosures</div>
+<div style="font-size:16px;line-height:1.4;font-weight:600;color:#FFFFFF;margin-top:6px;">{{ pub.publisher }}<br>{{ pub.registration.tagline }} · {{ pub.registration.arn }} · EUIN {{ pub.registration.euin }}</div>
+{% for d in pub.disclosures %}<div style="margin-top:10px;"><span style="font-family:Consolas,Menlo,monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#FFFFFF;">{{ d.title }}</span>{% for ptxt in d.paras %}<div style="font-size:12px;line-height:1.5;margin-top:3px;">{{ ptxt }}</div>{% endfor %}</div>{% endfor %}
+<div style="font-size:16px;line-height:1.4;font-weight:700;color:#FFFFFF;margin-top:14px;padding:10px 0;border-top:1px solid {{ C.border.inverse }};border-bottom:1px solid {{ C.border.inverse }};">{{ pub.standard_warning }}</div>
+<div style="font-size:12px;line-height:1.6;margin-top:10px;">Phone {{ pub.contacts.phone|t }} · WhatsApp {{ pub.contacts.whatsapp|t }} · <a href="mailto:{{ pub.contacts.email }}" style="color:{{ C.text.inverseLink }};">{{ pub.contacts.email }}</a> · {{ pub.contacts.hours }}<br>{{ pub.contacts.address }}</div>
+<div style="font-size:12px;margin-top:8px;">{% for l in pub.links %}<a href="{{ l.url }}" style="color:{{ C.text.inverseLink }};">{{ l.label|nb }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</div>
+<div style="font-size:12px;margin-top:8px;">{{ pub.unsubscribe }} <a href="mailto:{{ pub.contacts.email }}?subject=Unsubscribe" style="color:{{ C.text.inverseLink }};">{{ pub.contacts.email }}</a>.</div>
+</td></tr>
+
+</table>
+</td></tr>
+</table>
+</body>
+</html>

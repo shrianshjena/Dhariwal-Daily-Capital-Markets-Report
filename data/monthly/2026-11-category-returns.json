@@ -1,0 +1,688 @@
+{
+ "as_of": "2026-11-30",
+ "source": "AMFI NAV history (portal.amfiindia.com DownloadNAVHistoryReport_Po)",
+ "method": "Growth option; point-to-point; absolute up to 1 year, CAGR for 3, 5 and 10 years; schemes without a NAV within a week of the start date are left out of that period",
+ "periods": [
+  {
+   "key": "nov",
+   "label": "November 2026",
+   "start": "2026-10-30",
+   "annualised": false
+  },
+  {
+   "key": "since_low",
+   "label": "Since 8 Oct 2026",
+   "start": "2026-10-08",
+   "annualised": false
+  },
+  {
+   "key": "m3",
+   "label": "3 months",
+   "start": "2026-08-30",
+   "annualised": false
+  },
+  {
+   "key": "y1",
+   "label": "1 year",
+   "start": "2025-11-30",
+   "annualised": false
+  },
+  {
+   "key": "y3",
+   "label": "3 years",
+   "start": "2023-11-30",
+   "annualised": true
+  },
+  {
+   "key": "y5",
+   "label": "5 years",
+   "start": "2021-11-30",
+   "annualised": true
+  },
+  {
+   "key": "y10",
+   "label": "10 years",
+   "start": "2016-11-30",
+   "annualised": true
+  }
+ ],
+ "categories": {
+  "Large Cap": {
+   "Regular": {
+    "schemes": 35,
+    "nov": {
+     "n": 35,
+     "avg": 12.23,
+     "median": 12.45,
+     "max": 13.54,
+     "min": 5.39
+    },
+    "since_low": {
+     "n": 35,
+     "avg": 14.89,
+     "median": 15.16,
+     "max": 17.58,
+     "min": 7.47
+    },
+    "m3": {
+     "n": 35,
+     "avg": 6.19,
+     "median": 6.2,
+     "max": 9.95,
+     "min": -0.96
+    },
+    "y1": {
+     "n": 33,
+     "avg": 3.21,
+     "median": 3.07,
+     "max": 14.63,
+     "min": -1.15
+    },
+    "y3": {
+     "n": 30,
+     "avg": 11.28,
+     "median": 11.16,
+     "max": 15.49,
+     "min": 8.92
+    },
+    "y5": {
+     "n": 27,
+     "avg": 10.45,
+     "median": 10.52,
+     "max": 14.66,
+     "min": 7.35
+    },
+    "y10": {
+     "n": 22,
+     "avg": 12.65,
+     "median": 12.59,
+     "max": 14.71,
+     "min": 11.0
+    }
+   },
+   "Direct": {
+    "schemes": 35,
+    "nov": {
+     "n": 35,
+     "avg": 12.33,
+     "median": 12.56,
+     "max": 13.63,
+     "min": 5.5
+    },
+    "since_low": {
+     "n": 35,
+     "avg": 15.06,
+     "median": 15.26,
+     "max": 17.7,
+     "min": 7.67
+    },
+    "m3": {
+     "n": 35,
+     "avg": 6.48,
+     "median": 6.41,
+     "max": 10.01,
+     "min": -0.61
+    },
+    "y1": {
+     "n": 33,
+     "avg": 4.35,
+     "median": 4.24,
+     "max": 14.88,
+     "min": 0.2
+    },
+    "y3": {
+     "n": 30,
+     "avg": 12.5,
+     "median": 12.45,
+     "max": 16.27,
+     "min": 10.14
+    },
+    "y5": {
+     "n": 27,
+     "avg": 11.62,
+     "median": 11.64,
+     "max": 15.63,
+     "min": 8.53
+    },
+    "y10": {
+     "n": 22,
+     "avg": 13.78,
+     "median": 13.56,
+     "max": 15.73,
+     "min": 12.03
+    }
+   }
+  },
+  "Mid Cap": {
+   "Regular": {
+    "schemes": 34,
+    "nov": {
+     "n": 34,
+     "avg": 9.06,
+     "median": 8.9,
+     "max": 15.01,
+     "min": 3.26
+    },
+    "since_low": {
+     "n": 34,
+     "avg": 7.41,
+     "median": 7.44,
+     "max": 13.63,
+     "min": 2.77
+    },
+    "m3": {
+     "n": 34,
+     "avg": -1.06,
+     "median": -1.08,
+     "max": 4.86,
+     "min": -4.66
+    },
+    "y1": {
+     "n": 31,
+     "avg": 6.08,
+     "median": 5.48,
+     "max": 17.14,
+     "min": -0.74
+    },
+    "y3": {
+     "n": 29,
+     "avg": 14.03,
+     "median": 14.23,
+     "max": 22.63,
+     "min": 6.96
+    },
+    "y5": {
+     "n": 22,
+     "avg": 14.74,
+     "median": 14.41,
+     "max": 19.55,
+     "min": 10.09
+    },
+    "y10": {
+     "n": 18,
+     "avg": 15.91,
+     "median": 16.19,
+     "max": 19.06,
+     "min": 13.24
+    }
+   },
+   "Direct": {
+    "schemes": 34,
+    "nov": {
+     "n": 34,
+     "avg": 9.17,
+     "median": 9.0,
+     "max": 15.12,
+     "min": 3.34
+    },
+    "since_low": {
+     "n": 34,
+     "avg": 7.58,
+     "median": 7.54,
+     "max": 13.81,
+     "min": 2.91
+    },
+    "m3": {
+     "n": 34,
+     "avg": -0.78,
+     "median": -0.74,
+     "max": 5.16,
+     "min": -4.46
+    },
+    "y1": {
+     "n": 31,
+     "avg": 7.21,
+     "median": 7.01,
+     "max": 18.4,
+     "min": 0.03
+    },
+    "y3": {
+     "n": 29,
+     "avg": 15.28,
+     "median": 15.61,
+     "max": 24.11,
+     "min": 8.11
+    },
+    "y5": {
+     "n": 22,
+     "avg": 15.98,
+     "median": 15.75,
+     "max": 21.06,
+     "min": 11.56
+    },
+    "y10": {
+     "n": 18,
+     "avg": 17.1,
+     "median": 17.52,
+     "max": 20.77,
+     "min": 14.25
+    }
+   }
+  },
+  "Small Cap": {
+   "Regular": {
+    "schemes": 37,
+    "nov": {
+     "n": 36,
+     "avg": 7.23,
+     "median": 7.35,
+     "max": 14.01,
+     "min": 3.74
+    },
+    "since_low": {
+     "n": 36,
+     "avg": 2.92,
+     "median": 2.94,
+     "max": 12.55,
+     "min": -3.3
+    },
+    "m3": {
+     "n": 36,
+     "avg": -1.51,
+     "median": -1.58,
+     "max": 6.71,
+     "min": -4.83
+    },
+    "y1": {
+     "n": 32,
+     "avg": 11.71,
+     "median": 10.16,
+     "max": 25.56,
+     "min": -3.8
+    },
+    "y3": {
+     "n": 26,
+     "avg": 12.03,
+     "median": 11.48,
+     "max": 19.68,
+     "min": 6.65
+    },
+    "y5": {
+     "n": 21,
+     "avg": 14.69,
+     "median": 14.5,
+     "max": 19.66,
+     "min": 10.58
+    },
+    "y10": {
+     "n": 12,
+     "avg": 16.5,
+     "median": 16.34,
+     "max": 19.79,
+     "min": 13.04
+    }
+   },
+   "Direct": {
+    "schemes": 37,
+    "nov": {
+     "n": 36,
+     "avg": 7.34,
+     "median": 7.42,
+     "max": 14.15,
+     "min": 3.8
+    },
+    "since_low": {
+     "n": 36,
+     "avg": 3.11,
+     "median": 3.14,
+     "max": 12.76,
+     "min": -3.12
+    },
+    "m3": {
+     "n": 36,
+     "avg": -1.19,
+     "median": -1.3,
+     "max": 7.14,
+     "min": -4.53
+    },
+    "y1": {
+     "n": 32,
+     "avg": 13.06,
+     "median": 11.4,
+     "max": 27.35,
+     "min": -3.01
+    },
+    "y3": {
+     "n": 26,
+     "avg": 13.35,
+     "median": 12.72,
+     "max": 21.29,
+     "min": 7.85
+    },
+    "y5": {
+     "n": 21,
+     "avg": 16.1,
+     "median": 15.79,
+     "max": 21.34,
+     "min": 11.92
+    },
+    "y10": {
+     "n": 12,
+     "avg": 17.69,
+     "median": 17.7,
+     "max": 20.89,
+     "min": 14.27
+    }
+   }
+  },
+  "Multi Cap": {
+   "Regular": {
+    "schemes": 33,
+    "nov": {
+     "n": 33,
+     "avg": 9.69,
+     "median": 9.79,
+     "max": 12.96,
+     "min": 4.9
+    },
+    "since_low": {
+     "n": 33,
+     "avg": 8.79,
+     "median": 9.28,
+     "max": 13.03,
+     "min": 4.38
+    },
+    "m3": {
+     "n": 32,
+     "avg": 1.71,
+     "median": 1.91,
+     "max": 5.96,
+     "min": -4.44
+    },
+    "y1": {
+     "n": 32,
+     "avg": 7.29,
+     "median": 6.55,
+     "max": 15.9,
+     "min": 0.25
+    },
+    "y3": {
+     "n": 23,
+     "avg": 13.16,
+     "median": 12.96,
+     "max": 18.23,
+     "min": 7.57
+    },
+    "y5": {
+     "n": 9,
+     "avg": 13.91,
+     "median": 13.97,
+     "max": 17.12,
+     "min": 10.07
+    },
+    "y10": {
+     "n": 5,
+     "avg": 15.18,
+     "median": 14.48,
+     "max": 17.38,
+     "min": 14.08
+    }
+   },
+   "Direct": {
+    "schemes": 33,
+    "nov": {
+     "n": 33,
+     "avg": 9.81,
+     "median": 9.91,
+     "max": 13.07,
+     "min": 4.97
+    },
+    "since_low": {
+     "n": 33,
+     "avg": 8.99,
+     "median": 9.46,
+     "max": 13.22,
+     "min": 4.58
+    },
+    "m3": {
+     "n": 32,
+     "avg": 2.03,
+     "median": 2.18,
+     "max": 6.27,
+     "min": -4.26
+    },
+    "y1": {
+     "n": 32,
+     "avg": 8.67,
+     "median": 8.04,
+     "max": 18.02,
+     "min": 1.13
+    },
+    "y3": {
+     "n": 23,
+     "avg": 14.55,
+     "median": 14.15,
+     "max": 19.52,
+     "min": 8.76
+    },
+    "y5": {
+     "n": 9,
+     "avg": 15.31,
+     "median": 14.91,
+     "max": 18.75,
+     "min": 11.4
+    },
+    "y10": {
+     "n": 5,
+     "avg": 16.32,
+     "median": 15.68,
+     "max": 18.52,
+     "min": 15.13
+    }
+   }
+  },
+  "Flexi Cap": {
+   "Regular": {
+    "schemes": 46,
+    "nov": {
+     "n": 46,
+     "avg": 10.56,
+     "median": 10.9,
+     "max": 13.24,
+     "min": 6.69
+    },
+    "since_low": {
+     "n": 46,
+     "avg": 10.68,
+     "median": 11.28,
+     "max": 15.32,
+     "min": 5.11
+    },
+    "m3": {
+     "n": 45,
+     "avg": 3.23,
+     "median": 3.47,
+     "max": 7.08,
+     "min": -2.93
+    },
+    "y1": {
+     "n": 41,
+     "avg": 5.51,
+     "median": 5.53,
+     "max": 16.3,
+     "min": -2.72
+    },
+    "y3": {
+     "n": 37,
+     "avg": 12.51,
+     "median": 12.66,
+     "max": 17.4,
+     "min": 5.62
+    },
+    "y5": {
+     "n": 27,
+     "avg": 11.74,
+     "median": 10.92,
+     "max": 18.43,
+     "min": 5.37
+    },
+    "y10": {
+     "n": 19,
+     "avg": 14.02,
+     "median": 13.86,
+     "max": 18.12,
+     "min": 10.68
+    }
+   },
+   "Direct": {
+    "schemes": 46,
+    "nov": {
+     "n": 46,
+     "avg": 10.67,
+     "median": 10.99,
+     "max": 13.34,
+     "min": 6.79
+    },
+    "since_low": {
+     "n": 46,
+     "avg": 10.87,
+     "median": 11.42,
+     "max": 15.42,
+     "min": 5.35
+    },
+    "m3": {
+     "n": 45,
+     "avg": 3.54,
+     "median": 3.79,
+     "max": 7.25,
+     "min": -2.43
+    },
+    "y1": {
+     "n": 42,
+     "avg": 6.58,
+     "median": 6.84,
+     "max": 18.06,
+     "min": -0.8
+    },
+    "y3": {
+     "n": 37,
+     "avg": 13.8,
+     "median": 13.65,
+     "max": 19.29,
+     "min": 7.37
+    },
+    "y5": {
+     "n": 27,
+     "avg": 12.95,
+     "median": 12.66,
+     "max": 19.21,
+     "min": 6.12
+    },
+    "y10": {
+     "n": 19,
+     "avg": 15.06,
+     "median": 14.89,
+     "max": 19.38,
+     "min": 11.3
+    }
+   }
+  },
+  "Large & Mid Cap": {
+   "Regular": {
+    "schemes": 37,
+    "nov": {
+     "n": 36,
+     "avg": 10.56,
+     "median": 10.61,
+     "max": 15.7,
+     "min": 5.1
+    },
+    "since_low": {
+     "n": 36,
+     "avg": 10.8,
+     "median": 10.96,
+     "max": 16.19,
+     "min": 5.35
+    },
+    "m3": {
+     "n": 36,
+     "avg": 2.03,
+     "median": 2.54,
+     "max": 8.02,
+     "min": -4.07
+    },
+    "y1": {
+     "n": 33,
+     "avg": 4.74,
+     "median": 4.29,
+     "max": 16.05,
+     "min": -4.47
+    },
+    "y3": {
+     "n": 26,
+     "avg": 12.92,
+     "median": 12.47,
+     "max": 22.26,
+     "min": 6.31
+    },
+    "y5": {
+     "n": 26,
+     "avg": 12.86,
+     "median": 12.62,
+     "max": 18.65,
+     "min": 7.97
+    },
+    "y10": {
+     "n": 20,
+     "avg": 14.29,
+     "median": 14.5,
+     "max": 17.6,
+     "min": 11.58
+    }
+   },
+   "Direct": {
+    "schemes": 37,
+    "nov": {
+     "n": 36,
+     "avg": 10.68,
+     "median": 10.71,
+     "max": 15.81,
+     "min": 5.2
+    },
+    "since_low": {
+     "n": 36,
+     "avg": 10.99,
+     "median": 11.21,
+     "max": 16.38,
+     "min": 5.48
+    },
+    "m3": {
+     "n": 36,
+     "avg": 2.34,
+     "median": 2.87,
+     "max": 8.32,
+     "min": -3.88
+    },
+    "y1": {
+     "n": 33,
+     "avg": 5.99,
+     "median": 5.85,
+     "max": 17.35,
+     "min": -3.43
+    },
+    "y3": {
+     "n": 26,
+     "avg": 14.16,
+     "median": 13.71,
+     "max": 23.65,
+     "min": 7.49
+    },
+    "y5": {
+     "n": 26,
+     "avg": 14.13,
+     "median": 14.07,
+     "max": 20.07,
+     "min": 8.85
+    },
+    "y10": {
+     "n": 20,
+     "avg": 15.48,
+     "median": 15.57,
+     "max": 19.12,
+     "min": 12.6
+    }
+   }
+  }
+ },
+ "flags": []
+}

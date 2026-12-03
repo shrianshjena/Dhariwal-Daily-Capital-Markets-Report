@@ -1,0 +1,421 @@
+{#- Kubeerra Market Brief · Monthly Review: A4 PDF, rendered with WeasyPrint.
+    Same tokens, fonts and disclosures as the daily brief. Every paragraph names its sources;
+    links go only to kubeerra.com pages and the firm's email address. -#}
+{%- set M = issue.meta -%}
+{%- set SANS = tokens.font.pdf.sans|safe -%}
+{%- set MONO = tokens.font.pdf.mono|safe -%}
+{%- macro srcs(ids) -%}{{ srcnames(ids)|join(", ") }}{%- endmacro -%}
+{%- macro para(p, cls="") -%}<p class="para {{ cls }}">{{ p.text|t }} <span class="srcin">{{ srcs(p.src) }}</span></p>{%- endmacro -%}
+{%- macro band(id, num, title, desc, newpage=False) -%}
+<div class="band{% if num == 1 %} first{% endif %}{% if newpage %} newpage{% endif %}" id="{{ id }}">
+<p class="mono accent">Part {{ num }} of 5</p>
+<h2>{{ title }}</h2>
+<p class="banddesc">{{ desc }}</p>
+</div>
+{%- endmacro -%}
+{%- macro sechead(num, label, headline) -%}
+<div class="sechead"><div class="rule"></div><p class="mono accent">{{ num }} · {{ label }}</p><h3>{{ headline|t }}</h3></div>
+{%- endmacro -%}
+{%- macro chg(v, d=2) -%}<span class="{{ v|dir }}">{{ fmt.arrow(v) }} {{ v|pct(d) }}</span>{%- endmacro -%}
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<title>{{ M.title }} · {{ M.period }}</title>
+<meta name="author" content="{{ pub.publisher }}">
+<meta name="description" content="{{ M.preheader }}">
+<style>
+{% for f in font_faces %}
+@font-face { font-family: '{{ f.family }}'; src: url('{{ f.path }}'); font-weight: {{ f.weight }}; font-style: normal; }
+{% endfor %}
+@page {
+  size: A4; margin: 17mm 15mm 17mm 15mm;
+  @bottom-left { content: "KUBEERRA MARKET BRIEF · MONTHLY REVIEW · {{ M.period|upper }}"; font-family: {{ MONO }}; font-size: 6.8pt; letter-spacing: 0.1em; color: {{ C.text.secondary }}; }
+  @bottom-right { content: "PAGE " counter(page) " OF " counter(pages); font-family: {{ MONO }}; font-size: 6.8pt; letter-spacing: 0.1em; color: {{ C.text.secondary }}; }
+}
+@page :first { margin-top: 0; }
+@page disc {
+  background: {{ C.brand.navy }}; margin: 13mm 14mm 15mm 14mm;
+  @bottom-left { content: "KUBEERRA MARKET BRIEF · IMPORTANT DISCLOSURES"; font-family: {{ MONO }}; font-size: 6.8pt; letter-spacing: 0.1em; color: {{ C.text.inverseSoft }}; }
+  @bottom-right { content: "PAGE " counter(page) " OF " counter(pages); font-family: {{ MONO }}; font-size: 6.8pt; letter-spacing: 0.1em; color: {{ C.text.inverseSoft }}; }
+}
+html { font-family: {{ SANS }}; font-size: 9.4pt; line-height: 1.5; color: {{ C.text.primary }}; }
+body { margin: 0; }
+h1, h2, h3, h4, p { margin: 0; }
+a { color: {{ C.brand.cobalt }}; text-decoration: underline; }
+.mono { font-family: {{ MONO }}; text-transform: uppercase; letter-spacing: 0.1em; font-size: 6.8pt; line-height: 1.5; }
+.accent { color: {{ C.brand.cobalt }}; }
+.up { color: {{ C.status.up }}; } .down { color: {{ C.status.down }}; } .flat { color: {{ C.text.secondary }}; }
+.masthead { background: {{ C.brand.navy }}; color: {{ C.text.inverse }}; margin: 0 -15mm; padding: 8mm 15mm 5.4mm 15mm; }
+.mast-row { display: table; width: 100%; }
+.mast-logo { display: table-cell; width: 17mm; vertical-align: middle; }
+.mast-logo img { width: 13mm; height: 13mm; display: block; }
+.mast-title { display: table-cell; vertical-align: middle; }
+.mast-title .mono { color: {{ C.text.inverseSoft }}; }
+.mast-title h1 { font-size: 23pt; line-height: 1.12; font-weight: 700; letter-spacing: -0.01em; color: {{ C.text.inverse }}; bookmark-level: none; }
+.mast-rule { width: 14mm; height: 2px; background: {{ C.brand.cobalt }}; margin: 4.5mm 0 2.2mm 0; }
+.mast-head { font-size: 14pt; line-height: 1.3; font-weight: 600; color: {{ C.text.inverse }}; }
+.mast-meta { color: {{ C.text.inverseSoft }}; margin-top: 1.6mm; }
+.regstrip { background: {{ C.surface.soft }}; margin: 0 -15mm; padding: 2.6mm 15mm 2.8mm 15mm; }
+.regstrip .asof { font-size: 8.4pt; line-height: 1.45; color: {{ C.text.secondary }}; }
+.glance { margin-top: 4.2mm; }
+.glance h2 { font-size: 14pt; font-weight: 700; bookmark-level: 1; bookmark-label: "At a glance"; }
+.glance ul { margin: 2mm 0 0 0; padding: 0; list-style: none; }
+.glance li { position: relative; padding-left: 5mm; margin-top: 1mm; font-size: 9.6pt; line-height: 1.43; }
+.glance li::before { content: ""; position: absolute; left: 0; top: 1.8mm; width: 1.6mm; height: 1.6mm; background: {{ C.brand.cobalt }}; }
+.srcin { font-size: 7.6pt; color: {{ C.text.secondary }}; }
+table.keys { width: 100%; border-collapse: collapse; table-layout: fixed; margin-top: 3.4mm; }
+table.keys td { vertical-align: top; border-top: 0.75pt solid {{ C.border.default }}; padding: 2mm 3mm 2mm 0; }
+.k-label { color: {{ C.text.secondary }}; }
+.k-value { font-size: 13.5pt; line-height: 1.2; font-weight: 700; margin-top: 0.9mm; white-space: nowrap; }
+.k-chg { font-size: 8.8pt; font-weight: 700; margin-top: 0.3mm; white-space: nowrap; }
+.keydate { margin-top: 3.4mm; background: {{ C.brand.paleBlue }}; border-left: 1.4mm solid {{ C.brand.cobalt }}; padding: 3mm 5mm 3.2mm; break-inside: avoid; }
+.keydate .mono { color: {{ C.brand.cobalt }}; font-weight: 700; }
+.keydate .kt { font-size: 10pt; line-height: 1.45; font-weight: 600; color: {{ C.brand.navy }}; margin-top: 1mm; }
+.keydate .km { font-size: 8pt; color: {{ C.text.secondary }}; margin-top: 1mm; }
+.contents { margin-top: 4mm; }
+.contents h2 { font-size: 11pt; font-weight: 700; bookmark-level: none; }
+.toc { columns: 3; column-gap: 7mm; margin-top: 1.2mm; }
+.toc .row { display: table; width: 100%; border-bottom: 0.75pt solid {{ C.border.default }}; break-inside: avoid; padding: 1.3mm 0; }
+.toc .row > span { display: table-cell; vertical-align: top; }
+.toc .n { width: 6mm; font-family: {{ MONO }}; font-weight: 700; color: {{ C.brand.cobalt }}; }
+.toc .t a { color: {{ C.text.primary }}; text-decoration: none; font-weight: 700; }
+.toc .p { width: 8mm; text-align: right; font-family: {{ MONO }}; font-size: 8pt; color: {{ C.text.secondary }}; }
+.toc .p a { color: {{ C.text.secondary }}; text-decoration: none; }
+.toc .p a::after { content: target-counter(attr(href), page); }
+.band { margin-top: 6.5mm; background: {{ C.surface.soft }}; border-left: 1.4mm solid {{ C.brand.cobalt }}; padding: 3.2mm 5mm 3.4mm 5mm; break-after: avoid; break-inside: avoid; }
+.band.first { break-before: page; margin-top: 0; }
+.band.newpage { break-before: page; margin-top: 0; }
+.band h2 { font-size: 17pt; line-height: 1.2; font-weight: 700; color: {{ C.brand.navy }}; margin-top: 0.6mm; bookmark-level: 1; }
+.banddesc { font-size: 8.8pt; color: {{ C.text.secondary }}; margin-top: 0.8mm; }
+.sec { margin-top: 5.4mm; }
+.keep { break-inside: avoid; }
+.sechead { break-inside: avoid; break-after: avoid; }
+.sechead .rule { width: 8mm; height: 2px; background: {{ C.brand.cobalt }}; margin-bottom: 2mm; }
+.sechead h3 { font-size: 12.6pt; line-height: 1.3; font-weight: 700; margin-top: 0.8mm; bookmark-level: 2; }
+p.para { margin-top: 2.2mm; }
+.chart { margin-top: 3mm; break-inside: avoid; }
+.chart .cap { color: {{ C.text.secondary }}; margin-bottom: 1mm; }
+.chart svg { display: block; width: 100%; }
+.legend { font-size: 8pt; color: {{ C.text.secondary }}; margin-top: 1mm; }
+.sw { display: inline-block; width: 2.6mm; height: 2.6mm; margin: 0 1mm 0 3mm; vertical-align: -0.3mm; }
+.sw.first { margin-left: 0; }
+table.data { width: 100%; border-collapse: collapse; margin-top: 3mm; }
+table.data th { font-family: {{ MONO }}; font-size: 6.6pt; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 400; color: {{ C.text.secondary }}; text-align: left; padding: 0 0 1.5mm 0; border-bottom: 0.75pt solid {{ C.border.default }}; }
+table.data th.r { text-align: right; }
+table.data td { padding: 1.4mm 0; border-bottom: 0.75pt solid {{ C.border.default }}; vertical-align: top; }
+table.data .r { text-align: right; padding-left: 2.5mm; white-space: nowrap; }
+table.data .name { font-weight: 600; }
+table.data tr { break-inside: avoid; }
+table.data tbody.grp { break-inside: avoid; }
+table.data tr.bench td { padding-top: 0; color: {{ C.text.secondary }}; font-size: 8.2pt; border-bottom: 0.75pt solid {{ C.border.default }}; }
+table.data tr.cat td { border-bottom: none; padding-bottom: 0.6mm; }
+.sub { display: block; font-size: 7.6pt; color: {{ C.text.secondary }}; font-weight: 400; }
+.subin { font-size: 7.4pt; color: {{ C.text.secondary }}; font-weight: 400; margin-left: 1mm; white-space: nowrap; }
+.region { font-family: {{ MONO }}; font-size: 6.6pt; letter-spacing: 0.08em; text-transform: uppercase; color: {{ C.text.secondary }}; }
+.note { font-size: 8.4pt; color: {{ C.text.secondary }}; margin-top: 2mm; }
+table.tiles { width: 100%; border-collapse: collapse; table-layout: fixed; margin-top: 3mm; break-inside: avoid; }
+table.tiles td { vertical-align: top; border-top: 0.75pt solid {{ C.border.default }}; padding: 2.1mm 3.5mm 2.1mm 0; }
+.tile-label { color: {{ C.text.secondary }}; }
+.tile-value { font-size: 14pt; line-height: 1.2; font-weight: 700; margin-top: 1.1mm; white-space: nowrap; }
+.tile-chg { font-size: 8.8pt; line-height: 1.3; font-weight: 700; margin-top: 0.4mm; }
+.tile-detail { font-size: 8pt; line-height: 1.35; color: {{ C.text.secondary }}; margin-top: 0.8mm; }
+table.barrows { width: 100%; border-collapse: collapse; table-layout: fixed; margin-top: 2mm; }
+table.barrows td { padding: 1.0mm 0; vertical-align: middle; font-size: 9pt; }
+table.barrows td.bn { width: 34%; padding-right: 3mm; }
+table.barrows td.bb { width: auto; }
+table.barrows td.bv { width: 12%; text-align: right; font-weight: 700; white-space: nowrap; }
+table.barrows td.bx { width: 13%; text-align: right; color: {{ C.text.secondary }}; white-space: nowrap; font-size: 8.4pt; }
+table.barrows th { font-family: {{ MONO }}; font-size: 6.6pt; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 400; color: {{ C.text.secondary }}; text-align: right; padding-bottom: 1mm; }
+.track { height: 2.8mm; background: {{ C.chart.track }}; }
+.fill { height: 2.8mm; }
+.box { margin-top: 3.2mm; background: {{ C.brand.paleBlue }}; border-left: 1.4mm solid {{ C.brand.cobalt }}; padding: 3.2mm 5mm; break-inside: avoid; }
+.box h4 { font-size: 11pt; font-weight: 700; color: {{ C.brand.navy }}; }
+.box ul { margin: 1.5mm 0 0 0; padding: 0; list-style: none; }
+.box li { margin-top: 1.4mm; padding-left: 4mm; position: relative; }
+.box li::before { content: ""; position: absolute; left: 0; top: 1.9mm; width: 1.4mm; height: 1.4mm; background: {{ C.brand.cobalt }}; }
+.box p { margin-top: 1.6mm; }
+.box.teal { background: {{ C.brand.paleTeal }}; border-left-color: {{ C.brand.teal }}; }
+.box.teal li::before { background: {{ C.brand.teal }}; }
+.why { margin-top: 2.5mm; }
+.why .mono { color: {{ C.brand.tealDark }}; margin-right: 1mm; }
+.pts { margin-top: 1mm; }
+.pt { display: table; width: 100%; border-top: 0.75pt solid {{ C.brand.paleBlue }}; padding: 1.4mm 0 0.3mm; }
+.pt:first-child { border-top: none; }
+.pt .l { display: table-cell; width: 26mm; font-family: {{ MONO }}; font-size: 6.8pt; letter-spacing: 0.08em; text-transform: uppercase; color: {{ C.brand.cobalt }}; padding-top: 0.6mm; }
+.pt .x { display: table-cell; }
+.grid2 { width: 100%; border-collapse: collapse; table-layout: fixed; margin-top: 2mm; }
+.grid2 > tbody > tr > td { vertical-align: top; width: 48%; padding: 0; }
+.grid2 > tbody > tr > td.gap { width: 4%; }
+.explain { margin-top: 3.5mm; break-inside: avoid; }
+.explain h4 { font-size: 11pt; font-weight: 700; }
+.explain table { width: 100%; border-collapse: collapse; table-layout: fixed; margin-top: 1.5mm; }
+.explain td { vertical-align: top; border-top: 0.75pt solid {{ C.border.default }}; padding: 1.8mm 3mm 1.8mm 0; width: 33.33%; }
+.explain .nm { font-weight: 700; }
+.talk { margin-top: 3.5mm; background: {{ C.brand.paleBlue }}; border-left: 1.4mm solid {{ C.brand.cobalt }}; padding: 3.6mm 5mm; break-inside: avoid; }
+.talk h4 { font-size: 11pt; font-weight: 700; color: {{ C.brand.navy }}; }
+.talk p { margin-top: 1.4mm; }
+table.agenda { width: 100%; border-collapse: collapse; margin-top: 3mm; }
+table.agenda td { padding: 1.6mm 0; border-bottom: 0.75pt solid {{ C.border.default }}; vertical-align: top; }
+table.agenda td.t { width: 46mm; font-family: {{ MONO }}; font-size: 7.4pt; letter-spacing: 0.06em; text-transform: uppercase; color: {{ C.text.secondary }}; padding-top: 1.9mm; }
+table.agenda td.t.key { color: {{ C.brand.cobalt }}; font-weight: 700; }
+.gloss { width: 100%; border-collapse: collapse; table-layout: fixed; margin-top: 2.5mm; }
+.gloss td { vertical-align: top; width: 33.33%; border-top: 0.75pt solid {{ C.border.default }}; padding: 1.6mm 4mm 1.6mm 0; font-size: 8.3pt; line-height: 1.4; }
+.gloss td:last-child { padding-right: 0; }
+.gloss .nm { font-weight: 700; color: {{ C.brand.navy }}; }
+.learn { margin-top: 1.6mm; font-size: 8.6pt; }
+.learn .mono { color: {{ C.text.secondary }}; margin-right: 1.5mm; }
+.disclosure { page: disc; break-before: page; color: {{ C.text.inverseSoft }}; }
+.disclosure h2 { color: {{ C.text.inverse }}; font-size: 17pt; font-weight: 700; bookmark-level: 1; }
+.disclosure .regline { color: {{ C.text.inverse }}; font-size: 12pt; line-height: 1.32; font-weight: 600; margin-top: 2mm; }
+.disclosure .dcols { column-count: 2; column-gap: 7mm; margin-top: 3mm; column-fill: balance; }
+.disclosure .dsec { break-inside: avoid; margin-bottom: 1.9mm; }
+.disclosure .dsec .mono { color: {{ C.text.inverse }}; font-size: 6.4pt; }
+.disclosure .dsec p { font-size: 7.25pt; line-height: 1.38; margin-top: 0.7mm; }
+.disclosure .warning { color: {{ C.text.inverse }}; font-weight: 700; font-size: 12pt; line-height: 1.35; margin-top: 2.5mm; padding: 2.6mm 0; border-top: 0.75pt solid {{ C.border.inverse }}; border-bottom: 0.75pt solid {{ C.border.inverse }}; }
+.disclosure .contact { font-size: 7.4pt; margin-top: 2mm; }
+.disclosure a { color: {{ C.text.inverseLink }}; }
+.disclosure .rule { width: 14mm; height: 2px; background: {{ C.brand.cobalt }}; margin: 0 0 3mm 0; }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+<div class="mast-row">
+<div class="mast-logo"><img src="{{ pub.assets.logo_pdf_local }}" alt="Kubeerra logo"></div>
+<div class="mast-title">
+<p class="mono">Kubeerra Market Brief · {{ M.period }}</p>
+<h1>{{ M.masthead }}</h1>
+</div>
+</div>
+<div class="mast-rule"></div>
+<p class="mast-head">{{ M.headline|t }}</p>
+<p class="mono mast-meta">Published {{ M.published }} · Markets, policy and mutual funds</p>
+</header>
+<div class="regstrip">
+<p class="asof">{{ M.data_note }}</p>
+</div>
+
+<section class="glance">
+<h2>At a glance</h2>
+<ul>
+{% for g in issue.glance %}<li>{{ g.text|t }} <span class="srcin">{{ srcs(g.src) }}</span></li>
+{% endfor %}
+</ul>
+</section>
+
+{%- set gold = issue.commodities.tiles[2] -%}
+<table class="keys">
+<tr>
+{% for r in idx[:4] %}<td><p class="mono k-label">{{ r.name }}</p><p class="k-value">{{ r.nov|level }}</p><p class="k-chg">{{ chg(r.chg) }} <span class="flat">in Nov</span></p></td>
+{% endfor %}
+</tr>
+<tr>
+<td><p class="mono k-label">{{ idx[4].name }}</p><p class="k-value">{{ idx[4].nov|level }}</p><p class="k-chg">{{ chg(idx[4].chg) }} <span class="flat">in Nov</span></p></td>
+<td><p class="mono k-label">Gold 999 (IBJA), 10 g</p><p class="k-value">{{ gold.value }}</p><p class="k-chg"><span class="down">▼ {{ gold.change }}</span> <span class="flat">in Nov</span></p></td>
+<td><p class="mono k-label">USD/INR, 30 Nov</p><p class="k-value">92.35</p><p class="k-chg"><span class="up">▲ Rupee +2.79%</span></p></td>
+<td><p class="mono k-label">Foreign investors, Nov</p><p class="k-value">₹1,35,884 cr</p><p class="k-chg"><span class="flat">net buying, provisional</span></p></td>
+</tr>
+</table>
+
+{%- set KD = issue.key_date -%}
+<div class="keydate"><p class="mono">{{ KD.kicker }}</p><p class="kt">{{ KD.text|t }} <span class="srcin">{{ srcs(KD.src) }}</span></p><p class="km">{{ KD.more }}</p></div>
+
+<section class="contents">
+<h2>Contents</h2>
+<div class="toc">
+{% for n, id, t in [(1, "p1", "The month in markets"), (2, "p2", "Government and policy"), (3, "p3", "Mutual fund industry"), (4, "p4", "Equity categories"), (5, "p5", "Dates ahead and glossary"), ("D", "disclosures", "Important disclosures")] %}
+<div class="row"><span class="n">{{ n }}</span><span class="t"><a href="#{{ id }}">{{ t }}</a></span><span class="p"><a href="#{{ id }}"></a></span></div>
+{% endfor %}
+</div>
+</section>
+
+{#- Part 1 -#}
+{{ band("p1", 1, "The month in markets", "Indian shares, sectors, money flows, the rupee and bonds, commodities and world markets in November") }}
+{%- set T = issue.turnaround -%}
+<section class="sec">
+{{ sechead("1.1", "From the October low", T.headline) }}
+{% for p in T.paras %}{{ para(p) }}{% endfor %}
+<table class="grid2"><tr>
+<td><div class="chart"><p class="mono cap">NIFTY 50 · change in each month, February to November 2026</p>{{ charts.monthly }}</div></td>
+<td class="gap"></td>
+<td><div class="chart"><p class="mono cap">NIFTY 50 · daily closes, 31 Aug to 3 Dec</p>{{ charts.line }}</div></td>
+</tr></table>
+<p class="note">Month-end and daily closes from NSE's daily index files; 30 Nov and 3 Dec from market-close reports (Finology; HDFC Sky and Reuters). The record high is intraday (Upstox).</p>
+<table class="data keep">
+<tr><th>Index</th><th class="r">30 Oct</th><th class="r">30 Nov</th><th class="r">Points</th><th class="r">November</th></tr>
+{% for r in idx %}<tr><td class="name">{{ r.name }}</td><td class="r">{{ r.oct|level }}</td><td class="r">{{ r.nov|level }}</td><td class="r">{{ fmt.points(r.pts) }}</td><td class="r">{{ chg(r.chg) }}</td></tr>
+{% endfor %}
+</table>
+<p class="note">Sources: {{ srcs(["nse_hist", "hdfcsky_30oct", "finology_30nov"]) }}. {{ issue.indices.check|t }}</p>
+<div class="box teal"><h4>This week so far</h4><p>{{ T.week.text|t }} <span class="srcin">{{ srcs(T.week.src) }}</span></p></div>
+</section>
+
+{%- set SC = issue.sectors -%}
+<section class="sec keep">
+{{ sechead("1.2", "Sectors", SC.headline) }}
+{%- set mx = SC.rows|map(attribute="nov")|max -%}
+<table class="barrows">
+<tr><th style="text-align:left">Index</th><th></th><th>November</th><th>1 year</th></tr>
+{% for r in SC.rows %}<tr><td class="bn">{{ r.name }}</td><td class="bb"><div class="track"><div class="fill" style="width: {{ (r.nov / mx * 100)|round(1) }}%; background: {{ C.status.up }};"></div></div></td><td class="bv up">{{ r.nov|pct }}</td><td class="bx">{{ r.y1|pct }}</td></tr>
+{% endfor %}
+</table>
+<p class="note">{{ SC.note }} Source: {{ srcs(SC.src) }}.</p>
+</section>
+
+{%- set FL = issue.flows -%}
+<section class="sec">
+{{ sechead("1.3", "Money flows", FL.headline) }}
+<div class="chart"><p class="mono cap">Net buying in the cash market, ₹ crore (provisional)</p>{{ charts.flows }}
+<p class="legend"><span class="sw first" style="background: {{ C.brand.cobalt }}"></span>Foreign institutions <span class="sw" style="background: {{ C.brand.teal }}"></span>Domestic institutions</p>
+<p class="note">{{ FL.note }}</p></div>
+{% for p in FL.paras %}{{ para(p) }}{% endfor %}
+</section>
+
+{%- set RB = issue.rupee_bonds -%}
+<section class="sec keep">
+{{ sechead("1.4", "Rupee and bonds", RB.headline) }}
+<table class="tiles"><tr>
+{% for t in RB.tiles %}<td><p class="mono tile-label">{{ t.label|t }}</p><p class="tile-value">{{ t.value }}</p><p class="tile-chg {{ t.dir }}">{{ t.change|t }}</p><p class="tile-detail">{{ t.detail|t }}</p></td>
+{% endfor %}
+</tr></table>
+{% for p in RB.paras %}{{ para(p) }}{% endfor %}
+</section>
+
+{%- set CM = issue.commodities -%}
+<section class="sec keep">
+{{ sechead("1.5", "Commodities", CM.headline) }}
+<table class="tiles"><tr>
+{% for t in CM.tiles %}<td><p class="mono tile-label">{{ t.label|t }}</p><p class="tile-value {% if t.value.startswith('−') %}down{% endif %}">{{ t.value }}</p><p class="tile-chg {{ t.dir }}">{{ t.change|t }}</p><p class="tile-detail">{{ t.detail|t }}</p></td>
+{% endfor %}
+</tr></table>
+{% for p in CM.paras %}{{ para(p) }}{% endfor %}
+</section>
+
+{%- set GL = issue.global -%}
+<section class="sec">
+{{ sechead("1.6", "World markets", GL.headline) }}
+<table class="data keep">
+<tr><th>Market</th><th>Index</th><th class="r">November</th></tr>
+{% for r in GL.rows %}<tr><td><span class="region">{{ r.region }}</span></td><td class="name">{{ r.name }}</td><td class="r">{{ chg(r.nov, r.get("dec", 2)) }}</td></tr>
+{% endfor %}
+</table>
+<p class="note">{{ GL.note }} Sources: {{ srcs(["ycharts", "sumitrust", "shanghai_30oct", "shanghai_30nov", "nse_hist", "finology_30nov"]) }}.</p>
+{% for p in GL.paras %}{{ para(p) }}{% endfor %}
+</section>
+
+{#- Part 2 -#}
+{{ band("p2", 2, "Government and policy", "The RBI decides on Friday; growth, tax collections and a change to how derivatives settle") }}
+{%- set R = issue.policy.rbi -%}
+<section class="sec">
+{{ sechead("2.1", "RBI policy", R.headline) }}
+{% for p in R.paras %}{{ para(p) }}{% endfor %}
+<div class="box"><h4>What economists and analysts expect</h4>
+<ul>{% for e in R.expectations %}<li>{{ e.text|t }} <span class="srcin">{{ srcs(e.src) }}</span></li>{% endfor %}</ul>
+<p class="note">Expectations are those of the named sources, not of Kubeerra, which makes no forecast.</p></div>
+<p class="why"><span class="mono">Why it matters</span>{{ R.why|t }}</p>
+</section>
+
+{%- set G = issue.policy.growth -%}
+<section class="sec keep">
+{{ sechead("2.2", "Growth and tax collections", G.headline) }}
+{% for p in G.paras %}{{ para(p) }}{% endfor %}
+</section>
+
+{%- set CA = issue.policy.cas -%}
+<section class="sec keep">
+{{ sechead("2.3", "Market structure", CA.headline) }}
+<div class="box teal"><div class="pts">
+{% for pt in CA.points %}<div class="pt"><span class="l">{{ pt.label }}</span><span class="x">{{ pt.text|t }} <span class="srcin">{{ srcs(pt.src) }}</span></span></div>{% endfor %}
+</div></div>
+{{ para(issue.policy.statement) }}
+</section>
+
+{#- Part 3 -#}
+{%- set MF = issue.mf -%}
+{{ band("p3", 3, "Mutual fund industry", "AMFI's figures for " ~ MF.month ~ ", the latest published. " ~ MF.next) }}
+<section class="sec">
+{{ sechead("3.1", "Industry", MF.headline) }}
+<table class="tiles">
+{% for row in MF.tiles|batch(3) %}<tr>{% for t in row %}<td><p class="mono tile-label">{{ t.label|t }}</p><p class="tile-value">{{ t.value|t }}</p><p class="tile-detail">{{ t.change|t }}</p></td>{% endfor %}</tr>
+{% endfor %}
+</table>
+<table class="data keep">
+<tr><th>October 2026, ₹ crore</th><th class="r">Money in</th><th class="r">Money out</th><th class="r">Net flow</th><th class="r">Assets</th></tr>
+{% for f in MF.flows %}<tr><td class="name">{{ f.name }}</td><td class="r">{{ f.gross_in|ind }}</td><td class="r">{{ f.out|ind }}</td><td class="r {{ f.net|dir }}">{{ fmt.sign(f.net) }}{{ f.net|ind }}</td><td class="r">{{ f.aum|ind }}</td></tr>
+{% endfor %}
+</table>
+<p class="note">Money in is gross sales (lump sums, SIP instalments and switches in); money out is redemptions. Source: {{ srcs(["amfi_report"]) }}.</p>
+{% for p in MF.paras %}{{ para(p) }}{% endfor %}
+<table class="grid2 keep"><tr>
+<td><div class="chart"><p class="mono cap">SIP contributions, ₹ crore, April to October 2026</p>{{ charts.sip }}</div></td>
+<td class="gap"></td>
+<td><div class="chart"><p class="mono cap">Net inflows in October, ₹ crore</p>
+{%- set cmx = MF.categories|map(attribute="net")|max -%}
+<table class="barrows">
+{% for c in MF.categories %}<tr><td class="bn">{{ c.name }}</td><td class="bb"><div class="track"><div class="fill" style="width: {{ (c.net / cmx * 100)|round(1) }}%; background: {{ C.brand.cobalt }};"></div></div></td><td class="bv" style="width: 18%">{{ c.net|ind }}</td></tr>
+{% endfor %}
+</table></div></td>
+</tr></table>
+<p class="note">SIP trend and category flows: {{ srcs(["amfi_note", "amfi_report"]) }}.</p>
+</section>
+
+{#- Part 4 -#}
+{%- set CT = issue.categories -%}
+{{ band("p4", 4, "How the six equity categories performed", "Category averages and benchmarks to 30 November 2026. No scheme is named; this is not a recommendation.") }}
+<section class="sec">
+{{ sechead("4.1", "Category returns", CT.headline) }}
+<p class="para">{{ CT.intro|t }}</p>
+<table class="data cats">
+<thead><tr><th>Category</th>{% for k, lab in cat_keys %}<th class="r">{{ lab }}</th>{% endfor %}</tr></thead>
+{% for r in cat_rows %}
+<tbody class="grp"><tr class="cat"><td class="name">{{ r.name }} <span class="subin">{{ r.schemes }} schemes</span></td>{% for k, lab in cat_keys %}<td class="r">{% if r.vals[k] is not none %}<span class="{{ r.vals[k]|dir }}">{{ r.vals[k]|pct }}</span>{% else %}<span class="flat">n/a</span>{% endif %}</td>{% endfor %}</tr>
+<tr class="bench"><td>{{ r.bench.name }}</td>{% for k, lab in cat_keys %}<td class="r">{% if r.bench.get(k) is not none %}{{ r.bench[k]|pct }}{% endif %}</td>{% endfor %}</tr></tbody>
+{% endfor %}
+</table>
+{%- set lc = cat_rows|selectattr("name", "equalto", "Large Cap")|first -%}
+<p class="note">Regular plans, Growth option, averages of the schemes with a NAV at the start of each period ({{ lc.n.y10 }} of {{ lc.schemes }} large cap schemes have 10 years). 3, 5 and 10 years are annualised. Benchmarks are total return indices from NSE Indices; their 3-month and 10-year figures are not in the source. Sources: {{ srcs(CT.src) }}.</p>
+<div class="chart"><p class="mono cap">November returns within each category: lowest to highest scheme (bar), average (dot), benchmark (tick)</p>{{ charts.ranges }}</div>
+<ul class="note" style="padding-left: 4mm; margin-top: 2mm;">{% for n in CT.notes %}<li style="margin-top: 1mm;">{{ n|t }}</li>{% endfor %}</ul>
+{%- set EX = CT.explainer -%}
+<div class="explain"><h4>{{ EX.title }}</h4>
+<table>{% for row in EX.points|batch(3) %}<tr>{% for pt in row %}<td><span class="nm">{{ pt.name }}.</span> {{ pt.text }}</td>{% endfor %}</tr>{% endfor %}</table>
+<p class="note">{{ EX.note }} Sources: {{ srcs(EX.src) }}.</p></div>
+</section>
+
+{#- Part 5: the calendar, a glossary and the talk box, together on one page -#}
+{%- set GLO = issue.glossary -%}
+{{ band("p5", 5, "Dates ahead and glossary", "What is scheduled over the coming weeks, and the words used in this issue") }}
+<section class="sec keep" style="margin-top: 3mm;">
+<table class="agenda" style="margin-top: 0;">
+{% for c in issue.calendar %}<tr><td class="t{% if c.get('key') %} key{% endif %}">{{ c.when }}</td><td>{{ c.what|t }}{% if c.src %} <span class="srcin">{{ srcs(c.src) }}</span>{% endif %}</td></tr>
+{% endfor %}
+</table>
+</section>
+<section class="explain keep" style="margin-top: 5mm;">
+<h4>{{ GLO.title }}</h4>
+<table class="gloss">
+{% for row in GLO.terms|sort(attribute="term")|batch(3) %}<tr>{% for g in row %}<td><span class="nm">{{ g.term }}.</span> {{ g.text|t }}</td>{% endfor %}</tr>
+{% endfor %}
+</table>
+</section>
+<div class="talk"><h4>{{ pub.talk.title }}</h4><p>{{ pub.talk.text }}</p>
+<p>{% for k in pub.talk.links %}<a href="{{ kb[k].url }}">{{ kb[k].name }}</a> · {% endfor %}<a href="mailto:{{ pub.contacts.email }}">{{ pub.contacts.email }}</a></p>
+<p class="learn"><span class="mono">Kubeerra guides</span>{% for b in kb.blogs if b.url in GLO.learn %}<a href="{{ b.url }}">{{ b.name|replace("Kubeerra guide: ", "") }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p></div>
+
+<section class="disclosure" id="disclosures">
+<div class="rule"></div>
+<h2>Important disclosures</h2>
+<p class="regline">{{ pub.publisher }}<br>{{ pub.registration.tagline }} · {{ pub.registration.arn }} · EUIN {{ pub.registration.euin }}</p>
+<div class="dcols">
+{% for d in pub.disclosures %}<div class="dsec"><p class="mono">{{ d.title }}</p>{% for ptxt in d.paras %}<p>{{ ptxt }}</p>{% endfor %}</div>
+{% endfor %}
+</div>
+<p class="warning">{{ pub.standard_warning }}</p>
+<p class="contact">Phone {{ pub.contacts.phone|t }} · WhatsApp {{ pub.contacts.whatsapp|t }} · <a href="mailto:{{ pub.contacts.email }}">{{ pub.contacts.email }}</a> · {{ pub.contacts.hours }}<br>{{ pub.contacts.address }}</p>
+<p class="contact">{% for l in pub.links %}<a href="{{ l.url }}">{{ l.label|nb }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+{% if issue.meta.audience == "client" and pub.get('unsubscribe') %}<p class="contact">{{ pub.unsubscribe }} <a href="mailto:{{ pub.contacts.email }}?subject=Unsubscribe">{{ pub.contacts.email }}</a>.</p>{% endif %}
+</section>
+
+</body>
+</html>

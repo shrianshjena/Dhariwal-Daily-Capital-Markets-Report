@@ -1,0 +1,48 @@
+{%- set M = issue.meta -%}
+{%- set R = issue.policy.rbi -%}
+*{{ pub.publisher }} · {{ pub.registration.tagline }} · {{ pub.registration.arn }}*
+*Kubeerra Market Brief · Monthly Review* · {{ M.period }} · published {{ M.published_short }}
+
+*{{ M.headline }}*
+
+*Indian markets* (30 Oct to 30 Nov)
+{% for r in idx %}• {{ r.name }}: {{ r.nov|level }} ({{ fmt.arrow(r.chg) }} {{ r.chg|pct }})
+{% endfor %}
+• From its 8 Oct low of 22,231.80 the NIFTY 50 rose {{ '%.2f'|format(nov_low_gain) }}%; it ended 0.84% below its record intraday high of 26,373.20 (Upstox)
+• Strongest sectors: Realty +21.03%, Bank +18.47%; weakest: Metal +1.79%, Media +2.25% (NSE Indices, total return)
+• This week: NIFTY 50 25,648.50 on Thu 3 Dec, three sessions lower ahead of the RBI decision
+
+*Money flows* (November, provisional)
+• Foreign institutions: +₹1,35,884 crore (October −₹45,162 crore)
+• Domestic institutions: −₹57,760 crore (October +₹62,220 crore)
+
+*Rupee, bonds and commodities* (November)
+• USD/INR 92.35 (provisional), rupee 2.79% stronger
+• 10-year G-Sec yield about 7.31%, from 7.42%
+• Brent crude down almost 19% (Reuters)
+• Gold 999 (IBJA) ₹1,25,131 per 10 g (▼ −10.66%)
+
+*World* (November)
+• S&P 500 −3.00%, Nasdaq −3.71% (YCharts); Nikkei 225 −5.1% (SuMi TRUST); Shanghai Composite +2.10%
+
+*Friday 4 Dec: RBI decision, around 10 AM*
+• Repo rate 5.50%; October inflation 6.09% (provisional), food 8.94%
+• All 14 economists in a Moneycontrol survey expected a 25 bp rise to 5.75%; Reuters: some analysts expect 50 bp
+_Expectations are those of the named sources, not of Kubeerra._
+
+*From Monday 7 Dec: new expiry settlement rules*
+• Expiring futures and options settle on 30-minute average prices instead of closing auction prices; the closing auction stays, shortened to 3:30 to 3:40 PM (Business Standard, Zerodha)
+
+*Mutual funds* (October, AMFI)
+• Industry assets ₹83.39 lakh crore; SIP contributions ₹32,160 crore
+• Equity funds: net inflow ₹32,994 crore, the 68th month in a row
+
+*Fund category averages against their benchmarks* (Regular plans, from AMFI NAVs; no schemes named)
+{% for r in cat_rows %}• {{ r.name }}: November {{ r.avg|pct }} ({{ r.bench.name }} {{ r.bench.nov|pct }}); 1 year {{ r.vals.y1|pct }} ({{ r.bench.y1|pct }})
+{% endfor %}
+_Past performance may or may not be sustained in future. Not a recommendation of any category or scheme._
+
+The full newsletter with charts and sources is in the PDF.
+_{{ pub.disclosures_short }}_
+{{ pub.standard_warning }}
+Kubeerra disclaimer: {{ kb.disclaimer.url }}

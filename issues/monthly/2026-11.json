@@ -1,0 +1,1208 @@
+{
+  "meta": {
+    "id": "2026-11",
+    "title": "Kubeerra Market Brief · Monthly Review",
+    "period": "November 2026",
+    "published": "Thursday 3 December 2026",
+    "published_short": "3 Dec 2026",
+    "audience": "client",
+    "subject": "Kubeerra Market Brief · Monthly Review, November 2026: the NIFTY 50's largest monthly gain since April 2020, and the RBI decides on Friday",
+    "preheader": "The NIFTY 50 rose 13.44% in November, foreign investors bought a net ₹1,35,884 crore (provisional), and the RBI announces its policy on Friday 4 December.",
+    "data_note": "Market figures are to Monday 30 November 2026 unless stated; this week's closes are to Thursday 3 December. Mutual fund industry figures are AMFI's for October 2026, the latest published.",
+    "fetched": "All pages fetched on 3 Dec 2026 between 5:10 PM and 6:00 PM IST unless a source says otherwise.",
+    "masthead": "Monthly Review",
+    "headline": "The NIFTY 50's largest monthly gain since April 2020"
+  },
+  "sources": {
+    "nse_hist": {
+      "name": "NSE daily index files",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_30102026.csv",
+      "fetched": "stored in data/index-history.csv (each row from the NSE file or a named market-close report on the day)"
+    },
+    "finology_30nov": {
+      "name": "Finology",
+      "url": "https://ticker.finology.in/discover/market-update/stock-market-today-30-november-2026",
+      "fetched": "3 Dec 2026"
+    },
+    "hdfcsky_30oct": {
+      "name": "HDFC Sky",
+      "url": "https://hdfcsky.com/news/market-close-report-today-october-30-2026-nifty-sensex-rise-for-second-straight-session",
+      "fetched": "3 Dec 2026"
+    },
+    "marketcalls": {
+      "name": "Marketcalls",
+      "url": "https://www.marketcalls.in/futures-and-options/nifty-monthly-report-november-2026.html",
+      "fetched": "3 Dec 2026"
+    },
+    "reuters_3dec": {
+      "name": "Reuters via Business Recorder",
+      "url": "https://www.brecorder.com/news/40451918/indian-shares-extend-losses-on-caution-ahead-of-rbi-policy-rate-sensitives-drag",
+      "fetched": "3 Dec 2026"
+    },
+    "hdfcsky_3dec": {
+      "name": "HDFC Sky",
+      "url": "https://hdfcsky.com/news/sensex-falls-263-pts-nifty-ends-at-25648-as-investors-await-rbi-policy-decision-december-3-2026",
+      "fetched": "3 Dec 2026"
+    },
+    "upstox_record": {
+      "name": "Upstox",
+      "url": "https://upstox.com/news/market-news/stocks/nifty-50-just-1-000-points-shy-of-record-high-can-dalal-street-end-2026-on-a-high-5-factors-to-watch/article-203361/",
+      "fetched": "3 Dec 2026"
+    },
+    "outlook_nov": {
+      "name": "Outlook Business",
+      "url": "https://www.outlookbusiness.com/markets/nifty-eyes-best-november-returns-since-1993-while-asian-peers-enter-bear-markets",
+      "fetched": "3 Dec 2026"
+    },
+    "nse_dashboard": {
+      "name": "NSE Indices, Index Dashboard (30 Nov 2026)",
+      "url": "https://www.niftyindices.com/Index_Dashboard/Index_Dashboard_NOV2026.pdf",
+      "fetched": "3 Dec 2026"
+    },
+    "tapetide": {
+      "name": "Tapetide (exchange provisional data)",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-11",
+      "fetched": "3 Dec 2026"
+    },
+    "zeebiz_fii": {
+      "name": "Zee Business",
+      "url": "https://www.zeebiz.com/market-news/news-fiis-buy-record-rs-136-lakh-crore-in-november-after-16-months-of-selling-why-are-foreign-investors-back-on-d-street-406237",
+      "fetched": "3 Dec 2026 (headline from search; page did not load)"
+    },
+    "pti_fpi": {
+      "name": "PTI via Outlook Business",
+      "url": "https://www.outlookbusiness.com/markets/fpis-make-record-154-lakh-cr-investment-in-indian-equities-in-november",
+      "fetched": "3 Dec 2026"
+    },
+    "pti_rupee_30oct": {
+      "name": "PTI via HDFC Sky",
+      "url": "https://hdfcsky.com/news/rupee-rises-33-paise-to-close-at-94-93-against-us-dollar",
+      "fetched": "3 Dec 2026 (search result)"
+    },
+    "pti_rupee_30nov": {
+      "name": "PTI via Deccan Herald",
+      "url": "https://www.deccanherald.com/business/markets/rupee-rebounds-65-paise-to-close-at-9235-against-us-dollar-4236402",
+      "fetched": "3 Dec 2026"
+    },
+    "te_yield": {
+      "name": "Trading Economics",
+      "url": "https://tradingeconomics.com/india/government-bond-yield/news/601827",
+      "fetched": "3 Dec 2026"
+    },
+    "amfi_note": {
+      "name": "AMFI monthly note, October 2026 (with Crisil)",
+      "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_October2026_cd03bc1103.pdf",
+      "fetched": "3 Dec 2026"
+    },
+    "amfi_report": {
+      "name": "AMFI monthly report, October 2026",
+      "url": "https://portal.amfiindia.com/spages/amoct2026repo.pdf",
+      "fetched": "3 Dec 2026"
+    },
+    "amfi_nav": {
+      "name": "AMFI NAV history",
+      "url": "https://portal.amfiindia.com/DownloadNAVHistoryReport_Po.aspx?tp=1&frmdt=26-Nov-2026&todt=30-Nov-2026",
+      "fetched": "3 Dec 2026"
+    },
+    "reuters_oil": {
+      "name": "Reuters via Global Banking and Finance",
+      "url": "https://www.globalbankingandfinance.com/oil-falls-marks-first-monthly-loss-since-june-middle-east-20261130/",
+      "fetched": "3 Dec 2026"
+    },
+    "ibja": {
+      "name": "IBJA",
+      "url": "https://ibjarates.com/index.aspx",
+      "fetched": "30 Nov rates 3 Dec 2026; 30 Oct rates from IBJA's 30-day rate PDF, 6 Nov 2026 (data/ibja-rates.csv)"
+    },
+    "ycharts": {
+      "name": "YCharts",
+      "url": "https://get.ycharts.com/resources/blog/monthly-market-wrap/",
+      "fetched": "3 Dec 2026"
+    },
+    "sumitrust": {
+      "name": "Sumitomo Mitsui Trust Asset Management",
+      "url": "https://row.sumitrust-am.com/news-insights/news/market-review-november-2026",
+      "fetched": "3 Dec 2026"
+    },
+    "shanghai_30oct": {
+      "name": "ad-hoc-news",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/shanghai-composite-drops-1-44-prozent-to-3-599-02-at-october-30-close/70436410",
+      "fetched": "3 Dec 2026"
+    },
+    "shanghai_30nov": {
+      "name": "Journalarta",
+      "url": "https://journalarta.com/en/2026/12/01/shanghai-composite-rises-1-89-as-beijing-pledges-equity-market-support/",
+      "fetched": "3 Dec 2026"
+    },
+    "reuters_us": {
+      "name": "Reuters via The Korea Times",
+      "url": "https://www.koreatimes.co.kr/world/20261128/global-markets-rally-as-end-of-bruising-month-approaches",
+      "fetched": "3 Dec 2026"
+    },
+    "kitco_fed": {
+      "name": "Kitco News",
+      "url": "https://www.kitco.com/news/article/2026-12-02/gold-gains-54-silver-jumps-over-3-despite-rising-yields-hawkish-fed",
+      "fetched": "2 Dec 2026 article, cited in the 3 Dec morning Kubeerra Market Brief"
+    },
+    "univest_rbi": {
+      "name": "Univest",
+      "url": "https://univest.in/blogs/rbi-policy-december-2026-preview",
+      "fetched": "3 Dec 2026"
+    },
+    "newsbytes_poll": {
+      "name": "NewsBytes, citing a Moneycontrol survey",
+      "url": "https://www.newsbytesapp.com/news/business/rbi-to-raise-repo-rate-by-25bps-in-december-survey/story",
+      "fetched": "3 Dec 2026"
+    },
+    "dd_cpi": {
+      "name": "DD India",
+      "url": "https://ddindia.co.in/2026/11/retail-inflation-rises-to-6-09-percent-in-october-food-inflation-at-8-94-percent-goverment-data/",
+      "fetched": "3 Dec 2026 (search result)"
+    },
+    "dd_gdp": {
+      "name": "DD News, MoSPI data",
+      "url": "https://ddnews.gov.in/en/indias-gdp-grows-7-9-in-july-september-quarter-beats-estimates-pm-modi-calls-country-a-global-bright-spot/",
+      "fetched": "3 Dec 2026"
+    },
+    "dd_gst": {
+      "name": "DD India",
+      "url": "https://ddindia.co.in/2026/12/indias-gross-gst-collections-rise-27-2-to-rs-2-16-lakh-crore-in-november-net-revenue-up-16-8/",
+      "fetched": "3 Dec 2026"
+    },
+    "bs_cas": {
+      "name": "Business Standard",
+      "url": "https://www.business-standard.com/markets/stock-market-news/sebi-s-cas-changes-may-revive-participation-on-expiry-days-analysts-126101601329_1.html",
+      "fetched": "3 Dec 2026"
+    },
+    "findoc_cas": {
+      "name": "Findoc",
+      "url": "https://www.findoc.com/blog/sebi-30-minute-vwap-fno-expiry-settlement-cas-december-7",
+      "fetched": "3 Dec 2026"
+    },
+    "bt_cas": {
+      "name": "Business Today",
+      "url": "https://www.businesstoday.in/personal-finance/story/your-fds-stocks-and-mutual-funds-in-one-statement-5-ways-rbis-cas-move-can-help-you-560189-2026-10-08",
+      "fetched": "3 Dec 2026"
+    },
+    "angel_cat": {
+      "name": "Angel One, summarising SEBI's February 2026 circular",
+      "url": "https://www.angelone.in/news/mutual-funds/sebi-updates-mutual-fund-categorisation-framework",
+      "fetched": "3 Dec 2026"
+    },
+    "amfi_cat": {
+      "name": "AMFI",
+      "url": "https://www.amfiindia.com/otherdata/categorisation-of-stocks",
+      "fetched": "3 Dec 2026"
+    },
+    "outlook_cas": {
+      "name": "Outlook Business",
+      "url": "https://www.outlookbusiness.com/markets/sebi-reworks-closing-auction-weeks-after-launch-ends-its-say-in-derivatives-settlement",
+      "fetched": "3 Dec 2026 (headline from search)"
+    },
+    "sebi_cat": {
+      "name": "SEBI, circular on categorisation of mutual fund schemes, 26 Feb 2026",
+      "url": "https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html",
+      "fetched": "3 Dec 2026"
+    },
+    "zerodha_cas": {
+      "name": "Zerodha Z-Connect",
+      "url": "https://zerodha.com/z-connect/updates/changes-to-closing-auction-session-cas-from-december-7-2026",
+      "fetched": "3 Dec 2026"
+    },
+    "tapetide_cal": {
+      "name": "Tapetide market calendar",
+      "url": "https://tapetide.com/calendar?day=2026-12-03",
+      "fetched": "3 Dec 2026"
+    }
+  },
+  "glance": [
+    {
+      "text": "The NIFTY 50 rose 13.44% in November to 26,150.55, its largest monthly gain since April 2020, and the Sensex 14.18% to 85,021.02. From its 2026 low of 22,231.80 on 8 October, the NIFTY 50 climbed 17.63% and ended the month 0.84% below its record intraday high of 26,373.20.",
+      "src": [
+        "nse_hist",
+        "finology_30nov",
+        "marketcalls",
+        "upstox_record"
+      ]
+    },
+    {
+      "text": "Foreign investors bought a net ₹1,35,884 crore of Indian shares in November after selling ₹45,162 crore in October, while domestic institutions sold a net ₹57,760 crore (provisional exchange data).",
+      "src": [
+        "tapetide",
+        "zeebiz_fii"
+      ]
+    },
+    {
+      "text": "Large companies led: the NIFTY 50 returned 13.48% against 9.52% for the Nifty Midcap 150 and 7.11% for the Nifty Smallcap 250. Realty (21.03%) and banks (18.47%) were the strongest sectors; metal, media and IT rose less than 3%.",
+      "src": [
+        "nse_dashboard"
+      ]
+    },
+    {
+      "text": "The rupee strengthened 2.79% to 92.35 per dollar and Brent crude fell almost 19%. IBJA's gold rate fell 10.66% and silver 15.98%.",
+      "src": [
+        "pti_rupee_30oct",
+        "pti_rupee_30nov",
+        "reuters_oil",
+        "ibja"
+      ]
+    },
+    {
+      "text": "Abroad, a sell-off in AI-linked shares pulled the Nasdaq down 3.71% and the Nikkei 225 5.1%, while China's Shanghai Composite rose 2.10%.",
+      "src": [
+        "ycharts",
+        "sumitrust",
+        "shanghai_30oct",
+        "shanghai_30nov",
+        "outlook_nov"
+      ]
+    },
+    {
+      "text": "From Monday 7 December, expiring futures and options settle on a 30-minute average price instead of the closing auction price; the closing auction itself stays, shortened to 10 minutes from 3:30 PM. Thursday 3 December's Sensex expiry was the last before the change.",
+      "src": [
+        "bs_cas",
+        "findoc_cas",
+        "zerodha_cas",
+        "tapetide_cal"
+      ]
+    },
+    {
+      "text": "Mutual funds in October (AMFI): industry assets of ₹83.39 lakh crore, SIP contributions of ₹32,160 crore and net equity inflows of ₹32,994 crore, the 68th month in a row of net inflows.",
+      "src": [
+        "amfi_note"
+      ]
+    }
+  ],
+  "key_date": {
+    "kicker": "Friday 4 December · RBI decision day",
+    "text": "The RBI announces its monetary policy decision on Friday 4 December, around 10 AM. October inflation of 6.09% (provisional) is above the RBI's 6% upper limit; all 14 economists in a Moneycontrol survey expected a 25 basis point rise in the repo rate to 5.75%; and Indian shares slipped for three sessions this week on caution ahead of the decision, Reuters reported.",
+    "more": "What economists and analysts expect is in Part 2. Expectations are those of the named sources, not of Kubeerra.",
+    "src": [
+      "univest_rbi",
+      "dd_cpi",
+      "newsbytes_poll",
+      "reuters_3dec",
+      "hdfcsky_3dec"
+    ]
+  },
+  "indices": {
+    "as_of": "30 Oct and 30 Nov 2026 closes",
+    "rows": [
+      {
+        "name": "NIFTY 50",
+        "oct": 23053.1,
+        "nov": 26150.55,
+        "src": [
+          "nse_hist",
+          "finology_30nov",
+          "hdfcsky_30oct"
+        ]
+      },
+      {
+        "name": "BSE Sensex",
+        "oct": 74459.53,
+        "nov": 85021.02,
+        "src": [
+          "hdfcsky_30oct",
+          "finology_30nov"
+        ]
+      },
+      {
+        "name": "Nifty Bank",
+        "oct": 54686.95,
+        "nov": 64787.15,
+        "src": [
+          "nse_hist",
+          "finology_30nov"
+        ]
+      },
+      {
+        "name": "NIFTY Midcap 100",
+        "oct": 57301.25,
+        "nov": 62976.7,
+        "src": [
+          "nse_hist",
+          "finology_30nov"
+        ]
+      },
+      {
+        "name": "NIFTY Smallcap 100",
+        "oct": 18463.6,
+        "nov": 19660.55,
+        "src": [
+          "nse_hist",
+          "finology_30nov"
+        ]
+      }
+    ],
+    "check": "Reuters reported November gains of 13.4% for the NIFTY 50 and 14.2% for the Sensex; NSE Indices' total returns (13.48%, 9.98% for Midcap 100, 6.52% for Smallcap 100) agree with the price changes."
+  },
+  "turnaround": {
+    "headline": "The NIFTY 50 came back from its 2026 low to within 1% of its record",
+    "paras": [
+      {
+        "text": "The NIFTY 50 lost 11.31% in March and 6.06% in September, and on 8 October it closed at 22,231.80, its lowest level of the year. In November the index rose in 15 of the month's 20 sessions and closed at its high for the month, 26,150.55, on 30 November, 17.63% above the October low.",
+        "src": [
+          "nse_hist",
+          "finology_30nov"
+        ]
+      },
+      {
+        "text": "That was 0.84% below the record intraday high of 26,373.20 the index reached early in the year. Marketcalls called November the NIFTY 50's best month since April 2020.",
+        "src": [
+          "upstox_record",
+          "marketcalls"
+        ]
+      },
+      {
+        "text": "The gains were concentrated in large companies. Including dividends, the NIFTY 50 returned 13.48%, the Nifty Midcap 150 9.52% and the Nifty Smallcap 250 7.11%; over one year the order is reversed, with 0.82%, 3.52% and 7.88%.",
+        "src": [
+          "nse_dashboard"
+        ]
+      }
+    ],
+    "week": {
+      "text": "This week the market has slipped for three sessions ahead of the RBI decision. The NIFTY 50 closed at 25,648.50 on Thursday, 1.92% below Monday's close, the Sensex at 83,367.37 and the Nifty Bank at 63,275.70; state-owned banks and other rate-sensitive shares fell most.",
+      "src": [
+        "hdfcsky_3dec",
+        "reuters_3dec"
+      ]
+    }
+  },
+  "sectors": {
+    "headline": "Realty and banks gained most; IT, media and metal rose less than 3%",
+    "note": "A selection of NSE's sector indices. Total returns for November 2026 (including dividends), NSE Indices. Index names belong to NSE Indices Limited.",
+    "rows": [
+      {
+        "name": "Nifty Realty",
+        "nov": 21.03,
+        "y1": 9.59
+      },
+      {
+        "name": "Nifty Bank",
+        "nov": 18.47,
+        "y1": 9.14
+      },
+      {
+        "name": "Nifty PSU Bank",
+        "nov": 18.37,
+        "y1": 15.34
+      },
+      {
+        "name": "Nifty Financial Services",
+        "nov": 17.54,
+        "y1": 5.1
+      },
+      {
+        "name": "Nifty FMCG",
+        "nov": 14.11,
+        "y1": -9.85
+      },
+      {
+        "name": "Nifty Auto",
+        "nov": 13.08,
+        "y1": 4.58
+      },
+      {
+        "name": "Nifty Healthcare",
+        "nov": 10.2,
+        "y1": 21.18
+      },
+      {
+        "name": "Nifty Pharma",
+        "nov": 9.57,
+        "y1": 29.98
+      },
+      {
+        "name": "Nifty Energy",
+        "nov": 7.48,
+        "y1": 6.75
+      },
+      {
+        "name": "Nifty IT",
+        "nov": 2.57,
+        "y1": -9.08
+      },
+      {
+        "name": "Nifty Media",
+        "nov": 2.25,
+        "y1": 14.02
+      },
+      {
+        "name": "Nifty Metal",
+        "nov": 1.79,
+        "y1": 17.88
+      }
+    ],
+    "src": [
+      "nse_dashboard"
+    ]
+  },
+  "flows": {
+    "headline": "Foreign investors bought on 19 of November's 20 sessions",
+    "months": [
+      {
+        "label": "Sep",
+        "fii": -44012.82,
+        "dii": 76030.29
+      },
+      {
+        "label": "Oct",
+        "fii": -45161.71,
+        "dii": 62220.11
+      },
+      {
+        "label": "Nov",
+        "fii": 135884.24,
+        "dii": -57759.68
+      }
+    ],
+    "paras": [
+      {
+        "text": "Provisional exchange data show foreign institutional investors bought a net ₹1,35,884 crore of shares in the cash market in November, after net sales of ₹45,162 crore in October and ₹44,013 crore in September. They bought on 14 sessions in a row from 9 November, and their largest day was ₹14,975 crore on 5 November. Zee Business described the month as a record, after 16 months of selling.",
+        "src": [
+          "tapetide",
+          "zeebiz_fii"
+        ]
+      },
+      {
+        "text": "Depositories data counted ₹1.54 lakh crore of foreign portfolio investment in Indian shares between 2 and 27 November, above the previous monthly record of ₹60,358 crore set in November 2020. V K Vijayakumar of Geojit Investments linked the return to the weakening of the AI trade and strong growth in Indian company earnings.",
+        "src": [
+          "pti_fpi"
+        ]
+      },
+      {
+        "text": "Domestic institutions, which bought a net ₹62,220 crore in October, sold a net ₹57,760 crore in November.",
+        "src": [
+          "tapetide"
+        ]
+      }
+    ],
+    "note": "Provisional figures for the cash market from the exchanges; the depositories' count of foreign portfolio investment is a different series and is published later."
+  },
+  "rupee_bonds": {
+    "headline": "The rupee recovered to 92.35 per dollar; the 10-year yield eased",
+    "tiles": [
+      {
+        "label": "USD/INR, 30 Nov",
+        "value": "92.35",
+        "change": "Rupee 2.79% stronger",
+        "dir": "up",
+        "detail": "94.93 on 30 Oct; record low close 96.88 on 8 Oct; closes provisional (PTI)",
+        "src": [
+          "pti_rupee_30oct",
+          "pti_rupee_30nov"
+        ]
+      },
+      {
+        "label": "10-year G-Sec yield",
+        "value": "7.31%",
+        "change": "About −11 bp in November",
+        "dir": "flat",
+        "detail": "7.42% on 30 Oct; about 7.31% on 30 Nov",
+        "src": [
+          "amfi_note",
+          "te_yield"
+        ]
+      },
+      {
+        "label": "RBI repo rate",
+        "value": "5.50%",
+        "change": "Decision on Fri 4 Dec",
+        "dir": "flat",
+        "detail": "Raised 25 bp on 7 Oct",
+        "src": [
+          "amfi_note",
+          "univest_rbi"
+        ]
+      }
+    ],
+    "paras": [
+      {
+        "text": "The rupee closed November at 92.35 per dollar (provisional), 2.79% stronger than its 94.93 at the end of October and nearly 5% stronger than its lowest-ever close of 96.88 on 8 October. Pinky Yadav of Choice Broking said foreign equity inflows of more than $16 billion supported the currency.",
+        "src": [
+          "pti_rupee_30oct",
+          "pti_rupee_30nov"
+        ]
+      },
+      {
+        "text": "The 10-year government bond yield eased to about 7.31% from 7.42% at the end of October, though it rose to a two-week high on the last day of the month as inflation and expectations of a rate rise returned to focus. Bond yields move opposite to bond prices and feed into borrowing costs and the value of debt fund holdings.",
+        "src": [
+          "amfi_note",
+          "te_yield"
+        ]
+      }
+    ]
+  },
+  "commodities": {
+    "headline": "Crude fell almost a fifth; gold and silver fell in rupee terms",
+    "tiles": [
+      {
+        "label": "Brent crude, November",
+        "value": "−19%",
+        "change": "First monthly fall since June",
+        "dir": "down",
+        "detail": "January contract expired at $95.66; February $90.44",
+        "src": [
+          "reuters_oil"
+        ]
+      },
+      {
+        "label": "WTI crude, November",
+        "value": "−21%",
+        "change": "$82.40 on 30 Nov",
+        "dir": "down",
+        "detail": "Reuters: just shy of 21%",
+        "src": [
+          "reuters_oil"
+        ]
+      },
+      {
+        "label": "Gold 999 (IBJA), per 10 g",
+        "value": "₹1,25,131",
+        "change": "−10.66%",
+        "dir": "down",
+        "detail": "₹1,40,054 on 30 Oct (closing rates)",
+        "src": [
+          "ibja"
+        ]
+      },
+      {
+        "label": "Silver 999 (IBJA), per kg",
+        "value": "₹1,52,369",
+        "change": "−15.98%",
+        "dir": "down",
+        "detail": "₹1,81,344 on 30 Oct (closing rates)",
+        "src": [
+          "ibja"
+        ]
+      }
+    ],
+    "paras": [
+      {
+        "text": "Brent crude fell just under 19% in November and US crude about 21%, their first monthly fall since June, after prices had topped $110 a barrel in October on fears that the US-Israeli war with Iran would escalate. Reuters said Middle East producers kept exporting despite attacks on tankers in the Strait of Hormuz.",
+        "src": [
+          "reuters_oil"
+        ]
+      },
+      {
+        "text": "IBJA's 999 gold rate fell 10.66% to ₹1,25,131 per 10 g and silver 15.98% to ₹1,52,369 per kg. Gold also fell in dollar terms, and a stronger rupee lowers the rupee price of gold, which is priced in dollars.",
+        "src": [
+          "ibja",
+          "ycharts"
+        ]
+      }
+    ]
+  },
+  "global": {
+    "headline": "India gained while the US, Japan and emerging markets as a group fell",
+    "rows": [
+      {
+        "region": "US",
+        "name": "S&P 500",
+        "nov": -3.0,
+        "src": [
+          "ycharts"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "Nasdaq Composite",
+        "nov": -3.71,
+        "src": [
+          "ycharts"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "Dow Jones Industrial Average",
+        "nov": -1.69,
+        "src": [
+          "ycharts"
+        ]
+      },
+      {
+        "region": "Japan",
+        "name": "Nikkei 225",
+        "nov": -5.1,
+        "dec": 1,
+        "src": [
+          "sumitrust"
+        ]
+      },
+      {
+        "region": "Japan",
+        "name": "TOPIX",
+        "nov": -2.2,
+        "dec": 1,
+        "src": [
+          "sumitrust"
+        ]
+      },
+      {
+        "region": "China",
+        "name": "Shanghai Composite",
+        "nov": 2.1,
+        "src": [
+          "shanghai_30oct",
+          "shanghai_30nov"
+        ]
+      },
+      {
+        "region": "World",
+        "name": "MSCI Emerging Markets",
+        "nov": -2.56,
+        "src": [
+          "ycharts"
+        ]
+      },
+      {
+        "region": "India",
+        "name": "NIFTY 50",
+        "nov": 13.44,
+        "src": [
+          "nse_hist",
+          "finology_30nov"
+        ]
+      }
+    ],
+    "note": "US and MSCI figures are total returns (YCharts); the Japan, China and NIFTY 50 figures are price changes. The Shanghai Composite is 3,599.02 on 30 Oct to 3,674.49 on 30 Nov.",
+    "paras": [
+      {
+        "text": "Reuters linked the US declines to worries about tougher regulation of artificial intelligence after the Democrats won the midterm elections, and to expectations that US monetary policy will stay restrictive. Futures priced about a 91.5% chance on 2 December of a quarter-point rise in US rates at the Federal Reserve's 8 to 9 December meeting.",
+        "src": [
+          "reuters_us",
+          "kitco_fed"
+        ]
+      },
+      {
+        "text": "In Asia, a sell-off in semiconductor and technology shares hit South Korea, Taiwan and Japan as the global AI trade unwound, and the MSCI Emerging Markets index fell to nearly 21% below its June peak during the month, Outlook Business reported. China's shares rose after the State Council called for state-backed investors to play a larger role in supporting the market.",
+        "src": [
+          "outlook_nov",
+          "sumitrust",
+          "shanghai_30nov"
+        ]
+      },
+      {
+        "text": "Why it reaches India: Geojit's V K Vijayakumar linked foreign investors' return to the weakening of the AI trade (section 1.3), and Choice Broking's Pinky Yadav said those inflows supported the rupee.",
+        "src": [
+          "pti_fpi",
+          "pti_rupee_30nov"
+        ]
+      }
+    ]
+  },
+  "policy": {
+    "rbi": {
+      "headline": "Friday is decision day: all 14 economists in a Moneycontrol survey expected a rate rise",
+      "paras": [
+        {
+          "text": "The Monetary Policy Committee meets from 2 to 4 December and announces its decision on Friday 4 December, around 10 AM. The repo rate is 5.50% after a 25 basis point rise on 7 October, when the RBI changed its stance to calibrated tightening.",
+          "src": [
+            "univest_rbi",
+            "amfi_note"
+          ]
+        },
+        {
+          "text": "Retail inflation rose to 6.09% in October (provisional) from 5.54% in September, above the RBI's 6% upper tolerance limit, with food inflation at 8.94% and core inflation at 4.75%.",
+          "src": [
+            "dd_cpi",
+            "newsbytes_poll"
+          ]
+        }
+      ],
+      "expectations": [
+        {
+          "text": "All 14 economists surveyed by Moneycontrol expected a 25 basis point rise, to 5.75%.",
+          "src": [
+            "newsbytes_poll"
+          ]
+        },
+        {
+          "text": "Reuters reported on Thursday 3 December that most analysts expect 25 basis points, and some a larger 50.",
+          "src": [
+            "reuters_3dec"
+          ]
+        },
+        {
+          "text": "Dilip Parmar of HSL Prime Research said the RBI was expected to raise rates on Friday after inflation rose above its upper limit.",
+          "src": [
+            "hdfcsky_3dec"
+          ]
+        },
+        {
+          "text": "Saurabh Jain of SMC Global said a more hawkish tone than expected could weigh on rate-sensitive sectors.",
+          "src": [
+            "reuters_3dec"
+          ]
+        },
+        {
+          "text": "ICRA's Aditi Nayar projects inflation of 6.2% in the October to December quarter.",
+          "src": [
+            "newsbytes_poll"
+          ]
+        }
+      ],
+      "why": "The repo rate feeds into loan and deposit rates, bond yields and the returns of debt mutual funds, so Friday's decision and the RBI's comments on inflation matter for borrowers, savers and markets alike."
+    },
+    "growth": {
+      "headline": "GDP grew 7.9% in July to September; GST collections rose 27.2% in November",
+      "paras": [
+        {
+          "text": "India's economy grew 7.9% in the July to September quarter, with manufacturing up 9.3%, construction 9.8% and services 8.8%; nominal GDP grew 12.5%. MoSPI released the estimate on 30 November.",
+          "src": [
+            "dd_gdp"
+          ]
+        },
+        {
+          "text": "Gross GST collections rose 27.2% from a year earlier to ₹2.16 lakh crore in November, with import revenue up 40.7%. Refunds more than doubled, so net collections rose 16.8% to ₹1,77,682 crore. From April to November, gross collections reached ₹16.94 lakh crore, up 14.8%.",
+          "src": [
+            "dd_gst"
+          ]
+        }
+      ]
+    },
+    "cas": {
+      "headline": "The closing auction session (CAS): what changes on Monday 7 December",
+      "points": [
+        {
+          "label": "What it is",
+          "text": "Since 3 August, a separate closing auction session has set prices at the end of the day, and expiring futures and options have settled on those prices.",
+          "src": [
+            "bs_cas",
+            "findoc_cas",
+            "outlook_cas"
+          ]
+        },
+        {
+          "label": "What changes",
+          "text": "From 7 December, index derivatives settle at the volume-weighted average price of their constituents over the last 30 minutes of normal trading, and stock derivatives at the stock's 30-minute average across exchanges, under SEBI's circular of 15 October.",
+          "src": [
+            "bs_cas",
+            "findoc_cas"
+          ]
+        },
+        {
+          "label": "New timings",
+          "text": "The closing auction stays but is shortened from 20 to 10 minutes, running from 3:30 PM to 3:40 PM on every trading day. On expiry days, expiring index contracts stop trading at 3:30 PM; other index contracts and stock derivatives trade until 3:45 PM, from 3:40 PM now.",
+          "src": [
+            "zerodha_cas",
+            "bs_cas"
+          ]
+        },
+        {
+          "label": "Why",
+          "text": "Analysts said the gap between reference and settlement prices on expiry days had been large; Jefferies said the change should reduce expiry-day volatility. Average daily equity derivatives turnover on the two exchanges fell to ₹347 lakh crore in August from ₹446 lakh crore in July, after the auction began.",
+          "src": [
+            "bs_cas"
+          ]
+        },
+        {
+          "label": "For investors",
+          "text": "Thursday 3 December's Sensex expiry was the last before the change, and so the last settled on closing auction prices. Most mutual fund investors are not directly affected; the change concerns how futures and options settle.",
+          "src": [
+            "tapetide_cal",
+            "bs_cas",
+            "findoc_cas"
+          ]
+        }
+      ]
+    },
+    "statement": {
+      "text": "A different CAS: the RBI and the depositories are adding bank deposits to the Consolidated Account Statement that investors receive, expected by 31 December 2026, Business Today reported.",
+      "src": [
+        "bt_cas"
+      ]
+    }
+  },
+  "mf": {
+    "headline": "Equity funds drew money for a 68th month; SIPs stayed above ₹32,000 crore",
+    "month": "October 2026",
+    "tiles": [
+      {
+        "label": "Industry assets",
+        "value": "₹83.39 lakh crore",
+        "change": "+0.9% on the month"
+      },
+      {
+        "label": "Net inflows, all funds",
+        "value": "₹1.74 lakh crore",
+        "change": "September: −₹1.33 lakh crore"
+      },
+      {
+        "label": "SIP contributions",
+        "value": "₹32,160 crore",
+        "change": "September: ₹32,490 crore"
+      },
+      {
+        "label": "SIP assets",
+        "value": "₹17.68 lakh crore",
+        "change": "21.2% of industry assets"
+      },
+      {
+        "label": "Contributing SIP accounts",
+        "value": "Nearly 10 crore",
+        "change": "September: 10.06 crore"
+      },
+      {
+        "label": "Investor folios",
+        "value": "28.78 crore",
+        "change": "+15.80 lakh in the month"
+      }
+    ],
+    "flows": [
+      {
+        "name": "Equity funds",
+        "gross_in": 65581.36,
+        "out": 32587.72,
+        "net": 32993.64,
+        "aum": 3714550.45
+      },
+      {
+        "name": "Debt funds",
+        "gross_in": 1415109.84,
+        "out": 1301671.95,
+        "net": 113437.89,
+        "aum": 1881341.37
+      },
+      {
+        "name": "Hybrid funds",
+        "gross_in": 34113.53,
+        "out": 30599.47,
+        "net": 3514.06,
+        "aum": 1148634.3
+      },
+      {
+        "name": "All schemes",
+        "gross_in": 1568132.38,
+        "out": 1394303.39,
+        "net": 173828.98,
+        "aum": 8338858.06
+      }
+    ],
+    "sip_trend": [
+      {
+        "label": "Apr",
+        "value": 31115
+      },
+      {
+        "label": "May",
+        "value": 30954
+      },
+      {
+        "label": "Jun",
+        "value": 31781
+      },
+      {
+        "label": "Jul",
+        "value": 31961
+      },
+      {
+        "label": "Aug",
+        "value": 32297
+      },
+      {
+        "label": "Sep",
+        "value": 32490
+      },
+      {
+        "label": "Oct",
+        "value": 32160
+      }
+    ],
+    "equity_trend": [
+      {
+        "label": "Apr",
+        "value": 38440
+      },
+      {
+        "label": "May",
+        "value": 22908
+      },
+      {
+        "label": "Jun",
+        "value": 28973
+      },
+      {
+        "label": "Jul",
+        "value": 24697
+      },
+      {
+        "label": "Aug",
+        "value": 29329
+      },
+      {
+        "label": "Sep",
+        "value": 38307
+      },
+      {
+        "label": "Oct",
+        "value": 32994
+      }
+    ],
+    "categories": [
+      {
+        "name": "Large & Mid Cap",
+        "net": 8484.23,
+        "aum": 355311.15,
+        "schemes": 36
+      },
+      {
+        "name": "Small Cap",
+        "net": 6407.5,
+        "aum": 440874.57,
+        "schemes": 36
+      },
+      {
+        "name": "Flexi Cap",
+        "net": 4979.95,
+        "aum": 591363.72,
+        "schemes": 47
+      },
+      {
+        "name": "Mid Cap",
+        "net": 4892.62,
+        "aum": 503433.67,
+        "schemes": 34
+      },
+      {
+        "name": "Multi Cap",
+        "net": 2977.86,
+        "aum": 243406.37,
+        "schemes": 33
+      },
+      {
+        "name": "Large Cap",
+        "net": 1032.39,
+        "aum": 393541.43,
+        "schemes": 35
+      }
+    ],
+    "paras": [
+      {
+        "text": "Equity funds took in ₹65,581 crore in October and paid out ₹32,588 crore, a net inflow of ₹32,994 crore and the 68th month in a row of net inflows. Large and mid cap funds drew the most, ₹8,484 crore, followed by small cap (₹6,408 crore) and flexi cap funds (₹4,980 crore).",
+        "src": [
+          "amfi_report",
+          "amfi_note"
+        ]
+      },
+      {
+        "text": "Debt funds took in a net ₹1,13,438 crore, led by liquid funds (₹70,534 crore) and overnight funds (₹54,893 crore), which companies use to park cash; together these two took in more than the debt total, as the other debt categories had a combined net outflow. Hybrid funds took in a net ₹3,514 crore, after a net outflow in September.",
+        "src": [
+          "amfi_report",
+          "amfi_note"
+        ]
+      },
+      {
+        "text": "SIP contributions are part of the gross inflows above, alongside lump sums and switches. Nearly 10 crore SIP accounts contributed ₹32,160 crore in October, the third month in a row above ₹32,000 crore.",
+        "src": [
+          "amfi_note"
+        ]
+      }
+    ],
+    "next": "AMFI has not yet published November's figures."
+  },
+  "categories": {
+    "headline": "All six equity categories rose in November, by 7.23% to 12.23% on average",
+    "intro": "Averages of the schemes in each SEBI category that have a Regular plan with a Growth option, worked out from AMFI's daily NAVs to 30 November 2026 and listed in the order of SEBI's categorisation circular. Each category is shown against its benchmark total return index from NSE Indices. Returns up to one year are simple changes; 3, 5 and 10 years are compound annual growth rates. Schemes without enough history are left out of that period.",
+    "order": [
+      "Multi Cap",
+      "Large Cap",
+      "Large & Mid Cap",
+      "Mid Cap",
+      "Small Cap",
+      "Flexi Cap"
+    ],
+    "benchmarks": {
+      "Large Cap": {
+        "name": "NIFTY 100 TRI",
+        "nov": 12.72,
+        "y1": 2.03,
+        "y3": 11.36,
+        "y5": 10.57
+      },
+      "Mid Cap": {
+        "name": "Nifty Midcap 150 TRI",
+        "nov": 9.52,
+        "y1": 3.52,
+        "y3": 13.67,
+        "y5": 16.24
+      },
+      "Small Cap": {
+        "name": "Nifty Smallcap 250 TRI",
+        "nov": 7.11,
+        "y1": 7.88,
+        "y3": 11.29,
+        "y5": 14.76
+      },
+      "Multi Cap": {
+        "name": "Nifty500 Multicap 50:25:25 TRI",
+        "nov": 10.58,
+        "y1": 4.12,
+        "y3": 12.14,
+        "y5": 13.23
+      },
+      "Flexi Cap": {
+        "name": "NIFTY 500 TRI",
+        "nov": 11.44,
+        "y1": 2.81,
+        "y3": 11.72,
+        "y5": 11.84
+      },
+      "Large & Mid Cap": {
+        "name": "Nifty LargeMidcap 250 TRI",
+        "nov": 11.16,
+        "y1": 2.91,
+        "y3": 12.63,
+        "y5": 13.5
+      }
+    },
+    "notes": [
+      "Within every category, November returns ranged widely; the chart shows the lowest, average and highest scheme return, without naming schemes.",
+      "Direct plans, which carry no distribution commission, averaged more: for large cap funds, 4.35% over one year against 3.21% for Regular plans.",
+      "Few multi cap schemes have 5 and 10-year records (9 and 5 schemes), so those averages rest on small groups. Ten-year figures cover only schemes that existed through the whole period, including years before SEBI's 2017 to 2018 recategorisation and the 2020 multi cap and flexi cap changes, when some schemes followed different mandates. Scheme counts are schemes with a Regular plan, Growth option NAV on 30 November, so they can differ slightly from AMFI's monthly count.",
+      "Category averages describe the past, not any scheme's future, and are not a recommendation of any category or scheme. Past performance may or may not be sustained in future and is not a guarantee of future returns."
+    ],
+    "src": [
+      "amfi_nav",
+      "nse_dashboard"
+    ],
+    "explainer": {
+      "title": "What sets the six categories apart",
+      "points": [
+        {
+          "name": "Multi cap",
+          "text": "At least 75% in shares, with at least 25% each in large, mid-sized and small companies."
+        },
+        {
+          "name": "Large cap",
+          "text": "At least 80% in large companies."
+        },
+        {
+          "name": "Large & mid cap",
+          "text": "At least 35% each in large and mid-sized companies."
+        },
+        {
+          "name": "Mid cap",
+          "text": "At least 65% in mid-sized companies."
+        },
+        {
+          "name": "Small cap",
+          "text": "At least 65% in small companies."
+        },
+        {
+          "name": "Flexi cap",
+          "text": "At least 65% in shares, free to move between company sizes."
+        }
+      ],
+      "note": "Minimum holdings from SEBI's circular of 26 February 2026 on categorising mutual fund schemes. AMFI publishes the list that decides which companies count as large, mid-sized or small every six months.",
+      "src": [
+        "sebi_cat",
+        "amfi_cat"
+      ]
+    }
+  },
+  "calendar": [
+    {
+      "when": "Fri 4 Dec, around 10 AM",
+      "what": "RBI monetary policy decision",
+      "src": [
+        "univest_rbi"
+      ],
+      "key": true
+    },
+    {
+      "when": "From Mon 7 Dec",
+      "what": "New expiry settlement rules take effect: futures and options settle on 30-minute average prices; the closing auction stays as a shorter separate session",
+      "src": [
+        "bs_cas",
+        "zerodha_cas"
+      ]
+    },
+    {
+      "when": "Tue 8 to Wed 9 Dec",
+      "what": "US Federal Reserve meeting",
+      "src": [
+        "kitco_fed"
+      ]
+    },
+    {
+      "when": "By 31 Dec",
+      "what": "Bank deposits expected in the Consolidated Account Statement",
+      "src": [
+        "bt_cas"
+      ]
+    }
+  ],
+  "glossary": {
+    "title": "Words used in this issue",
+    "intro": "Plain-language meanings of the terms in this newsletter, in alphabetical order.",
+    "terms": [
+      {
+        "term": "Repo rate",
+        "text": "The interest rate at which the RBI lends money to banks for short periods. It is the RBI's main policy rate; changes in it pass through, over time, to loan and deposit rates."
+      },
+      {
+        "term": "Basis point",
+        "text": "One hundredth of a percentage point. A rise of 25 basis points lifts a rate by 0.25 percentage points."
+      },
+      {
+        "term": "CPI inflation",
+        "text": "The rise in the Consumer Price Index over the past year: how much more a fixed basket of household goods and services costs. Core inflation leaves out food and fuel."
+      },
+      {
+        "term": "10-year G-Sec yield",
+        "text": "The annual return implied by the market price of the Government of India's benchmark 10-year bond. When yields rise, bond prices fall, and the other way round."
+      },
+      {
+        "term": "FIIs and DIIs",
+        "text": "Foreign institutional investors, and domestic ones such as mutual funds, insurers, banks and pension funds. The exchanges publish their net buying or selling each day as provisional figures."
+      },
+      {
+        "term": "Total return index (TRI)",
+        "text": "A version of an index that also counts the dividends paid by its companies, as if they were reinvested. Mutual fund schemes are compared with the total return index of their benchmark."
+      },
+      {
+        "term": "Closing auction session",
+        "text": "A short session after normal trading that sets the closing price of stocks in the futures and options segment. Section 2.3 explains what changes on Monday 7 December."
+      },
+      {
+        "term": "Expiry",
+        "text": "The last trading day of a futures or options contract, when open positions are settled."
+      },
+      {
+        "term": "SIP",
+        "text": "A systematic investment plan: a fixed amount invested in a mutual fund scheme at regular intervals, usually every month."
+      },
+      {
+        "term": "AUM",
+        "text": "Assets under management: the market value of everything held by a scheme, a fund house or the whole industry on a given date."
+      },
+      {
+        "term": "NAV",
+        "text": "Net asset value per unit: a scheme's assets less its liabilities, divided by the number of units. It is published for every business day."
+      },
+      {
+        "term": "Regular and Direct plans",
+        "text": "Two versions of the same scheme. A Regular plan is bought through a distributor and its expense ratio includes the distributor's commission; a Direct plan is bought without a distributor, for example on the fund house's website, and has a lower expense ratio."
+      },
+      {
+        "term": "Growth option",
+        "text": "The version of a plan that pays nothing out: gains stay in the scheme and show up in its NAV."
+      },
+      {
+        "term": "Annualised return (CAGR)",
+        "text": "The steady yearly rate that would turn the starting value into the ending value over the period; used here for 3, 5 and 10 years."
+      },
+      {
+        "term": "Hawkish",
+        "text": "Describes a central bank, or its tone, that leans towards higher interest rates to contain inflation."
+      }
+    ],
+    "learn": [
+      "https://www.kubeerra.com/blogs/what-is-a-mutual-fund-simple-guide",
+      "https://www.kubeerra.com/blogs/understanding-risk-know-your-risk-profile",
+      "https://www.kubeerra.com/blogs/how-to-read-a-mutual-fund-factsheet"
+    ]
+  }
+}
