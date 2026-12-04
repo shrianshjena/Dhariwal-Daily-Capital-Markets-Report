@@ -1044,41 +1044,98 @@ date,index,open,high,low,close,points_change,change_pct,pe,pb,div_yield,source_u
 2026-11-05,NIFTY BANK,57102.8,57847.65,56718.2,57773.65,1860.05,3.33,,,,https://blog.liquide.life/share-market-today-nifty-surges-576-points-to-24-536-sensex-jumps-2-009-points-as-auto-and-financial-stocks-lead-rally/
 2026-11-05,NIFTY MIDCAP 100,,,,60620.9,1115.4,1.87,,,,https://upstox.com/news/market-news/stocks/top-gainers-and-losers-nov-5-bajaj-finance-rallies-8-shriram-finance-soars-6-apollo-hospitals-falls-3/article-203071/
 2026-11-05,NIFTY SMALLCAP 100,,,,19132.45,106.05,0.56,,,,https://www.kotakneo.com/indices/indian-indices/nifty-smallcap-100/
-2026-11-06,NIFTY 50,24538.2,25030.35,24388.05,25030.35,493.75,2.01,,,,https://angelone.in/news/market-updates/top-gainers-and-losers-on-november-6-2026-m-m-and-icici-bank-gain-while-tmpv-slips-0-58
-2026-11-06,NIFTY BANK,,,,59086,1312.35,2.27,,,,https://10bmnews.com/stock-market-highlights-sensex-jumps-1718-points-nifty-50-ends-samvat-2082-above-25000/
-2026-11-06,NIFTY MIDCAP 100,,,,60606.65,-14.25,-0.02,,,,https://insights.dsij.in/dsijarticledetail/nifty-50-reclaims-25000-sensex-surges-over-1700-points-on-7th-day-of-gains-60349
-2026-11-06,NIFTY SMALLCAP 100,,,,18975.05,-157.4,-0.82,,,,https://insights.dsij.in/dsijarticledetail/nifty-50-reclaims-25000-sensex-surges-over-1700-points-on-7th-day-of-gains-60349
-2026-11-08,NIFTY 50,,,,24986.4,-43.95,-0.18,,,,https://thefederal.com/category/business/muhurat-trading-2026-sensex-nifty-262234
-2026-11-08,NIFTY BANK,,,,58850.65,-235.35,-0.4,,,,https://www.goodreturns.in/news/diwali-muhurat-trading-2026-live-special-trading-session-live-stock-market-live-sensex-nifty-stocks-1545951.html
-2026-11-09,NIFTY 50,,,,25044.65,58.25,0.23,,,,https://hdfcsky.com/news/market-close-report-today-november-9-2026-nifty-sensex-post-modest-gains-as-diwali-party-pauses-for-breath
-2026-11-09,NIFTY BANK,,,,59741.25,890.6,1.51,,,,https://blog.liquide.life/share-market-today-nifty-reclaims-25-000-to-hit-9-month-high-psu-banks-financials-power-rally-it-drags/
-2026-11-11,NIFTY 50,25337.8,25424.35,25095.35,25255.05,210.4,0.84,,,,https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-november-11-2026-m-m-and-interglobe-aviation-gain-while-adani-ports-drops-over-1
-2026-11-11,NIFTY BANK,,,,60792.4,1051.15,1.76,,,,https://blog.liquide.life/share-market-today-nifty-reclaims-25-200-to-hit-fresh-9-month-high-bank-nifty-nears-record-as-psu-banks-autos-rally-it-drags/
-2026-11-12,NIFTY 50,25213.5,25384.8,25142.95,25299.35,44.3,0.18,,,,https://angelone.in/news/market-updates/top-gainers-and-losers-on-november-12-2026-hdfc-life-and-shriram-finance-gain-while-nestle-drops-over-2
-2026-11-12,NIFTY BANK,,,,61518.5,726.1,1.19,,,,https://blog.liquide.life/share-market-today-nifty-gains-44-points-to-25-299-bank-nifty-surges-726-points-as-financial-stocks-lead/
-2026-11-13,NIFTY 50,25209,25246,25054.4,25144.3,-155.05,-0.61,,,,https://upstox.com/news/market-news/stocks/market-wrap-nov-13-indices-snap-winning-streak-sensex-falls-319-pts-nifty-50-ends-at-25-144-shriram-fin-top-loser/article-203442/
-2026-11-13,NIFTY BANK,,,,61034.1,-484.4,-0.79,,,,https://blog.liquide.life/share-market-today-nifty-falls-155-points-to-25-144-bank-nifty-slips-484-points-as-realty-auto-and-financial-stocks-decline/
-2026-11-16,NIFTY 50,25206,25337.6,25172.1,25291.1,146.8,0.58,,,,https://upstox.com/news/market-news/stocks/market-wrap-nov-16-sensex-rises-512-pts-nifty-50-ends-at-25-291-led-by-fmcg-stocks-max-healthcare-top-gainer/article-203523/
-2026-11-16,NIFTY BANK,,,,61575.9,541.8,0.89,,,,https://blog.liquide.life/share-market-today-nifty-gains-147-points-to-25-291-bank-nifty-jumps-542-points-as-fmcg-and-financial-stocks-lead-recovery/
-2026-11-17,NIFTY 50,,,,25387.4,96.3,0.38,,,,https://upstox.com/news/market-news/stocks/market-wrap-nov-17-nifty-50-ends-at-25-387-sensex-closes-427-pts-higher-as-banking-stocks-power-gains-check-factors/article-203581/
-2026-11-17,NIFTY BANK,,,,62273.25,697.35,1.13,,,,https://blog.liquide.life/share-market-today-nifty-gains-96-points-to-25-387-bank-nifty-surges-697-points-as-realty-and-financial-stocks-lead-gains/
-2026-11-18,NIFTY 50,,,,25227.95,-159.45,-0.63,,,,https://hdfcsky.com/news/market-close-report-today-november-18-2026-nifty-sensex-decline-after-recent-rally-as-profit-booking-sets-in
-2026-11-18,NIFTY BANK,,,,62038.65,-234.6,-0.38,,,,https://www.marketcalls.in/futures-and-options/post-market-report-18-november-2026.html
-2026-11-19,NIFTY 50,,,,25514.3,286.35,1.14,,,,https://www.business-standard.com/markets/news/nifty-tops-25-500-for-first-time-since-february-sensex-reclaims-83k-126111901140_1.html
-2026-11-19,NIFTY BANK,,,,63063,1024.35,1.65,,,,https://blog.liquide.life/share-market-today-nifty-jumps-286-points-to-25-514-sensex-surges-990-points-as-auto-consumer-durables-and-banking-stocks-lead-rally/
-2026-11-20,NIFTY 50,25368,25808.8,25345.2,25800.6,286.3,1.12,,,,https://www.business-standard.com/amp/markets/news/markets-gain-2-6-on-fpi-inflows-rupee-rally-and-cooling-crude-oil-prices-126112000973_1.html
-2026-11-20,NIFTY BANK,,,,64635.2,1572.2,2.49,,,,https://www.business-standard.com/amp/markets/news/markets-gain-2-6-on-fpi-inflows-rupee-rally-and-cooling-crude-oil-prices-126112000973_1.html
-2026-11-23,NIFTY 50,25929.15,25992.6,25343.85,25349.65,-450.95,-1.75,,,,https://upstox.com/news/market-news/stocks/top-gainers-and-losers-nov-23-tata-steel-tumbles-over-8-axis-bank-falls-4-tcs-jumps-3-check-list/article-203886/
-2026-11-23,NIFTY BANK,,,,62585.35,-2049.85,-3.17,,,,https://blog.liquide.life/share-market-today-nifty-plunges-451-points-to-25-350-sensex-crashes-1-484-points-as-banking-financial-services-and-metal-stocks-lead-sell-off/
-2026-11-25,NIFTY 50,,,,25819.25,469.6,1.85,,,,https://hdfcsky.com/news/stock-markets-defy-weak-asia-sensex-jumps-1502-pts-nifty-climbs-to-25819-as-banks-fmcg-rally-november-25-2026
-2026-11-25,NIFTY BANK,,,,63703.25,1117.9,1.79,,,,https://blog.liquide.life/share-market-today-nifty-surges-470-points-to-25-819-sensex-jumps-1-502-points-as-fmcg-pharma-and-financial-services-lead-market-rally/
-2026-11-26,NIFTY 50,25873.2,25974.95,25733.5,25884.5,65.25,0.25,,,,https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-november-26-2026-hcltech-and-bse-gain-while-asian-paints-drops-over-2
-2026-11-26,NIFTY BANK,,,,63535.3,-167.95,-0.26,,,,https://blog.liquide.life/share-market-today-nifty-gains-65-points-to-25-884-sensex-rises-390-points-as-it-and-realty-lead-market-gains/
-2026-11-27,NIFTY 50,25839.25,25909.15,25565.9,25607.2,-277.3,-1.07,,,,https://dailyfinancial.in/gift-nifty-signals-a-256-point-bounce-after-fridays-989-point-sensex-slide-but-will-todays-gdp-data-decide-the-week/
-2026-11-27,NIFTY BANK,,,,63040.9,-494.4,-0.78,,,,https://dailyfinancial.in/gift-nifty-signals-a-256-point-bounce-after-fridays-989-point-sensex-slide-but-will-todays-gdp-data-decide-the-week/
-2026-11-30,NIFTY 50,25785.7,26150.55,25729.65,26150.55,543.35,2.12,,,,https://ticker.finology.in/discover/market-update/stock-market-today-30-november-2026
-2026-11-30,NIFTY BANK,,,,64787.15,1746.25,2.77,,,,https://ticker.finology.in/discover/market-update/stock-market-today-30-november-2026
-2026-12-01,NIFTY 50,26032.95,26077.15,25864.35,25893.25,-257.3,-0.98,,,,https://www.business-standard.com/amp/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html
-2026-12-01,NIFTY BANK,,,,64168.05,-619.1,-0.96,,,,https://thelivingdraft.com/markets/stock-market-closing-1-december-2026
-2026-12-02,NIFTY 50,,,,25670,-223.25,-0.86,,,,https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-2-2026-trent-and-adani-ports-gain-while-tcs-drops-over-3
-2026-12-02,NIFTY BANK,,,,63785.55,-382.5,-0.6,,,,https://blog.liquide.life/share-market-today-nifty-falls-223-points-to-25-670-sensex-drops-852-points-as-it-fmcg-and-energy-stocks-drag-markets/
+2026-11-06,INDIA VIX,15.58,17.7725,14.455,17.47,1.89,12.1,,,,https://nsearchives.nseindia.com/content/indices/ind_close_all_06112026.csv
+2026-11-06,NIFTY 50,24538.2,25030.35,24388.05,25030.35,493.75,2.01,20.65,3.07,1.41,https://nsearchives.nseindia.com/content/indices/ind_close_all_06112026.csv
+2026-11-06,NIFTY BANK,57812.9,59086,57320.8,59086,1312.35,2.27,13.06,1.78,1.06,https://nsearchives.nseindia.com/content/indices/ind_close_all_06112026.csv
+2026-11-06,NIFTY MIDCAP 100,60296.15,60623.8,59670.85,60606.65,-14.25,-0.02,27.27,3.85,0.9,https://nsearchives.nseindia.com/content/indices/ind_close_all_06112026.csv
+2026-11-06,NIFTY SMALLCAP 100,18965.1,18985.65,18757.75,18975.05,-157.4,-0.82,34.28,3.68,0.65,https://nsearchives.nseindia.com/content/indices/ind_close_all_06112026.csv
+2026-11-08,INDIA VIX,17.465,18.5425,15.845,18.43,0.97,5.53,,,,https://nsearchives.nseindia.com/content/indices/ind_close_all_08112026.csv
+2026-11-08,NIFTY 50,25070.45,25131.85,24985.3,24986.4,-43.95,-0.18,20.61,3.07,1.38,https://nsearchives.nseindia.com/content/indices/ind_close_all_08112026.csv
+2026-11-08,NIFTY BANK,59240.5,59244.05,58791.35,58850.65,-235.35,-0.4,13.01,1.77,1.06,https://nsearchives.nseindia.com/content/indices/ind_close_all_08112026.csv
+2026-11-08,NIFTY MIDCAP 100,60935.25,61084.85,60645.65,60688.15,81.5,0.13,27.3,3.86,0.9,https://nsearchives.nseindia.com/content/indices/ind_close_all_08112026.csv
+2026-11-08,NIFTY SMALLCAP 100,19054.5,19221.45,19048.3,19166.4,191.35,1.01,34.62,3.72,0.63,https://nsearchives.nseindia.com/content/indices/ind_close_all_08112026.csv
+2026-11-09,INDIA VIX,18.43,18.44,16.7725,17.42,-1.01,-5.48,,,,https://nsearchives.nseindia.com/content/indices/ind_close_all_09112026.csv
+2026-11-09,NIFTY 50,25076.4,25084.05,24838.75,25044.65,58.25,0.23,20.48,3.07,1.38,https://nsearchives.nseindia.com/content/indices/ind_close_all_09112026.csv
+2026-11-09,NIFTY BANK,59219.95,59741.25,58877.85,59741.25,890.6,1.51,13.2,1.8,1.05,https://nsearchives.nseindia.com/content/indices/ind_close_all_09112026.csv
+2026-11-09,NIFTY MIDCAP 100,60722.65,61026.25,60334.1,61022.55,334.4,0.55,27.46,3.88,0.9,https://nsearchives.nseindia.com/content/indices/ind_close_all_09112026.csv
+2026-11-09,NIFTY SMALLCAP 100,19150.55,19186.7,18954.75,19185.05,18.65,0.1,34.73,3.72,0.63,https://nsearchives.nseindia.com/content/indices/ind_close_all_09112026.csv
+2026-11-11,INDIA VIX,17.42,17.8275,15.6425,17.56,0.14,0.77,,,,https://nsearchives.nseindia.com/content/indices/ind_close_all_11112026.csv
+2026-11-11,NIFTY 50,25337.8,25424.35,25095.35,25255.05,210.4,0.84,20.59,3.1,1.35,https://nsearchives.nseindia.com/content/indices/ind_close_all_11112026.csv
+2026-11-11,NIFTY BANK,60524.7,61394.3,60376.1,60792.4,1051.15,1.76,13.44,1.83,1.03,https://nsearchives.nseindia.com/content/indices/ind_close_all_11112026.csv
+2026-11-11,NIFTY MIDCAP 100,61426.4,61822.65,61224.1,61519.1,496.55,0.81,27.7,3.91,0.9,https://nsearchives.nseindia.com/content/indices/ind_close_all_11112026.csv
+2026-11-11,NIFTY SMALLCAP 100,19318.3,19596.15,19305.25,19489.35,304.3,1.59,34.78,3.78,0.62,https://nsearchives.nseindia.com/content/indices/ind_close_all_11112026.csv
+2026-11-12,INDIA VIX,17.555,17.555,15.2525,16.62,-0.94,-5.34,,,,https://nsearchives.nseindia.com/content/indices/ind_close_all_12112026.csv
+2026-11-12,NIFTY 50,25213.5,25384.8,25142.95,25299.35,44.3,0.18,20.62,3.1,1.39,https://nsearchives.nseindia.com/content/indices/ind_close_all_12112026.csv
+2026-11-12,NIFTY BANK,60801.85,61545.85,60723.1,61518.5,726.1,1.19,13.6,1.85,1.02,https://nsearchives.nseindia.com/content/indices/ind_close_all_12112026.csv
+2026-11-12,NIFTY MIDCAP 100,61595.9,62197.8,61379.45,62039,519.9,0.85,27.92,3.95,0.89,https://nsearchives.nseindia.com/content/indices/ind_close_all_12112026.csv
+2026-11-12,NIFTY SMALLCAP 100,19563.75,19787.25,19526.9,19706.75,217.4,1.12,35.08,3.82,0.61,https://nsearchives.nseindia.com/content/indices/ind_close_all_12112026.csv
+2026-11-13,INDIA VIX,16.6175,16.875,15.3025,15.5,-1.12,-6.75,,,,https://nsearchives.nseindia.com/content/indices/ind_close_all_13112026.csv
+2026-11-13,NIFTY 50,25209.85,25246.35,25054.4,25144.3,-155.05,-0.61,20.49,3.08,1.4,https://nsearchives.nseindia.com/content/indices/ind_close_all_13112026.csv
+2026-11-13,NIFTY BANK,61300.55,61300.55,60780.55,61034.1,-484.4,-0.79,13.49,1.84,1.03,https://nsearchives.nseindia.com/content/indices/ind_close_all_13112026.csv
+2026-11-13,NIFTY MIDCAP 100,61844.9,62268.4,61581.95,61889.5,-149.5,-0.24,27.81,3.94,0.89,https://nsearchives.nseindia.com/content/indices/ind_close_all_13112026.csv
+2026-11-13,NIFTY SMALLCAP 100,19673.4,19794.25,19585.3,19656.45,-50.3,-0.26,35.02,3.81,0.62,https://nsearchives.nseindia.com/content/indices/ind_close_all_13112026.csv
+2026-11-16,INDIA VIX,15.495,15.9375,13.6025,15.68,0.18,1.18,,,,https://nsearchives.nseindia.com/content/indices/ind_close_all_16112026.csv
+2026-11-16,NIFTY 50,25206.15,25337.6,25172.1,25291.1,146.8,0.58,20.6,3.1,1.37,https://nsearchives.nseindia.com/content/indices/ind_close_all_16112026.csv
+2026-11-16,NIFTY BANK,61225.65,61712.8,61213.2,61575.9,541.8,0.89,13.61,1.85,1.02,https://nsearchives.nseindia.com/content/indices/ind_close_all_16112026.csv
+2026-11-16,NIFTY MIDCAP 100,62084.75,62093.65,61215.8,61576.4,-313.1,-0.51,27.61,3.92,0.89,https://nsearchives.nseindia.com/content/indices/ind_close_all_16112026.csv
+2026-11-16,NIFTY SMALLCAP 100,19645.85,19655.1,19368.6,19441.1,-215.35,-1.1,34.44,3.77,0.62,https://nsearchives.nseindia.com/content/indices/ind_close_all_16112026.csv
+2026-11-17,INDIA VIX,15.6775,15.6775,14.035,15.52,-0.16,-1,,,,https://nsearchives.nseindia.com/content/indices/ind_close_all_17112026.csv
+2026-11-17,NIFTY 50,25277.3,25501.35,25267.3,25387.4,96.3,0.38,20.68,3.11,1.35,https://nsearchives.nseindia.com/content/indices/ind_close_all_17112026.csv
+2026-11-17,NIFTY BANK,61559.95,62442.2,61488,62273.25,697.35,1.13,13.76,1.88,1.01,https://nsearchives.nseindia.com/content/indices/ind_close_all_17112026.csv
+2026-11-17,NIFTY MIDCAP 100,61481.5,62023.95,61373.7,61730,153.6,0.25,27.67,3.93,0.88,https://nsearchives.nseindia.com/content/indices/ind_close_all_17112026.csv
+2026-11-17,NIFTY SMALLCAP 100,19411.5,19588.15,19365.5,19398.7,-42.4,-0.22,34.33,3.76,0.62,https://nsearchives.nseindia.com/content/indices/ind_close_all_17112026.csv
+2026-11-18,INDIA VIX,15.52,16.025,14.5875,15.57,0.05,0.29,,,,https://nsearchives.nseindia.com/content/indices/ind_close_all_18112026.csv
+2026-11-18,NIFTY 50,25323.15,25390.8,25141.8,25227.95,-159.45,-0.63,20.55,3.09,1.35,https://nsearchives.nseindia.com/content/indices/ind_close_all_18112026.csv
+2026-11-18,NIFTY BANK,62204.1,62363.75,61765.45,62038.65,-234.6,-0.38,13.71,1.87,1.01,https://nsearchives.nseindia.com/content/indices/ind_close_all_18112026.csv
+2026-11-18,NIFTY MIDCAP 100,61585.15,61653.65,60913.8,60979.35,-750.65,-1.22,27.34,3.88,0.89,https://nsearchives.nseindia.com/content/indices/ind_close_all_18112026.csv
+2026-11-18,NIFTY SMALLCAP 100,19380.6,19463.85,19276.3,19331.6,-67.1,-0.35,34.21,3.75,0.63,https://nsearchives.nseindia.com/content/indices/ind_close_all_18112026.csv
+2026-11-19,INDIA VIX,15.565,16.895,15.5175,16.11,0.55,3.5,,,,https://nsearchives.nseindia.com/content/indices/ind_close_all_19112026.csv
+2026-11-19,NIFTY 50,25186.8,25514.3,25104.8,25514.3,286.35,1.14,20.78,3.13,1.34,https://nsearchives.nseindia.com/content/indices/ind_close_all_19112026.csv
+2026-11-19,NIFTY BANK,62081.3,63063,61951.1,63063,1024.35,1.65,13.94,1.9,0.99,https://nsearchives.nseindia.com/content/indices/ind_close_all_19112026.csv
+2026-11-19,NIFTY MIDCAP 100,60815.85,61624.4,60686.4,61624.4,645.05,1.06,27.63,3.92,0.88,https://nsearchives.nseindia.com/content/indices/ind_close_all_19112026.csv
+2026-11-19,NIFTY SMALLCAP 100,19308.95,19479.45,19230.85,19468.4,136.8,0.71,34.49,3.78,0.63,https://nsearchives.nseindia.com/content/indices/ind_close_all_19112026.csv
+2026-11-20,INDIA VIX,16.11,17.5625,15.03,17.32,1.21,7.51,,,,https://nsearchives.nseindia.com/content/indices/ind_close_all_20112026.csv
+2026-11-20,NIFTY 50,25368,25808.8,25345.2,25800.6,286.3,1.12,21.02,3.17,1.32,https://nsearchives.nseindia.com/content/indices/ind_close_all_20112026.csv
+2026-11-20,NIFTY BANK,62656.65,64680.8,62598.55,64635.2,1572.2,2.49,14.29,1.95,0.97,https://nsearchives.nseindia.com/content/indices/ind_close_all_20112026.csv
+2026-11-20,NIFTY MIDCAP 100,61220.2,62032.4,61091.2,62031,406.6,0.66,27.81,3.94,0.89,https://nsearchives.nseindia.com/content/indices/ind_close_all_20112026.csv
+2026-11-20,NIFTY SMALLCAP 100,19303.2,19487.95,19274.45,19443.6,-24.8,-0.13,34.45,3.77,0.63,https://nsearchives.nseindia.com/content/indices/ind_close_all_20112026.csv
+2026-11-23,INDIA VIX,17.32,18.6525,17.0425,17.7,0.38,2.18,,,,https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv
+2026-11-23,NIFTY 50,25929.15,25992.6,25343.85,25349.65,-450.95,-1.75,20.65,3.11,1.35,https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv
+2026-11-23,NIFTY BANK,65012.05,65193.4,62546.2,62585.35,-2049.85,-3.17,13.83,1.88,1,https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv
+2026-11-23,NIFTY MIDCAP 100,62201.75,62372.05,61397.05,61403.2,-627.8,-1.01,27.53,3.9,0.88,https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv
+2026-11-23,NIFTY SMALLCAP 100,19483.35,19522.4,19273.9,19314.4,-129.2,-0.66,34.22,3.75,0.63,https://nsearchives.nseindia.com/content/indices/ind_close_all_23112026.csv
+2026-11-25,INDIA VIX,17.6975,18.2375,16.4275,17.67,-0.03,-0.16,,,,https://nsearchives.nseindia.com/content/indices/ind_close_all_25112026.csv
+2026-11-25,NIFTY 50,25658.35,25951.65,25619,25819.25,469.6,1.85,21.03,3.17,1.32,https://nsearchives.nseindia.com/content/indices/ind_close_all_25112026.csv
+2026-11-25,NIFTY BANK,63408.6,64133.8,63247.9,63703.25,1117.9,1.79,14.08,1.92,0.98,https://nsearchives.nseindia.com/content/indices/ind_close_all_25112026.csv
+2026-11-25,NIFTY MIDCAP 100,61941.55,62038.1,61268.3,61584.75,181.55,0.3,27.61,3.92,0.88,https://nsearchives.nseindia.com/content/indices/ind_close_all_25112026.csv
+2026-11-25,NIFTY SMALLCAP 100,19401.8,19456.6,19178.35,19229.35,-85.05,-0.44,34.07,3.73,0.63,https://nsearchives.nseindia.com/content/indices/ind_close_all_25112026.csv
+2026-11-26,INDIA VIX,17.67,17.9125,16.68,16.84,-0.84,-4.73,,,,https://nsearchives.nseindia.com/content/indices/ind_close_all_26112026.csv
+2026-11-26,NIFTY 50,25873.2,25974.95,25733.5,25884.5,65.25,0.25,21.08,3.18,1.32,https://nsearchives.nseindia.com/content/indices/ind_close_all_26112026.csv
+2026-11-26,NIFTY BANK,63883.1,64104.75,63332.3,63535.3,-167.95,-0.26,14.04,1.91,0.99,https://nsearchives.nseindia.com/content/indices/ind_close_all_26112026.csv
+2026-11-26,NIFTY MIDCAP 100,61720.8,62138.45,61630.1,61781.85,197.1,0.32,27.7,3.93,0.88,https://nsearchives.nseindia.com/content/indices/ind_close_all_26112026.csv
+2026-11-26,NIFTY SMALLCAP 100,19267.7,19433.15,19241.55,19372.15,142.8,0.74,34.32,3.76,0.63,https://nsearchives.nseindia.com/content/indices/ind_close_all_26112026.csv
+2026-11-27,INDIA VIX,16.835,16.8625,15.1675,16.55,-0.29,-1.72,,,,https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv
+2026-11-27,NIFTY 50,25839.25,25909.15,25565.9,25607.2,-277.3,-1.07,20.86,3.14,1.33,https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv
+2026-11-27,NIFTY BANK,63326.2,63931.65,62957.7,63040.9,-494.4,-0.78,13.93,1.9,0.99,https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv
+2026-11-27,NIFTY MIDCAP 100,61902.45,62381.8,61741.8,61846.3,64.45,0.1,27.73,3.93,0.88,https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv
+2026-11-27,NIFTY SMALLCAP 100,19390.15,19575.05,19380.9,19481.3,109.15,0.56,34.52,3.78,0.62,https://nsearchives.nseindia.com/content/indices/ind_close_all_27112026.csv
+2026-11-30,INDIA VIX,16.545,16.6925,15.65,16.16,-0.39,-2.36,,,,https://nsearchives.nseindia.com/content/indices/ind_close_all_30112026.csv
+2026-11-30,NIFTY 50,25785.7,26150.55,25729.65,26150.55,543.35,2.12,21.3,3.21,1.31,https://nsearchives.nseindia.com/content/indices/ind_close_all_30112026.csv
+2026-11-30,NIFTY BANK,63574.45,64787.15,63478.75,64787.15,1746.25,2.77,14.32,1.95,0.97,https://nsearchives.nseindia.com/content/indices/ind_close_all_30112026.csv
+2026-11-30,NIFTY MIDCAP 100,62258.05,62981.45,62159.1,62976.7,1130.4,1.83,28.28,4.01,0.86,https://nsearchives.nseindia.com/content/indices/ind_close_all_30112026.csv
+2026-11-30,NIFTY SMALLCAP 100,19595.15,19755.2,19589.3,19660.55,179.25,0.92,35.04,3.83,0.62,https://nsearchives.nseindia.com/content/indices/ind_close_all_30112026.csv
+2026-12-01,INDIA VIX,16.155,16.205,15.0375,15.77,-0.38,-2.37,,,,https://nsearchives.nseindia.com/content/indices/ind_close_all_01122026.csv
+2026-12-01,NIFTY 50,26032.95,26077.15,25864.35,25893.25,-257.3,-0.98,21.09,3.18,1.32,https://nsearchives.nseindia.com/content/indices/ind_close_all_01122026.csv
+2026-12-01,NIFTY BANK,64361.25,64663,64015.15,64168.05,-619.1,-0.96,14.18,1.93,0.98,https://nsearchives.nseindia.com/content/indices/ind_close_all_01122026.csv
+2026-12-01,NIFTY MIDCAP 100,62954.15,62954.15,62554.2,62725.5,-251.2,-0.4,28.17,4,0.86,https://nsearchives.nseindia.com/content/indices/ind_close_all_01122026.csv
+2026-12-01,NIFTY SMALLCAP 100,19735.95,19860.5,19706,19816.05,155.5,0.79,35.32,3.86,0.61,https://nsearchives.nseindia.com/content/indices/ind_close_all_01122026.csv
+2026-12-02,INDIA VIX,15.7725,16.325,14.4875,16.1,0.32,2.04,,,,https://nsearchives.nseindia.com/content/indices/ind_close_all_02122026.csv
+2026-12-02,NIFTY 50,25800.7,25813.85,25536.8,25670,-223.25,-0.86,20.91,3.15,1.33,https://nsearchives.nseindia.com/content/indices/ind_close_all_02122026.csv
+2026-12-02,NIFTY BANK,63955.7,64019.85,63239.25,63785.55,-382.5,-0.6,14.1,1.92,0.98,https://nsearchives.nseindia.com/content/indices/ind_close_all_02122026.csv
+2026-12-02,NIFTY MIDCAP 100,62677.35,62677.35,61759.6,62074.65,-650.85,-1.04,27.88,3.95,0.87,https://nsearchives.nseindia.com/content/indices/ind_close_all_02122026.csv
+2026-12-02,NIFTY SMALLCAP 100,19809.65,19846.15,19659.7,19732,-84.05,-0.42,35.17,3.84,0.61,https://nsearchives.nseindia.com/content/indices/ind_close_all_02122026.csv
+2026-12-03,INDIA VIX,16.095,16.095,14.53,15.31,-0.78,-4.86,,,,https://nsearchives.nseindia.com/content/indices/ind_close_all_03122026.csv
+2026-12-03,NIFTY 50,25779.85,25820,25480.75,25648.5,-21.5,-0.08,20.89,3.15,1.33,https://nsearchives.nseindia.com/content/indices/ind_close_all_03122026.csv
+2026-12-03,NIFTY BANK,64027.6,64086.95,62923.95,63275.7,-509.85,-0.8,13.99,1.91,0.99,https://nsearchives.nseindia.com/content/indices/ind_close_all_03122026.csv
+2026-12-03,NIFTY MIDCAP 100,62324.3,62363.15,61701.7,62048.8,-25.85,-0.04,27.86,3.95,0.87,https://nsearchives.nseindia.com/content/indices/ind_close_all_03122026.csv
+2026-12-03,NIFTY SMALLCAP 100,19795.6,19855.7,19679.25,19758,26,0.13,35.21,3.85,0.61,https://nsearchives.nseindia.com/content/indices/ind_close_all_03122026.csv

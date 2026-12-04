@@ -20,5 +20,6 @@
   {"id": "L-019", "date": "2026-11-25", "title": "What a 1:1 bonus issue changes, and what it does not", "issue": "issues/2026-11-25.json", "topics": ["bonus issue", "record date", "ex-date", "share capital"]},
   {"id": "L-020", "date": "2026-11-26", "title": "What a riskometer level tells you", "issue": "issues/2026-11-26.json", "topics": ["riskometer", "risk levels", "scheme information document", "SEBI"]},
   {"id": "L-021", "date": "2026-11-27", "title": "Why fund assets can fall in a month when money flows in", "issue": "issues/2026-11-27.json", "topics": ["AUM", "net flows", "mark-to-market", "AMFI data"]},
-  {"id": "L-022", "date": "2026-12-03", "title": "How a change in the repo rate travels", "issue": "issues/2026-12-03.json", "topics": ["repo rate", "RBI", "bond yields", "debt funds"]}
+  {"id": "L-022", "date": "2026-12-03", "title": "How a change in the repo rate travels", "issue": "issues/2026-12-03.json", "topics": ["repo rate", "RBI", "bond yields", "debt funds"]},
+  {"id": "L-023", "date": "2026-12-04", "title": "Why a fund house can pause SIPs into an overseas scheme", "issue": "issues/2026-12-04.json", "topics": ["SIP", "overseas investment limit", "fund house notices", "SEBI"]}
 ]
