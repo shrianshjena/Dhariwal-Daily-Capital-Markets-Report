@@ -1,0 +1,84 @@
+*Dhariwal Securities Private Limited · AMFI-registered Mutual Fund Distributor · ARN-369716*
+*Kubeerra Market Brief* · Monday 7 Dec 2026
+
+*At a glance*
+• The RBI raised the repo rate by 50 basis points to 6.00%, more than most economists in a Reuters poll had expected, kept its calibrated tightening stance and raised its 2026-27 growth and CPI inflation projections to 7.5% and 5.3% (RBI; Reuters).
+• The NIFTY 50 rose 0.20% to 25,698.90 and the Sensex 0.52% to 83,796.94, ending three days of declines; Nifty Bank gained 1.33% (NSE; Upstox News).
+• The 10-year G-Sec yield ended almost unchanged at 7.30% and the rupee 3 paise weaker at 93.00 per dollar (Trading Economics; PTI, provisional).
+• Foreign investors sold a net ₹456 crore (Kotak Neo, provisional); IBJA's afternoon rates put gold at ₹1,25,747 per 10 g, down 1.53%, and silver at ₹1,51,276 per kg, down 5.16% (IBJA).
+• US payrolls fell by 6,000 in November against the 90,000 rise expected in a Reuters poll (BLS). From today, NSE and BSE have a new closing auction session and longer F&O hours (SEBI).
+
+*RBI policy*
+The RBI raised the repo rate by 50 basis points to 6.00%, more than most economists in a Reuters poll had expected, and kept its calibrated tightening stance
+• Repo rate: 6.00%
+• Standing deposit facility rate: 5.75%
+• Marginal standing facility rate and Bank Rate: 6.25%
+• CPI inflation, October (provisional): 6.1%
+RBI projections:
+• Real GDP growth, 2026-27: 7.5% (up from October's projection of 7.1%)
+• Real GDP growth, Q3 2026-27: 7.5% (up from October's 6.9%)
+• Real GDP growth, Q1 2027-28: 7.2% (up from October's 7.1%)
+• CPI inflation, 2026-27: 5.3% (up from October's projection of 5.2%)
+• CPI inflation, Q3 2026-27: 6.3% (up from October's 6.0%)
+• CPI inflation, Q1 2027-28: 5.8% (up from October's 5.6%)
+Also announced (RBI): easier foreign investment in corporate debt; general-purpose bonds for banks (draft); wider Account Aggregator coverage.
+
+*Indian markets* (Close, Fri 4 Dec 2026)
+• NIFTY 50: 25,698.90 ▲ +0.20%
+• BSE Sensex: 83,796.94 ▲ +0.52%
+• Nifty Bank: 64,118.75 ▲ +1.33%
+• NIFTY Midcap 100: 62,037.35 ▼ −0.02%
+• NIFTY Smallcap 100: 19,718.60 ▼ −0.20%
+• NSE breadth: 1,739 advanced, 2,040 declined
+
+*NIFTY 50 top gainers and losers* (Close, Fri 4 Dec 2026; ranked by change on the day, not a recommendation)
+Gainers: HCL Technologies +4.37%, Axis Bank +2.52%, Kotak Mahindra Bank +2.44%
+Losers: UltraTech Cement −2.90%, Bajaj Finance −2.80%, Trent −2.63%
+
+*Flows, rupee, bonds and crude* (Fri 4 Dec 2026; FII/DII provisional)
+• FII net (provisional): −₹456 cr
+• DII net (provisional): +₹743 cr
+• USD/INR: ₹93.00
+• 10-year G-Sec yield: 7.30% (▲ +0.5 bp)
+• Brent crude: $92.94 (▼ −2.51%), 3 Dec settlement
+
+*Gold and silver* (4 Dec 2026)
+• Gold 999, IBJA PM rate: ₹1,25,747 per 10 g (▼ −1.53%)
+• Silver 999, IBJA PM rate: ₹1,51,276 per kg (▼ −5.16%)
+• Spot gold, 4 Dec: $3,705 (▼ −0.70%)
+• Spot silver, 4 Dec: $44.97 (▼ −2.00%)
+
+*Global markets* (closes, Asia and Europe Fri 4 Dec, US Thu 3 Dec)
+• Dow Jones: 51,156.87 ▼ −0.20%
+• S&P 500: 7,405.98 ▲ +0.06%
+• Nasdaq Composite: 24,773.02 ▲ +0.34%
+• FTSE 100: 10,976.26 ▲ +0.46%
+• DAX: 25,917.05 ▲ +0.40%
+• CAC 40: 8,347.40 ▼ −0.22%
+• Nikkei 225: 59,944.73 ▼ −2.70%
+• Hang Seng: 22,272.52 ▼ −1.17%
+• Shanghai Composite: 3,618.69 ▼ −1.24%
+• Kospi: 5,241.55 ▼ −5.01%
+• US 10-year yield: 5.04% (▼ −4 bp), 4 Dec
+• Dollar index: 104.86 (▼ −0.22%), 4 Dec
+
+*Market drivers*
+• Crude eased for a second day: Brent traded near $91 a barrel late on Friday, down about 1.7% on the day (Trading Economics), after Thursday's 2.5% fall (Kotak Neo). US commercial crude stocks rose 3.3 million barrels to 422.2 million in the week to 27 Nov (Kotak Neo; Trading Economics), and Gulf oil loadings recovered to more than 80% of pre-war levels in November despite continued attacks on tankers (Trading Economics). Oil reaches India through the import bill, the rupee and inflation.
+• Reserves dipped as gold's value fell: India's foreign exchange reserves were $699.39 billion on 27 Nov, down $1.51 billion in the week, as the value of gold holdings fell while foreign currency assets rose (RBI). Reserves are the RBI's buffer for managing the rupee.
+• IT shares rose as US tech futures fell: IT shares were among Friday's biggest gainers. Business Today reported that Indian IT shares rose while Nasdaq 100 futures fell on fresh doubts about AI companies, with some global money moving to Indian IT. Global technology spending reaches India through the earnings of IT exporters.
+
+*Events and data ahead*
+• Wed 9 Dec: US Federal Reserve decision
+• Thu 10 Dec: US consumer inflation for November
+• Mon 14 Dec: India's consumer inflation for November
+• Tue 15 Dec: India's trade data for November
+• Thu 17 Dec: ECB and Bank of England decisions
+• Fri 18 Dec: RBI minutes and Bank of Japan decision
+
+*Mutual funds*
+• In October, equity funds took in a net ₹32,994 crore, a 68th straight month of net inflows, and debt funds took ₹1,13,438 crore, led by liquid and overnight funds
+
+Sources are named in the full brief.
+_For market information and investor education only. Not investment advice, research or a recommendation to buy, sell or hold any security or scheme. Dhariwal Securities is an AMFI-registered Mutual Fund Distributor, not a SEBI-registered Investment Adviser or Research Analyst. Figures are from the sources named in the full brief and may be provisional; there is no guarantee of returns._
+Mutual Fund investments are subject to market risks, read all scheme related documents carefully.
+Kubeerra disclaimer: https://www.kubeerra.com/disclaimer

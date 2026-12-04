@@ -85,6 +85,8 @@ def figure(value, fmt):
         return group_indian(value, 2)
     if fmt == "pct_level":
         return f"{value:.2f}%"
+    if fmt == "pct1":
+        return f"{value:.1f}%"
     if fmt == "lakh_crore":
         return f"{RUPEE}{value:.2f} lakh cr"
     if fmt == "count":

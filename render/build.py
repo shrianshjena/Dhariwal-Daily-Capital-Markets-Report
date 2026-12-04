@@ -65,6 +65,11 @@ def sector_view(issue):
 CLUSTERS = [
     ("week", "The week", "Each market's change from the previous week's last close", [
         ("week", "Week in review", lambda i: bool((i.get("week") or {}).get("items")))]),
+    ("policy", "RBI policy", "The Reserve Bank's decision and projections, other measures, the market's reaction, named analysts' readings and rule changes taking effect", [
+        ("policy", "The decision", lambda i: bool(i.get("policy"))),
+        ("policyviews", "Reaction and readings", lambda i: bool((i.get("policy") or {}).get("reaction") or (i.get("policy") or {}).get("views"))),
+        ("policyedu", "What a rate change reaches", lambda i: bool((i.get("policy") or {}).get("explainer"))),
+        ("regs", "Rule changes taking effect", lambda i: bool((i.get("policy") or {}).get("regulatory")))]),
     ("markets", "Markets", "Indian indices, the day's biggest movers, levels, sectors, flows and the rupee", [
         ("snapshot", "Market snapshot", lambda i: True),
         ("movers", "Top gainers and losers", lambda i: bool(i.get("movers"))),

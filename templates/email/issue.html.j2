@@ -188,6 +188,40 @@ a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!important
 </td></tr>
 {% endif %}
 
+{#- RBI policy: only in issues that carry an MPC decision (D-066) -#}
+{% if has("policy") %}{% set P = issue.policy %}
+{{ band("policy") }}
+{{ sec("policy", P.headline) }}
+<tr><td class="gut"{% if OL %} align="left"{% endif %} style="{{ TL }}padding:14px {{ G }}px 0{{ GP }};">
+{% set pt = [] %}{% for t in P.decision %}{% set _ = pt.append({"label": t.label, "value": t|figure, "change_pct": none, "detail": t.detail}) %}{% endfor %}
+{{ tiles(pt, 2) }}
+{% for d in P.get("facts", []) %}{{ item(d.get('title'), d.text, d|srcs) }}{% endfor %}
+{% if P.get("projections") %}{{ label("RBI's projections", C.text.secondary, 18) }}
+{% set pp = [] %}{% for t in P.projections %}{% set _ = pp.append({"label": t.label, "value": t|figure, "change_pct": none, "detail": t.detail}) %}{% endfor %}
+{{ tiles(pp, 2) }}{% endif %}
+{{ srcline((P.decision + (P.get("projections") or []))|map("srcs")|sum(start=[]), 10) }}
+{% if P.get("measures") %}{{ label("Other announcements", C.text.secondary, 18) }}
+{% for d in P.measures %}{{ item(d.get('title'), d.text, d|srcs, 8) }}{% endfor %}{% endif %}
+</td></tr>
+{% if "policyviews" in S %}{{ sec("policyviews", None) }}
+<tr><td class="gut"{% if OL %} align="left"{% endif %} style="{{ TL }}padding:4px {{ G }}px 0{{ GP }};">
+{% if P.get("reaction") %}{{ label("How markets moved", C.text.secondary, 12) }}
+{% for d in P.reaction %}{{ item(d.get('title'), d.text, d|srcs, 8) }}{% endfor %}{% endif %}
+{% if P.get("views") %}{{ label("What economists and analysts said", C.text.secondary, 18) }}
+{% for d in P.views %}{{ item(d.get('title'), d.text, d|srcs, 8) }}{% endfor %}
+{{ para("Views and expectations are those of the named sources, not of Kubeerra, which makes no forecast.", 12, 13, C.text.secondary) }}{% endif %}
+</td></tr>{% endif %}
+{% if "policyedu" in S %}{{ sec("policyedu", "How a change in the policy rate reaches loans, deposits and debt funds") }}
+<tr><td class="gut"{% if OL %} align="left"{% endif %} style="{{ TL }}padding:4px {{ G }}px 0{{ GP }};">
+{% for d in P.explainer %}{{ item(d.get('title'), d.text, d|srcs) }}{% endfor %}
+{{ para("For investor education only; not a recommendation.", 12, 13, C.text.secondary) }}
+</td></tr>{% endif %}
+{% if "regs" in S %}{{ sec("regs", None) }}
+<tr><td class="gut"{% if OL %} align="left"{% endif %} style="{{ TL }}padding:4px {{ G }}px 0{{ GP }};">
+{% for d in P.regulatory %}{{ item(d.get('title'), d.text, d|srcs) }}{% endfor %}
+</td></tr>{% endif %}
+{% endif %}
+
 {#- 1 Markets -#}
 {{ band("markets") }}
 {{ sec("snapshot", issue.snapshot.headline) }}

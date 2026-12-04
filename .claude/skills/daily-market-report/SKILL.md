@@ -42,6 +42,18 @@ events), 4 Gold and silver, 5 Companies (results, big movers, corporate actions,
 news), 6 Mutual funds (corner, talk to us, learn), 7 Calendar. The PDF ends with a full page of
 disclosures (D-053) and runs seven to fourteen pages (D-055).
 
+**RBI policy (D-066).** An issue that follows an RBI monetary policy decision adds `policy`, which
+becomes Part 1, "RBI policy", ahead of Markets in every format: a factual headline; the decision
+figures (`decision`: repo rate, standing deposit facility rate, marginal standing facility rate and
+Bank Rate, cash reserve ratio, each with its change and previous level in the detail line); the
+vote and stance (`facts`); the RBI's projections (`projections`, format `pct1` for one-decimal
+figures); other announcements (`measures`); how markets moved (`reaction`); what named economists
+and analysts said (`views`, every expectation attributed, never a Kubeerra forecast); an
+investor-education note on how a change in the policy rate reaches loans, deposits and debt funds
+(`explainer`); and rule changes taking effect, with their dates (`regulatory`). Source the decision
+to the RBI's own statement first and cross-check it with a second outlet. The Gmail summary leads
+with two policy cards and the WhatsApp card adds a panel of the decision figures.
+
 The PDF is the complete issue. The **Gmail email is a summary sent with the PDF attached**
 (D-064): masthead and headline, At a glance with the six key numbers, today's scheduled events,
 eight section cards numbered as in the PDF (snapshot and movers, sectors, flows, drivers, world

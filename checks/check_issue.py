@@ -387,6 +387,10 @@ def main():
     if mv:
         confirm += [f"- [ ] {mv['universe']} {kind}: {x['name']} {fmt.pct(x['change_pct'])}, {mv['source']['url']}"
                     for kind, rows in (("gainer", mv["gainers"]), ("loser", mv["losers"])) for x in rows]
+    pl = issue.get("policy")
+    if pl:
+        confirm += [f"- [ ] RBI policy: {t['label']} {fmt.figure(t['value'], t['format'])}, {t['source']['url']}"
+                    for t in pl["decision"] + (pl.get("projections") or [])]
     mt = issue.get("metals")
     if mt:
         ib = mt["ibja"]

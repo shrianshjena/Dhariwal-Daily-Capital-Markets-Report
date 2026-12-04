@@ -123,6 +123,7 @@ table.schemes td.c { color: {{ C.text.secondary }}; }
 .item { margin-top: 2mm; break-inside: avoid; }
 .cols2 { column-count: 2; column-gap: 8mm; }
 .cols2 > * { break-inside: avoid; }
+.cols2.flow { columns: 1; }
 table.tiles { width: 100%; border-collapse: collapse; margin-top: 2.5mm; table-layout: fixed; break-inside: avoid; }
 table.tiles td { vertical-align: top; border-top: 0.75pt solid {{ C.border.default }}; padding: 2.5mm 4mm 2.6mm 0; }
 .tile-label { color: {{ C.text.secondary }}; }
@@ -243,6 +244,46 @@ table.agenda td.t.accent { color: {{ C.brand.cobalt }}; }
 {% if wk.get("notes") %}<div class="cols2">{% for n in wk.notes %}{{ item(n.get("title"), n.text, n|srcs) }}{% endfor %}</div>{% endif %}
 {{ src(wk["items"]|unique_sources) }}
 </section>
+{% endif %}
+
+{#- RBI policy: only in issues that carry an MPC decision (D-066) -#}
+{% if "policy" in S %}{% set P = issue.policy %}
+{{ band("policy") }}
+<section class="sec">
+{{ sechead("policy", P.headline) }}
+{% set n = 2 if P.decision|length in (2, 4) else 3 %}<table class="tiles">
+{% for row in P.decision|batch(n) %}
+<tr>{% for t in row %}<td><p class="mono tile-label">{{ t.label }}</p><p class="tile-value num">{{ t|figure }}</p><p class="tile-detail">{{ t.detail|t }}</p></td>{% endfor %}{% for _ in range(n - row|length) %}<td></td>{% endfor %}</tr>
+{% endfor %}
+</table>
+{% if P.get("facts") %}<div class="cols2">{% for d in P.facts %}{{ item(d.get('title'), d.text, d|srcs) }}{% endfor %}</div>{% endif %}
+{% if P.get("projections") %}<div class="block"><p class="mono quiet barhead">RBI's projections</p>
+{% set n = 2 if P.projections|length in (2, 4) else 3 %}<table class="tiles">
+{% for row in P.projections|batch(n) %}
+<tr>{% for t in row %}<td><p class="mono tile-label">{{ t.label }}</p><p class="tile-value num">{{ t|figure }}</p><p class="tile-detail">{{ t.detail|t }}</p></td>{% endfor %}{% for _ in range(n - row|length) %}<td></td>{% endfor %}</tr>
+{% endfor %}
+</table></div>{% endif %}
+{{ src((P.decision + (P.get("projections") or []))|map("srcs")|sum(start=[])) }}
+{% if P.get("measures") %}<p class="mono quiet barhead">Other announcements</p>
+<div class="cols2">{% for d in P.measures %}{{ item(d.get('title'), d.text, d|srcs) }}{% endfor %}</div>{% endif %}
+</section>
+{% if "policyviews" in S %}<section class="sec">
+{{ sechead("policyviews", None) }}
+{% if P.get("reaction") %}<p class="mono quiet barhead">How markets moved</p>
+<div class="cols2">{% for d in P.reaction %}{{ item(d.get('title'), d.text, d|srcs) }}{% endfor %}</div>{% endif %}
+{% if P.get("views") %}<p class="mono quiet barhead">What economists and analysts said</p>
+<div class="cols2">{% for d in P.views %}{{ item(d.get('title'), d.text, d|srcs) }}{% endfor %}</div>
+<p class="note">Views and expectations are those of the named sources, not of Kubeerra, which makes no forecast.</p>{% endif %}
+</section>{% endif %}
+{% if "policyedu" in S %}<section class="sec">
+{{ sechead("policyedu", "How a change in the policy rate reaches loans, deposits and debt funds") }}
+<div class="cols2">{% for d in P.explainer %}{{ item(d.get('title'), d.text, d|srcs) }}{% endfor %}</div>
+<p class="note">For investor education only; not a recommendation.</p>
+</section>{% endif %}
+{% if "regs" in S %}<section class="sec">
+{{ sechead("regs", None) }}
+<div class="cols2 flow">{% for d in P.regulatory %}{{ item(d.get('title'), d.text, d|srcs) }}{% endfor %}</div>
+</section>{% endif %}
 {% endif %}
 
 {#- 1 Markets -#}
@@ -495,7 +536,7 @@ table.agenda td.t.accent { color: {{ C.brand.cobalt }}; }
 {{ sechead("talk", None) }}
 <div class="talk"><h4>{{ pub.talk.title }}</h4><p>{{ pub.talk.text|t }}</p><p><strong>{% for k in pub.talk.links %}{{ klink(kb[k]) }}{% if not loop.last %} · {% endif %}{% endfor %}</strong> · Phone {{ pub.contacts.phone|t }} · <a href="mailto:{{ pub.contacts.email }}">{{ pub.contacts.email }}</a></p></div>
 </section>
-<section class="sec keep">
+<section class="sec">
 {{ sechead("learn", issue.learn.id ~ ": " ~ issue.learn.title) }}
 <div class="learn">
 <div class="body">{% for p in issue.learn.paragraphs %}<p>{{ p|t }}</p>{% endfor %}</div>

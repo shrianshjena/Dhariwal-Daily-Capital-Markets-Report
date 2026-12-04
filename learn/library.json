@@ -21,5 +21,6 @@
   {"id": "L-020", "date": "2026-11-26", "title": "What a riskometer level tells you", "issue": "issues/2026-11-26.json", "topics": ["riskometer", "risk levels", "scheme information document", "SEBI"]},
   {"id": "L-021", "date": "2026-11-27", "title": "Why fund assets can fall in a month when money flows in", "issue": "issues/2026-11-27.json", "topics": ["AUM", "net flows", "mark-to-market", "AMFI data"]},
   {"id": "L-022", "date": "2026-12-03", "title": "How a change in the repo rate travels", "issue": "issues/2026-12-03.json", "topics": ["repo rate", "RBI", "bond yields", "debt funds"]},
-  {"id": "L-023", "date": "2026-12-04", "title": "Why a fund house can pause SIPs into an overseas scheme", "issue": "issues/2026-12-04.json", "topics": ["SIP", "overseas investment limit", "fund house notices", "SEBI"]}
+  {"id": "L-023", "date": "2026-12-04", "title": "Why a fund house can pause SIPs into an overseas scheme", "issue": "issues/2026-12-04.json", "topics": ["SIP", "overseas investment limit", "fund house notices", "SEBI"]},
+  {"id": "L-024", "date": "2026-12-07", "title": "Why a repo rate rise moves some debt funds more than others", "issue": "issues/2026-12-07.json", "topics": ["repo rate", "bond yields", "debt funds", "Macaulay duration"]}
 ]

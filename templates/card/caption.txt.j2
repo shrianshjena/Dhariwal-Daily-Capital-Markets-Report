@@ -20,6 +20,23 @@
 {% endfor %}
 
 {% endif %}
+{% if issue.get('policy') %}{% set P = issue.policy %}
+*RBI policy*
+{{ P.headline }}
+{% for t in P.decision %}
+• {{ t.label }}: {{ t|figure }}
+{% endfor %}
+{% if P.get("projections") %}
+RBI projections:
+{% for t in P.projections %}
+• {{ t.label }}: {{ t|figure }} ({{ t.detail.split(";")[0][:1]|lower }}{{ t.detail.split(";")[0][1:] }})
+{% endfor %}
+{% endif %}
+{% if P.get("measures") %}
+Also announced (RBI): {% for d in P.measures[:3] %}{{ d.title[:1]|lower }}{{ d.title[1:] }}{{ "; " if not loop.last else "" }}{% endfor %}.
+{% endif %}
+
+{% endif %}
 *Indian markets* ({{ issue.snapshot.as_of }})
 {% for r in issue.snapshot.indices %}
 • {{ r.name }}: {{ idx(r) }}
@@ -38,7 +55,7 @@ Losers: {% for x in mv.losers %}{{ x.name }} {{ x.change_pct|pct }}{{ ", " if no
 
 *Flows, rupee, bonds and crude* ({{ issue.flows.get("as_of") or issue.snapshot.as_of }})
 {% for t in issue.flows.tiles %}
-• {{ t.label }}{{ " (provisional)" if t.provisional|default(false) else "" }}: {{ t|figure }}{% if t|chip %} ({{ t|chip }}){% endif +%}
+• {{ t.label }}{{ " (provisional)" if t.provisional|default(false) else "" }}: {{ t|figure }}{% if t|chip %} ({{ t|chip }}){% endif %}{% if t.get("as_of") %}, {{ t.as_of }}{% endif +%}
 {% endfor %}
 {% if metals %}
 
@@ -55,7 +72,7 @@ Losers: {% for x in mv.losers %}{{ x.name }} {{ x.change_pct|pct }}{{ ", " if no
 • {{ g.name }}: {{ g.close|level }}{% if g.change_pct is not none %} {{ g.change_pct|arrow }} {{ g.change_pct|pct }}{% endif +%}
 {% endfor %}
 {% for x in issue.global.get("extras", []) %}
-• {{ x.label }}: {{ x|figure }}{% if x|chip %} ({{ x|chip }}){% endif +%}
+• {{ x.label }}: {{ x|figure }}{% if x|chip %} ({{ x|chip }}){% endif %}{% if x.get("as_of") %}, {{ x.as_of }}{% endif +%}
 {% endfor %}
 {% if issue.get('outlook') %}{% set ol = issue.outlook %}
 

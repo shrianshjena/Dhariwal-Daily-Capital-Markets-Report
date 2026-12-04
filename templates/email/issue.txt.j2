@@ -43,6 +43,55 @@ Important disclosures (at the end)
 Sources: {{ names(wk["items"]|unique_sources) }}
 
 {% endif %}
+{% if "policy" in S %}{% set P = issue.policy %}
+{{ band("policy") }}
+
+{{ head("policy") }}
+{{ P.headline }}
+{% for t in P.decision %}
+- {{ t.label }}: {{ t|figure }}. {{ t.detail }}
+{% endfor %}
+{% for d in P.get("facts", []) %}
+- {% if d.get('title') %}{{ d.title }}: {% endif %}{{ d.text }} ({{ names(d|srcs) }})
+{% endfor %}
+{% if P.get("projections") %}
+RBI's projections:
+{% for t in P.projections %}
+- {{ t.label }}: {{ t|figure }}. {{ t.detail }}
+{% endfor %}
+{% endif %}
+Sources: {{ names((P.decision + (P.get("projections") or []))|map("srcs")|sum(start=[])) }}
+{% if P.get("measures") %}
+Other announcements:
+{% for d in P.measures %}
+- {% if d.get('title') %}{{ d.title }}: {% endif %}{{ d.text }} ({{ names(d|srcs) }})
+{% endfor %}
+{% endif %}
+{% if "policyviews" in S %}
+
+{{ head("policyviews") }}
+{% for d in P.get("reaction", []) + P.get("views", []) %}
+- {% if d.get('title') %}{{ d.title }}: {% endif %}{{ d.text }} ({{ names(d|srcs) }})
+{% endfor %}
+Views and expectations are those of the named sources, not of Kubeerra, which makes no forecast.
+{% endif %}
+{% if "policyedu" in S %}
+
+{{ head("policyedu") }}
+{% for d in P.explainer %}
+- {% if d.get('title') %}{{ d.title }}: {% endif %}{{ d.text }} ({{ names(d|srcs) }})
+{% endfor %}
+For investor education only; not a recommendation.
+{% endif %}
+{% if "regs" in S %}
+
+{{ head("regs") }}
+{% for d in P.regulatory %}
+- {% if d.get('title') %}{{ d.title }}: {% endif %}{{ d.text }} ({{ names(d|srcs) }})
+{% endfor %}
+{% endif %}
+
+{% endif %}
 {{ band("markets") }}
 
 {{ head("snapshot") }}

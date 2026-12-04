@@ -53,7 +53,8 @@
         "pct_level",
         "usd_bbl",
         "usd_oz",
-        "usd_oz2"
+        "usd_oz2",
+        "pct1"
       ]
     },
     "figure": {
@@ -1618,6 +1619,77 @@
           "items": {
             "$ref": "#/$defs/sourced_text"
           }
+        }
+      }
+    },
+    "policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "headline",
+        "decision"
+      ],
+      "description": "An RBI monetary policy decision (D-066): the rates, the vote and stance, projections and other measures, the market's reaction, named analysts' readings, investor education on how a rate change reaches loans, deposits and debt funds, and rule changes taking effect. Every expectation is attributed; never a Kubeerra forecast.",
+      "properties": {
+        "headline": {
+          "$ref": "#/$defs/text"
+        },
+        "decision": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 6,
+          "items": {
+            "$ref": "#/$defs/figure"
+          }
+        },
+        "facts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/sourced_text"
+          },
+          "maxItems": 6
+        },
+        "projections": {
+          "type": "array",
+          "maxItems": 6,
+          "items": {
+            "$ref": "#/$defs/figure"
+          }
+        },
+        "measures": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/sourced_text"
+          },
+          "maxItems": 8
+        },
+        "reaction": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/sourced_text"
+          },
+          "maxItems": 5
+        },
+        "views": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/sourced_text"
+          },
+          "maxItems": 6
+        },
+        "explainer": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/sourced_text"
+          },
+          "maxItems": 4
+        },
+        "regulatory": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/sourced_text"
+          },
+          "maxItems": 8
         }
       }
     }

@@ -50,12 +50,17 @@
   a subscribe or avoid rating. IPO aggregators (IPO Gyani, Investorgain, Chittorgarh, IPO Watch,
   Dhan's IPO blog) and Groww blog pages (a "What is Grey Market Premium?" link in their
   navigation) are out. Open each IPO page and search it for "GMP" and "grey market" before
-  citing it. Pages that passed on 29 Oct 2026: Business Standard, Outlook Money, HDFC Sky news
-  and IPO pages, Kotak Neo news, Upstox news, JM Financial market news, PTI-Bhasha wire copy.
+  citing it. Pages that passed on 29 Oct 2026: Business Standard, Outlook Money, Kotak Neo news,
+  Upstox news, JM Financial market news, PTI-Bhasha wire copy (HDFC Sky passed then but is out
+  since 4 Dec 2026, see below).
   Added on 30 Oct 2026: Angel One news IPO pages, Kotak Neo IPO pages, Fintechbiznews,
   Cafemutual, Corplaw Updates and Upstox's FII/DII data page. Added on 2 Nov 2026: Kotak Neo's FII/DII data
   page (shows month totals), Liquide's market blog and Investing.com news. Out on 30 Oct 2026: 5paisa (its
-  footer links to a GMP explainer) and Tapetide (its IPO section shows GMP).
+  footer links to a GMP explainer) and Tapetide (its IPO section shows GMP). Out on 4 Dec 2026:
+  HDFC Sky news and IPO pages (a "What is GMP In IPO" link in their navigation), Economic Times
+  pages whose trending bar links to IPO GMP articles, and any Kotak Neo IPO page that embeds an
+  "Apply or Avoid?" review video (seen on the Encube Ethicals and Swara Baby Products pages; check
+  each Kotak Neo IPO page before citing it).
 - Not reporting, so never cited: indianopinion.org (AI-written summaries of other outlets; never
   label them Reuters) and broker marketing pages such as Admirals' traders' blog. Label wire copy
   carried elsewhere as "Reuters via <site>" or "PTI via <site>".
