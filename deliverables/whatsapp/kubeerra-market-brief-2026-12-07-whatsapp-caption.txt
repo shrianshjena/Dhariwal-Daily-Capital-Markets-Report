@@ -6,7 +6,7 @@
 • The NIFTY 50 rose 0.20% to 25,698.90 and the Sensex 0.52% to 83,796.94, ending three days of declines; Nifty Bank gained 1.33% (NSE; Upstox News).
 • The 10-year G-Sec yield ended almost unchanged at 7.30% and the rupee 3 paise weaker at 93.00 per dollar (Trading Economics; PTI, provisional).
 • Foreign investors sold a net ₹456 crore (Kotak Neo, provisional); IBJA's afternoon rates put gold at ₹1,25,747 per 10 g, down 1.53%, and silver at ₹1,51,276 per kg, down 5.16% (IBJA).
-• US payrolls fell by 6,000 in November against the 90,000 rise expected in a Reuters poll (BLS). From today, NSE and BSE have a new closing auction session and longer F&O hours (SEBI).
+• On Friday the Nasdaq Composite fell 2.37% and the S&P 500 1.47% as AI-linked chip shares dropped; US payrolls fell by 6,000 in November, against a 90,000 rise expected in a Reuters poll (Xinhua; AP; BLS). From today, NSE and BSE have a new closing auction and longer F&O hours (SEBI).
 
 *RBI policy*
 The RBI raised the repo rate by 50 basis points to 6.00%, more than most economists in a Reuters poll had expected, and kept its calibrated tightening stance
@@ -40,18 +40,18 @@ Losers: UltraTech Cement −2.90%, Bajaj Finance −2.80%, Trent −2.63%
 • DII net (provisional): +₹743 cr
 • USD/INR: ₹93.00
 • 10-year G-Sec yield: 7.30% (▲ +0.5 bp)
-• Brent crude: $92.94 (▼ −2.51%), 3 Dec settlement
+• Brent crude: $91.63 (▼ −1.41%), 4 Dec settlement
 
 *Gold and silver* (4 Dec 2026)
 • Gold 999, IBJA PM rate: ₹1,25,747 per 10 g (▼ −1.53%)
 • Silver 999, IBJA PM rate: ₹1,51,276 per kg (▼ −5.16%)
-• Spot gold, 4 Dec: $3,705 (▼ −0.70%)
-• Spot silver, 4 Dec: $44.97 (▼ −2.00%)
+• Spot gold, 4 Dec: $3,793 (▲ +1.63%)
+• Spot silver, 4 Dec: $46.24 (▲ +0.95%)
 
-*Global markets* (closes, Asia and Europe Fri 4 Dec, US Thu 3 Dec)
-• Dow Jones: 51,156.87 ▼ −0.20%
-• S&P 500: 7,405.98 ▲ +0.06%
-• Nasdaq Composite: 24,773.02 ▲ +0.34%
+*Global markets* (closes, Fri 4 Dec)
+• Dow Jones: 50,760.79 ▼ −0.77%
+• S&P 500: 7,297.07 ▼ −1.47%
+• Nasdaq Composite: 24,186.78 ▼ −2.37%
 • FTSE 100: 10,976.26 ▲ +0.46%
 • DAX: 25,917.05 ▲ +0.40%
 • CAC 40: 8,347.40 ▼ −0.22%
@@ -59,11 +59,11 @@ Losers: UltraTech Cement −2.90%, Bajaj Finance −2.80%, Trent −2.63%
 • Hang Seng: 22,272.52 ▼ −1.17%
 • Shanghai Composite: 3,618.69 ▼ −1.24%
 • Kospi: 5,241.55 ▼ −5.01%
-• US 10-year yield: 5.04% (▼ −4 bp), 4 Dec
+• US 10-year yield: 5.01% (▼ −7 bp), 4 Dec close
 • Dollar index: 104.86 (▼ −0.22%), 4 Dec
 
 *Market drivers*
-• Crude eased for a second day: Brent traded near $91 a barrel late on Friday, down about 1.7% on the day (Trading Economics), after Thursday's 2.5% fall (Kotak Neo). US commercial crude stocks rose 3.3 million barrels to 422.2 million in the week to 27 Nov (Kotak Neo; Trading Economics), and Gulf oil loadings recovered to more than 80% of pre-war levels in November despite continued attacks on tankers (Trading Economics). Oil reaches India through the import bill, the rupee and inflation.
+• Crude eased for a second day: Brent settled at $91.63 a barrel on Friday, down 1.41%, after Thursday's 2.5% fall (Reuters; Xinhua; Kotak Neo). Reuters linked Friday's fall to the drop in US payrolls and a rise in US crude stocks, while attacks on tankers near the Strait of Hormuz gave some support. US commercial crude stocks rose 3.3 million barrels to 422.2 million in the week to 27 Nov (Kotak Neo; Trading Economics). Oil reaches India through the import bill, the rupee and inflation.
 • Reserves dipped as gold's value fell: India's foreign exchange reserves were $699.39 billion on 27 Nov, down $1.51 billion in the week, as the value of gold holdings fell while foreign currency assets rose (RBI). Reserves are the RBI's buffer for managing the rupee.
 • IT shares rose as US tech futures fell: IT shares were among Friday's biggest gainers. Business Today reported that Indian IT shares rose while Nasdaq 100 futures fell on fresh doubts about AI companies, with some global money moving to Indian IT. Global technology spending reaches India through the earnings of IT exporters.
 

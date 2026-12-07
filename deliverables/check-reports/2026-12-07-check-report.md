@@ -2,7 +2,7 @@ Suggested subject: Kubeerra Market Brief · Mon 7 Dec: RBI raises repo rate 50 b
 
 # Checks for kubeerra-market-brief-2026-12-07
 
-- WARN: Outlook email HTML is 190,858 bytes; above 150 KB a Gmail reader of the sent copy may see it clipped
+- WARN: Outlook email HTML is 192,235 bytes; above 150 KB a Gmail reader of the sent copy may see it clipped
 - WARN: clock time in a client edition at /policy/regulatory/0/text: '3:30 PM'
 - WARN: PDF has 16 pages; the usual length is 7 to 14
 - PASS: No em or en dashes in the issue, email, text or PDF
@@ -11,15 +11,15 @@ Suggested subject: Kubeerra Market Brief · Mon 7 Dec: RBI raises repo rate 50 b
 - PASS: ARN present in both emails, text and PDF
 - PASS: standard warning (exact) present in both emails, text and PDF
 - PASS: not an Investment Adviser present in both emails, text and PDF
-- PASS: Gmail email HTML size 49,787 bytes (under 50 KB, so the draft agent can copy it; Gmail clips above about 102 KB)
+- PASS: Gmail email HTML size 49,958 bytes (under 50 KB, so the draft agent can copy it; Gmail clips above about 102 KB)
 - PASS: Outlook email: all text on light backgrounds (readable if Outlook drops colours)
 - PASS: All 71 links in the emails and PDF go to kubeerra.com or the firm's email address
-- PASS: Sources list covers all 127 URLs used
+- PASS: Sources list covers all 131 URLs used
 - PASS: No sources from grey market premium sites
 - PASS: WhatsApp caption opens with the registered name and ARN
 - PASS: WhatsApp caption carries the standard warning and only kubeerra.com links
 - PASS: Client edition: no internal labels; registration at the bottom
-- PASS: PDF text is selectable (45,557 characters)
+- PASS: PDF text is selectable (46,701 characters)
 - PASS: All PDF fonts embedded
 
 ## Figures to confirm before sending (32)
@@ -33,7 +33,7 @@ Suggested subject: Kubeerra Market Brief · Mon 7 Dec: RBI raises repo rate 50 b
 - [ ] DII net: +₹743 cr, https://www.kotakneo.com/share-market-today/fii-dii-data/
 - [ ] USD/INR: ₹93.00, https://www.dtnext.in/news/business/rupee-falls-3-paise-to-close-at-93-against-us-dollar-after-rbi-policy-decision
 - [ ] 10-year G-Sec yield: 7.30% (+0.5 bp), https://tradingeconomics.com/india/government-bond-yield
-- [ ] Brent crude: $92.94 (−2.51%), https://www.infoquest.co.th/2026/689717
+- [ ] Brent crude: $91.63 (−1.41%), https://live.euronext.com/en/financial-news/oil-falls-after-us-employment-declines-crude-inventories-build
 - [ ] Total net inflows: ₹1.74 lakh cr, https://www.amfiindia.com/uploads/AMFI_Monthly_Note_October2026_cd03bc1103.pdf
 - [ ] Equity fund net inflows: ₹32,994 cr (−13.87%), https://www.amfiindia.com/uploads/AMFI_Monthly_Note_October2026_cd03bc1103.pdf
 - [ ] SIP contributions: ₹32,160 cr, https://www.amfiindia.com/uploads/AMFI_Monthly_Note_October2026_cd03bc1103.pdf

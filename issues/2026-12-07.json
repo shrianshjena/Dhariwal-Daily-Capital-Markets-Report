@@ -7,7 +7,7 @@
     "label": "Client edition 022",
     "audience": "client",
     "india_as_of": "Close, Fri 4 Dec 2026",
-    "global_as_of": "Closes, Asia and Europe Fri 4 Dec, US Thu 3 Dec",
+    "global_as_of": "Closes, Fri 4 Dec",
     "preheader": "The RBI raised the repo rate by 50 basis points to 6.00% and lifted its growth and inflation projections; the NIFTY 50 rose 0.20% to 25,698.90 on Friday.",
     "subject": "Kubeerra Market Brief · Mon 7 Dec: RBI raises repo rate 50 bps to 6.00%; NIFTY 50 up 0.20%"
   },
@@ -16,7 +16,7 @@
     "The NIFTY 50 rose 0.20% to 25,698.90 and the Sensex 0.52% to 83,796.94, ending three days of declines; Nifty Bank gained 1.33% (NSE; Upstox News).",
     "The 10-year G-Sec yield ended almost unchanged at 7.30% and the rupee 3 paise weaker at 93.00 per dollar (Trading Economics; PTI, provisional).",
     "Foreign investors sold a net ₹456 crore (Kotak Neo, provisional); IBJA's afternoon rates put gold at ₹1,25,747 per 10 g, down 1.53%, and silver at ₹1,51,276 per kg, down 5.16% (IBJA).",
-    "US payrolls fell by 6,000 in November against the 90,000 rise expected in a Reuters poll (BLS). From today, NSE and BSE have a new closing auction session and longer F&O hours (SEBI)."
+    "On Friday the Nasdaq Composite fell 2.37% and the S&P 500 1.47% as AI-linked chip shares dropped; US payrolls fell by 6,000 in November, against a 90,000 rise expected in a Reuters poll (Xinhua; AP; BLS). From today, NSE and BSE have a new closing auction and longer F&O hours (SEBI)."
   ],
   "policy": {
     "headline": "The RBI raised the repo rate by 50 basis points to 6.00%, more than most economists in a Reuters poll had expected, and kept its calibrated tightening stance",
@@ -648,23 +648,23 @@
       },
       {
         "label": "Brent crude",
-        "value": 92.94,
+        "value": 91.63,
         "format": "usd_bbl",
-        "change_pct": -2.51,
-        "detail": "February contract settlement on Thu 3 Dec, down $2.39, as record US output and a rise in US crude stocks outweighed a reported tanker explosion in the Strait of Hormuz (The Nation)",
-        "as_of": "3 Dec settlement",
+        "change_pct": -1.41,
+        "detail": "February contract settlement on Fri 4 Dec, down $1.31, after Thursday's $2.39 fall; Reuters said the fall in US payrolls and higher US crude stocks raised demand concerns, while attacks on tankers near the Strait of Hormuz gave some support",
+        "as_of": "4 Dec settlement",
         "source": {
-          "name": "InfoQuest",
-          "url": "https://www.infoquest.co.th/2026/689717"
+          "name": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/oil-falls-after-us-employment-declines-crude-inventories-build"
         },
         "also": [
           {
-            "name": "The Nation (Thailand)",
-            "url": "https://www.nationthailand.com/news/world/40074244"
+            "name": "Xinhua via The Star",
+            "url": "https://www.thestar.com.my/news/world/2026/12/05/crude-futures-settle-lower"
           },
           {
-            "name": "PTI via DT Next",
-            "url": "https://www.dtnext.in/news/business/rupee-falls-3-paise-to-close-at-93-against-us-dollar-after-rbi-policy-decision"
+            "name": "Newsquawk",
+            "url": "https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-263-lower-at-usd-8436bbl-brent-g7-settles-usd-239-lower-at-usd-9294bbl"
           }
         ]
       }
@@ -742,23 +742,27 @@
     }
   },
   "outlook": {
-    "headline": "Lower US payrolls, crude near $91 and the Fed's 9 Dec decision frame the week after the RBI's rise",
+    "headline": "Lower US payrolls, Brent at $91.63 and the Fed's 9 Dec decision frame the week after the RBI's rise",
     "drivers": [
       {
         "title": "Crude eased for a second day",
-        "text": "Brent traded near $91 a barrel late on Friday, down about 1.7% on the day (Trading Economics), after Thursday's 2.5% fall (Kotak Neo). US commercial crude stocks rose 3.3 million barrels to 422.2 million in the week to 27 Nov (Kotak Neo; Trading Economics), and Gulf oil loadings recovered to more than 80% of pre-war levels in November despite continued attacks on tankers (Trading Economics). Oil reaches India through the import bill, the rupee and inflation.",
+        "text": "Brent settled at $91.63 a barrel on Friday, down 1.41%, after Thursday's 2.5% fall (Reuters; Xinhua; Kotak Neo). Reuters linked Friday's fall to the drop in US payrolls and a rise in US crude stocks, while attacks on tankers near the Strait of Hormuz gave some support. US commercial crude stocks rose 3.3 million barrels to 422.2 million in the week to 27 Nov (Kotak Neo; Trading Economics). Oil reaches India through the import bill, the rupee and inflation.",
         "source": {
-          "name": "Trading Economics",
-          "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+          "name": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/oil-falls-after-us-employment-declines-crude-inventories-build"
         },
         "also": [
+          {
+            "name": "Xinhua via The Star",
+            "url": "https://www.thestar.com.my/news/world/2026/12/05/crude-futures-settle-lower"
+          },
           {
             "name": "Kotak Neo",
             "url": "https://www.kotakneo.com/news/commodities/brent-crude-price-falls-below-93-as-rising-us-oil-inventories-and-recovering-gulf-supplies-weigh-on-prices/"
           },
           {
-            "name": "Upstox News",
-            "url": "https://upstox.com/news/market-news/us-stocks/dow-jones-s-and-p-500-nasdaq-futures-signal-mixed-opening-on-dec-4-ahead-of-us-jobs-data-tech-selloff-in-focus/article-204517/"
+            "name": "Trading Economics",
+            "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
           }
         ]
       },
@@ -798,12 +802,16 @@
     "global_cues": [
       {
         "title": "US jobs data, yields and the dollar",
-        "text": "US payrolls fell in November against the rise expected in a Reuters poll, and US Treasury yields and the dollar eased in New York trade on Friday (BLS; Reuters). US yields and the dollar reach India through foreign portfolio flows and the rupee.",
+        "text": "US payrolls fell in November against the rise expected in a Reuters poll, and the US 10-year Treasury yield ended Friday 7 basis points lower at about 5.01% while the dollar eased (BLS; AP; Reuters). US yields and the dollar reach India through foreign portfolio flows and the rupee.",
         "source": {
           "name": "US Bureau of Labor Statistics",
           "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
         },
         "also": [
+          {
+            "name": "AP via The Atlanta Journal-Constitution",
+            "url": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
+          },
           {
             "name": "Reuters via Investing",
             "url": "https://www.investing.com/news/economic-indicators/instant-view-soft-november-jobs-report-complicates-fed-math-5067510"
@@ -816,23 +824,23 @@
       },
       {
         "title": "Technology shares fell in Asia and New York",
-        "text": "Asian shares fell on Friday, led by South Korea and Japan, after a report that OpenAI's fourth-quarter revenue was running below its own plan (Trading Economics), and the Nasdaq 100 was down 2% in early New York trade (Upstox News). Global risk appetite reaches India through foreign flows and the shares of Indian IT exporters.",
+        "text": "Asian shares fell on Friday, led by South Korea and Japan, after a report that OpenAI's fourth-quarter revenue was running below its own plan (Trading Economics), and the Nasdaq Composite closed 2.37% lower as AI-linked chip shares fell (AP; Xinhua). Global risk appetite reaches India through foreign flows and the shares of Indian IT exporters.",
         "source": {
           "name": "Trading Economics",
           "url": "https://tradingeconomics.com/south-korea/stock-market"
         },
         "also": [
           {
+            "name": "AP via The Atlanta Journal-Constitution",
+            "url": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
+          },
+          {
+            "name": "Xinhua via The Star",
+            "url": "https://www.thestar.com.my/news/world/2026/12/05/us-stocks-close-lower"
+          },
+          {
             "name": "Trading Economics",
             "url": "https://tradingeconomics.com/japan/stock-market"
-          },
-          {
-            "name": "Upstox News",
-            "url": "https://upstox.com/news/market-news/us-stocks/nasdaq-100-drops-2-as-ai-spending-concerns-remerge-nvidia-intel-broadcom-and-micron-plunge-up-to-9/article-204520/"
-          },
-          {
-            "name": "Upstox News",
-            "url": "https://upstox.com/news/market-news/us-stocks/dow-jones-s-and-p-500-nasdaq-futures-signal-mixed-opening-on-dec-4-ahead-of-us-jobs-data-tech-selloff-in-focus/article-204517/"
           }
         ]
       }
@@ -927,39 +935,39 @@
     ]
   },
   "global": {
-    "headline": "The Kospi fell 5.01% and the Nikkei 225 2.70% on Friday, while the FTSE 100 rose 0.46%; US payrolls fell by 6,000 in November",
+    "headline": "The Nasdaq Composite fell 2.37% and the S&P 500 1.47% on Friday as AI-linked chip shares dropped; the Kospi fell 5.01%",
     "items": [
       {
         "region": "US",
         "name": "Dow Jones",
-        "close": 51156.87,
-        "change_pct": -0.2,
-        "as_of": "Close, 3 Dec",
+        "close": 50760.79,
+        "change_pct": -0.77,
+        "as_of": "Close, 4 Dec",
         "source": {
-          "name": "InfoQuest",
-          "url": "https://www.infoquest.co.th/2026/689717"
+          "name": "Xinhua via The Star",
+          "url": "https://www.thestar.com.my/news/world/2026/12/05/us-stocks-close-lower"
         }
       },
       {
         "region": "US",
         "name": "S&P 500",
-        "close": 7405.98,
-        "change_pct": 0.06,
-        "as_of": "Close, 3 Dec",
+        "close": 7297.07,
+        "change_pct": -1.47,
+        "as_of": "Close, 4 Dec",
         "source": {
-          "name": "InfoQuest",
-          "url": "https://www.infoquest.co.th/2026/689717"
+          "name": "Xinhua via The Star",
+          "url": "https://www.thestar.com.my/news/world/2026/12/05/us-stocks-close-lower"
         }
       },
       {
         "region": "US",
         "name": "Nasdaq Composite",
-        "close": 24773.02,
-        "change_pct": 0.34,
-        "as_of": "Close, 3 Dec",
+        "close": 24186.78,
+        "change_pct": -2.37,
+        "as_of": "Close, 4 Dec",
         "source": {
-          "name": "InfoQuest",
-          "url": "https://www.infoquest.co.th/2026/689717"
+          "name": "Xinhua via The Star",
+          "url": "https://www.thestar.com.my/news/world/2026/12/05/us-stocks-close-lower"
         }
       },
       {
@@ -1040,12 +1048,8 @@
         }
       }
     ],
-    "note": "Asian and European closes are for Friday 4 Dec; US closes are for Thursday 3 Dec. The US 10-year yield and the dollar index are readings in New York trade on Friday, after the jobs report. The STOXX 600 ended 0.03% higher on Friday (Reuters).",
+    "note": "All closes are for Friday 4 Dec. The US 10-year yield is a Friday closing reading and the dollar index a late Friday reading in New York trade. The STOXX 600 ended 0.03% higher on Friday (Reuters).",
     "note_sources": [
-      {
-        "name": "Sharecast via Hargreaves Lansdown",
-        "url": "https://www.hl.co.uk/shares/stock-market-news/market-reports/us-close-wall-street-mixed-as-crypto-plunges,-jobs-report-looms"
-      },
       {
         "name": "AP via WSLS",
         "url": "https://www.wsls.com/business/2026/12/04/asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-past-a-2-year-low/"
@@ -1093,24 +1097,32 @@
       {
         "name": "Reuters via Boursorama",
         "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1"
+      },
+      {
+        "name": "Xinhua via The Star",
+        "url": "https://www.thestar.com.my/news/world/2026/12/05/us-stocks-close-lower"
+      },
+      {
+        "name": "AP via The Atlanta Journal-Constitution",
+        "url": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
       }
     ],
     "us": [
       {
         "title": "The session",
-        "text": "On Thursday the Dow slipped 0.20%, ending a seven-session winning run, while the S&P 500 edged up 0.06% and the Nasdaq Composite rose 0.34% (InfoQuest, Sharecast).",
+        "text": "On Friday the Dow fell 0.77% to 50,760.79, the S&P 500 1.47% to 7,297.07 and the Nasdaq Composite 2.37% to 24,186.78. AP reported that sharp falls in AI-linked chip makers, including Nvidia, Broadcom and AMD, erased Wall Street's gains for the week, after a Wall Street Journal report that OpenAI was behind its fourth-quarter revenue targets. For the week the Dow and the S&P 500 were little changed and the Nasdaq rose 0.2% (Xinhua; AP; La Nación).",
         "source": {
-          "name": "InfoQuest",
-          "url": "https://www.infoquest.co.th/2026/689717"
+          "name": "Xinhua via The Star",
+          "url": "https://www.thestar.com.my/news/world/2026/12/05/us-stocks-close-lower"
         },
         "also": [
           {
-            "name": "Sharecast via Hargreaves Lansdown",
-            "url": "https://www.hl.co.uk/shares/stock-market-news/market-reports/us-close-wall-street-mixed-as-crypto-plunges,-jobs-report-looms"
+            "name": "AP via The Atlanta Journal-Constitution",
+            "url": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
           },
           {
-            "name": "AP via WSLS",
-            "url": "https://www.wsls.com/business/2026/12/04/asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-past-a-2-year-low/"
+            "name": "La Nación",
+            "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
           }
         ]
       },
@@ -1136,20 +1148,20 @@
     "extras": [
       {
         "label": "US 10-year yield",
-        "value": 5.04,
+        "value": 5.01,
         "format": "pct_level",
-        "change_bp": -4,
+        "change_bp": -7,
         "direction": "down",
-        "detail": "5.04% in early New York trade on Fri 4 Dec after the jobs report, down 4 basis points (Reuters); MarketWatch later put the fall at about 8 basis points, close to 5%",
-        "as_of": "4 Dec",
+        "detail": "About 5.01% at Friday's close, down 7 basis points after the jobs report, its largest closing fall since 25 Nov (AP; Bloomberg)",
+        "as_of": "4 Dec close",
         "source": {
-          "name": "Reuters via Investing",
-          "url": "https://www.investing.com/news/economic-indicators/instant-view-soft-november-jobs-report-complicates-fed-math-5067510"
+          "name": "AP via The Atlanta Journal-Constitution",
+          "url": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
         },
         "also": [
           {
-            "name": "MarketWatch via Longbridge",
-            "url": "https://longbridge.com/en/news/307778299"
+            "name": "Bloomberg via Swissinfo",
+            "url": "https://www.swissinfo.ch/eng/stocks-fall%2c-bonds-climb-on-weak-jobs-data%3a-markets-wrap/92485213"
           }
         ]
       },
@@ -1158,7 +1170,7 @@
         "value": 104.86,
         "format": "level",
         "change_pct": -0.22,
-        "detail": "In New York trade on Fri 4 Dec after the jobs report, having touched a 21-month high earlier in the day (Reuters)",
+        "detail": "Late in New York trade on Fri 4 Dec, after the jobs report; it had touched a 21-month high earlier in the day and was on course for a sixth straight weekly gain (Reuters)",
         "as_of": "4 Dec",
         "source": {
           "name": "Reuters via Kitco",
@@ -1192,39 +1204,33 @@
     "international": [
       {
         "label": "Spot gold, 4 Dec",
-        "value": 3705.28,
+        "value": 3793.4,
         "format": "usd_oz",
-        "change_pct": -0.7,
-        "detail": "In New York trade on 4 Dec after the jobs report, down 0.7% (Reuters); Kitco reported $3,718.94, down 0.43%, shortly afterwards",
+        "change_pct": 1.63,
+        "detail": "Late in New York trade on Fri 4 Dec, up 1.63% (Kitco); Bloomberg put it at $3,785.94, up 1.4%, around the US close",
         "as_of": "4 Dec",
         "source": {
-          "name": "Reuters via MarketScreener",
-          "url": "https://www.marketscreener.com/news/gold-pares-losses-sharply-after-weak-us-jobs-data-eases-higher-rate-worries-ce7851d2dd8af226"
+          "name": "Kitco",
+          "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
         },
         "also": [
           {
-            "name": "Kitco",
-            "url": "https://www.kitco.com/news/article/2026-12-04/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report"
+            "name": "Bloomberg via Swissinfo",
+            "url": "https://www.swissinfo.ch/eng/stocks-fall%2c-bonds-climb-on-weak-jobs-data%3a-markets-wrap/92485213"
           }
         ]
       },
       {
         "label": "Spot silver, 4 Dec",
-        "value": 44.97,
+        "value": 46.24,
         "format": "usd_oz2",
-        "change_pct": -2.0,
-        "detail": "In New York trade on 4 Dec after the jobs report, down 2% (Reuters); Kitco reported $45.36, down 1.20%, shortly afterwards",
+        "change_pct": 0.95,
+        "detail": "Late in New York trade on Fri 4 Dec, up 0.95% (Kitco)",
         "as_of": "4 Dec",
         "source": {
-          "name": "Reuters via MarketScreener",
-          "url": "https://www.marketscreener.com/news/gold-pares-losses-sharply-after-weak-us-jobs-data-eases-higher-rate-worries-ce7851d2dd8af226"
-        },
-        "also": [
-          {
-            "name": "Kitco",
-            "url": "https://www.kitco.com/news/article/2026-12-04/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report"
-          }
-        ]
+          "name": "Kitco",
+          "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
+        }
       }
     ],
     "commentary": [
@@ -1242,20 +1248,24 @@
         ]
       },
       {
-        "text": "Reuters reported that gold fell more than 2% early on Friday, then recovered most of that fall after the US jobs report eased worries about higher interest rates; gold had risen nearly 3% on Thursday to its highest since 18 Nov as investors sought safety during a selloff in crypto assets.",
+        "text": "Kitco reported that gold was up about 1.6% near $3,793 an ounce late in New York trade on Friday, having fallen below $3,650 earlier in the session, as weak US jobs data pushed Treasury yields and the dollar lower and eased expectations of further Fed rises; the rise came despite a technology-led fall on Wall Street. Gold had risen nearly 3% on Thursday (Reuters).",
         "source": {
-          "name": "Reuters via MarketScreener",
-          "url": "https://www.marketscreener.com/news/gold-pares-losses-sharply-after-weak-us-jobs-data-eases-higher-rate-worries-ce7851d2dd8af226"
+          "name": "Kitco",
+          "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
         },
         "also": [
           {
-            "name": "Kitco",
-            "url": "https://www.kitco.com/news/article/2026-12-04/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report"
+            "name": "Bloomberg via Swissinfo",
+            "url": "https://www.swissinfo.ch/eng/stocks-fall%2c-bonds-climb-on-weak-jobs-data%3a-markets-wrap/92485213"
+          },
+          {
+            "name": "Reuters via MarketScreener",
+            "url": "https://www.marketscreener.com/news/gold-pares-losses-sharply-after-weak-us-jobs-data-eases-higher-rate-worries-ce7851d2dd8af226"
           }
         ]
       },
       {
-        "text": "The dollar index slipped after the jobs data but stayed on course for a sixth straight weekly gain, its longest run in about two years (Reuters).",
+        "text": "The dollar index slipped after the jobs data; during Friday's session Reuters reported it was on course for a sixth straight weekly gain, its longest run in about two years.",
         "source": {
           "name": "Reuters via Kitco",
           "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/dollar-drops-after-jobs-report-still-week"
@@ -1355,17 +1365,23 @@
     {
       "topic": "Corporate",
       "relevance": "Sector",
-      "headline": "SpiceJet shares hit the 5% lower limit after reports it ran no scheduled flights on Thursday",
-      "what": "The stock closed at ₹8.46 on BSE, down 4.94%. PTI reported, citing sources, that the airline operated only charter flights on 3 Dec and has six aircraft in service; the DGCA issued it a show-cause notice on 17 Nov, and its board approved raising up to ₹5,500 crore in November (Kotak Neo; Upstox News).",
+      "headline": "SpiceJet reported a March-quarter loss and its auditor raised going-concern doubt; scheduled flights are suspended until 10 Dec",
+      "what": "On 6 Dec SpiceJet reported a consolidated loss of ₹692.77 crore for the quarter to 31 Mar 2026, its auditor flagged significant doubt about its ability to continue as a going concern, and it said scheduled flights were suspended until 10 Dec (PTI). On Friday the stock closed at ₹8.46 on BSE, down 4.94%, at its 5% lower limit, after PTI reported, citing sources, that the airline ran only charter flights on 3 Dec; the DGCA issued it a show-cause notice on 17 Nov (Kotak Neo; Upstox News).",
       "why": "The airline's position bears on domestic air capacity and on the lessors, lenders and suppliers exposed to it.",
       "source": {
         "name": "Kotak Neo",
         "url": "https://www.kotakneo.com/news/stocks/spicejet-share-price-today-stock-hits-5-percent-lower-circuit-amid-reports-of-no-scheduled-flights-as-operational-crisis-deepens/"
       },
-      "also": {
-        "name": "Upstox News",
-        "url": "https://upstox.com/news/market-news/stocks/spice-jet-shares-hit-5-lower-circuit-at-8-46-amid-reports-of-no-scheduled-flights-on-thursday/article-204467/"
-      }
+      "also": [
+        {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/spice-jet-shares-hit-5-lower-circuit-at-8-46-amid-reports-of-no-scheduled-flights-on-thursday/article-204467/"
+        },
+        {
+          "name": "PTI via ThePrint",
+          "url": "https://theprint.in/economy/significant-doubt-on-spicejets-ability-to-continue-as-going-concern-auditor-report/3119244/"
+        }
+      ]
     },
     {
       "topic": "Economy",
@@ -1413,17 +1429,17 @@
         "company": "Swara Baby Products",
         "status": "Closed",
         "facts": [
-          "Closed 4 Dec",
-          "Subscribed 0.45 times overall by early afternoon on the closing day, with QIBs at 0.99 times and retail at 0.23 times (Upstox News)",
-          "Price band ₹105 to ₹111 a share; ₹799.88 crore (fresh issue ₹499.88 crore, offer for sale ₹300 crore); lot 135 shares"
+          "Bidding closed 4 Dec with the issue subscribed 0.66 times on its original size, per NSE data, with QIBs at 1.60 times and retail at 0.28 times (PTI)",
+          "On 6 Dec the company disclosed that the issue was cut to about ₹631.69 crore (fresh issue about ₹450 crore, offer for sale about ₹181.69 crore) from about ₹800 crore, in its prospectus dated 5 Dec filed with the Registrar of Companies (Business Standard)",
+          "Price band ₹105 to ₹111 a share; lot 135 shares"
         ],
         "source": {
-          "name": "Upstox News",
-          "url": "https://upstox.com/news/market-news/ipo/swara-baby-products-ipo-day-3-issue-subscribed-45-so-far-here-s-how-to-check-allotment-status-on-nse-bse/article-204499/"
+          "name": "PTI via The Week",
+          "url": "https://www.theweek.in/wire-updates/business/2026/12/04/swara-baby-products-rs-800-cr-ipo-subscribed-66-pc-on-final-day.html"
         },
         "also": {
-          "name": "Upstox News",
-          "url": "https://upstox.com/news/market-news/ipo/upcoming-ip-os-dec-7-week-gujarat-victory-forging-mehta-hitech-milestone-gears-in-cred-holdings-7-other-issues-to-open-10-listings-scheduled/article-204498/"
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/firstcry-parent-cuts-swara-baby-products-ipo-size-to-632-cr-from-800-cr-126120600242_1.html"
         }
       },
       {
@@ -1872,7 +1888,7 @@
     },
     {
       "time": "Wed 9 Dec",
-      "event": "Monomark Engineering expected to list; Gujarat Victory Forgings IPO closes; InCred Holdings and Veritas Finance IPOs open; US Federal Reserve decision (announced in US hours).",
+      "event": "Monomark Engineering expected to list; Gujarat Victory Forgings IPO closes; InCred Holdings and Veritas Finance IPOs open; US Federal Reserve decision, due at 12:30 AM IST on Thu 10 Dec.",
       "source": {
         "name": "Kotak Neo",
         "url": "https://www.kotakneo.com/ipo/monomark-engineering-india-ipo/"
@@ -1885,6 +1901,10 @@
         {
           "name": "Federal Reserve",
           "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        },
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
         }
       ]
     },
@@ -2085,24 +2105,24 @@
       "url": "https://www.brecorder.com/news/40452094/outsized-rbi-rate-hike-helps-indian-indian-rupee-hold-ground-in-face-of-firmer-dollar"
     },
     {
-      "name": "InfoQuest",
-      "url": "https://www.infoquest.co.th/2026/689717"
+      "name": "Reuters via Euronext",
+      "url": "https://live.euronext.com/en/financial-news/oil-falls-after-us-employment-declines-crude-inventories-build"
     },
     {
-      "name": "The Nation (Thailand)",
-      "url": "https://www.nationthailand.com/news/world/40074244"
+      "name": "Xinhua via The Star",
+      "url": "https://www.thestar.com.my/news/world/2026/12/05/crude-futures-settle-lower"
     },
     {
-      "name": "Trading Economics",
-      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+      "name": "Newsquawk",
+      "url": "https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-263-lower-at-usd-8436bbl-brent-g7-settles-usd-239-lower-at-usd-9294bbl"
     },
     {
       "name": "Kotak Neo",
       "url": "https://www.kotakneo.com/news/commodities/brent-crude-price-falls-below-93-as-rising-us-oil-inventories-and-recovering-gulf-supplies-weigh-on-prices/"
     },
     {
-      "name": "Upstox News",
-      "url": "https://upstox.com/news/market-news/us-stocks/dow-jones-s-and-p-500-nasdaq-futures-signal-mixed-opening-on-dec-4-ahead-of-us-jobs-data-tech-selloff-in-focus/article-204517/"
+      "name": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
     },
     {
       "name": "RBI weekly statistics, 4 Dec 2026",
@@ -2121,6 +2141,10 @@
       "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
     },
     {
+      "name": "AP via The Atlanta Journal-Constitution",
+      "url": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
+    },
+    {
       "name": "Reuters via Investing",
       "url": "https://www.investing.com/news/economic-indicators/instant-view-soft-november-jobs-report-complicates-fed-math-5067510"
     },
@@ -2133,12 +2157,12 @@
       "url": "https://tradingeconomics.com/south-korea/stock-market"
     },
     {
-      "name": "Trading Economics",
-      "url": "https://tradingeconomics.com/japan/stock-market"
+      "name": "Xinhua via The Star",
+      "url": "https://www.thestar.com.my/news/world/2026/12/05/us-stocks-close-lower"
     },
     {
-      "name": "Upstox News",
-      "url": "https://upstox.com/news/market-news/us-stocks/nasdaq-100-drops-2-as-ai-spending-concerns-remerge-nvidia-intel-broadcom-and-micron-plunge-up-to-9/article-204520/"
+      "name": "Trading Economics",
+      "url": "https://tradingeconomics.com/japan/stock-market"
     },
     {
       "name": "Federal Reserve",
@@ -2201,10 +2225,6 @@
       "url": "https://www.koreajoongangdaily.com/business/kospi-tumbles-5-to-end-6day-winning-streak/13007200"
     },
     {
-      "name": "Sharecast via Hargreaves Lansdown",
-      "url": "https://www.hl.co.uk/shares/stock-market-news/market-reports/us-close-wall-street-mixed-as-crypto-plunges,-jobs-report-looms"
-    },
-    {
       "name": "AP via WSLS",
       "url": "https://www.wsls.com/business/2026/12/04/asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-past-a-2-year-low/"
     },
@@ -2245,28 +2265,32 @@
       "url": "https://www.koreatimes.co.kr/economy/20261204/kospis-7-day-rally-derailed-by-openai-revenue-concerns"
     },
     {
+      "name": "La Nación",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
+    },
+    {
       "name": "Reuters via Kitco",
       "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/fed-seen-sticking-rate-hike-next-week"
     },
     {
-      "name": "MarketWatch via Longbridge",
-      "url": "https://longbridge.com/en/news/307778299"
+      "name": "Bloomberg via Swissinfo",
+      "url": "https://www.swissinfo.ch/eng/stocks-fall%2c-bonds-climb-on-weak-jobs-data%3a-markets-wrap/92485213"
     },
     {
       "name": "IBJA",
       "url": "https://ibjarates.com/UploadedFiles/30DaysPdf/Pdf_9465_20261204125003442_Daily%20Opening%20and%20Closing%20Market%20Rate.pdf"
     },
     {
-      "name": "Reuters via MarketScreener",
-      "url": "https://www.marketscreener.com/news/gold-pares-losses-sharply-after-weak-us-jobs-data-eases-higher-rate-worries-ce7851d2dd8af226"
-    },
-    {
       "name": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-04/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report"
+      "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
     },
     {
       "name": "IBJA",
       "url": "https://ibjarates.com/"
+    },
+    {
+      "name": "Reuters via MarketScreener",
+      "url": "https://www.marketscreener.com/news/gold-pares-losses-sharply-after-weak-us-jobs-data-eases-higher-rate-worries-ce7851d2dd8af226"
     },
     {
       "name": "Kotak Neo",
@@ -2309,6 +2333,10 @@
       "url": "https://upstox.com/news/market-news/stocks/spice-jet-shares-hit-5-lower-circuit-at-8-46-amid-reports-of-no-scheduled-flights-on-thursday/article-204467/"
     },
     {
+      "name": "PTI via ThePrint",
+      "url": "https://theprint.in/economy/significant-doubt-on-spicejets-ability-to-continue-as-going-concern-auditor-report/3119244/"
+    },
+    {
       "name": "PIB",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345576"
     },
@@ -2325,16 +2353,20 @@
       "url": "https://www.kotakneo.com/ipo/matangi-rubber-ltd-ipo/"
     },
     {
-      "name": "Upstox News",
-      "url": "https://upstox.com/news/market-news/ipo/swara-baby-products-ipo-day-3-issue-subscribed-45-so-far-here-s-how-to-check-allotment-status-on-nse-bse/article-204499/"
+      "name": "PTI via The Week",
+      "url": "https://www.theweek.in/wire-updates/business/2026/12/04/swara-baby-products-rs-800-cr-ipo-subscribed-66-pc-on-final-day.html"
     },
     {
-      "name": "Upstox News",
-      "url": "https://upstox.com/news/market-news/ipo/upcoming-ip-os-dec-7-week-gujarat-victory-forging-mehta-hitech-milestone-gears-in-cred-holdings-7-other-issues-to-open-10-listings-scheduled/article-204498/"
+      "name": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/firstcry-parent-cuts-swara-baby-products-ipo-size-to-632-cr-from-800-cr-126120600242_1.html"
     },
     {
       "name": "Kotak Neo",
       "url": "https://www.kotakneo.com/ipo/monomark-engineering-india-ipo/"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/ipo/upcoming-ip-os-dec-7-week-gujarat-victory-forging-mehta-hitech-milestone-gears-in-cred-holdings-7-other-issues-to-open-10-listings-scheduled/article-204498/"
     },
     {
       "name": "Upstox News",
@@ -2455,6 +2487,10 @@
     {
       "name": "RBI press release, 4 Dec 2026",
       "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64127"
+    },
+    {
+      "name": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
     }
   ],
   "technicals": {

@@ -67,7 +67,7 @@
 {{ tab() }}
 {% for t in P.decision %}{{ TR|safe }}<td valign="top" style="padding:5px 0">{{ t.label|t }}<div style="font-size:12px;line-height:1.45;color:{{ MUTED }}">{{ t.detail|t }}</div></td><td align="right" valign="top" style="padding:5px 0 5px 10px;white-space:nowrap"><b>{{ t|figure }}</b></td></tr>
 {% endfor %}
-{% for t in (P.get("projections") or []) if " Q" not in t.label %}{{ TR|safe }}<td valign="top" style="padding:5px 0">RBI projection: {{ t.label[:1]|lower }}{{ t.label[1:]|t }}<div style="font-size:12px;line-height:1.45;color:{{ MUTED }}">{{ t.detail|t }}</div></td><td align="right" valign="top" style="padding:5px 0 5px 10px;white-space:nowrap"><b>{{ t|figure }}</b></td></tr>
+{% for t in (P.get("projections") or []) if " Q" not in t.label %}{{ TR|safe }}<td valign="top" style="padding:5px 0">RBI projection: {% if t.label[1:2].isupper() %}{{ t.label|t }}{% else %}{{ t.label[:1]|lower }}{{ t.label[1:]|t }}{% endif %}<div style="font-size:12px;line-height:1.45;color:{{ MUTED }}">{{ t.detail|t }}</div></td><td align="right" valign="top" style="padding:5px 0 5px 10px;white-space:nowrap"><b>{{ t|figure }}</b></td></tr>
 {% endfor %}</table>
 {% for d in (P.get("facts") or [])[:1] %}<div style="margin-top:6px"><b>{{ d.title|t }}.</b> {{ d.text|t }}</div>
 {% endfor %}

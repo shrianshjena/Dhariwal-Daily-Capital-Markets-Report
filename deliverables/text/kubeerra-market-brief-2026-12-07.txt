@@ -1,6 +1,6 @@
 KUBEERRA MARKET BRIEF · MORNING EDITION
 Monday 7 December 2026
-India: Close, Fri 4 Dec 2026 · Global: Closes, Asia and Europe Fri 4 Dec, US Thu 3 Dec
+India: Close, Fri 4 Dec 2026 · Global: Closes, Fri 4 Dec
 
 AT A GLANCE
 NIFTY 50                   25,698.90  ▲ +0.20%
@@ -13,7 +13,7 @@ USD/INR                        93.00  ▼ Rupee −0.03%
 - The NIFTY 50 rose 0.20% to 25,698.90 and the Sensex 0.52% to 83,796.94, ending three days of declines; Nifty Bank gained 1.33% (NSE; Upstox News).
 - The 10-year G-Sec yield ended almost unchanged at 7.30% and the rupee 3 paise weaker at 93.00 per dollar (Trading Economics; PTI, provisional).
 - Foreign investors sold a net ₹456 crore (Kotak Neo, provisional); IBJA's afternoon rates put gold at ₹1,25,747 per 10 g, down 1.53%, and silver at ₹1,51,276 per kg, down 5.16% (IBJA).
-- US payrolls fell by 6,000 in November against the 90,000 rise expected in a Reuters poll (BLS). From today, NSE and BSE have a new closing auction session and longer F&O hours (SEBI).
+- On Friday the Nasdaq Composite fell 2.37% and the S&P 500 1.47% as AI-linked chip shares dropped; US payrolls fell by 6,000 in November, against a 90,000 rise expected in a Reuters poll (Xinhua; AP; BLS). From today, NSE and BSE have a new closing auction and longer F&O hours (SEBI).
 
 IN THIS ISSUE
 1. RBI policy: The decision, Reaction and readings, What a rate change reaches, Rule changes taking effect
@@ -129,7 +129,7 @@ FII net (provisional): −₹456 cr. Net sellers in the cash market on Fri 4 Dec
 DII net (provisional): +₹743 cr. Net buyers on Fri 4 Dec; ₹2,910 crore net bought in December so far (Kotak Neo). Source: Kotak Neo FII/DII data, Trendlyne
 USD/INR: ₹93.00. Close on Fri 4 Dec (provisional), 3 paise weaker than 92.97 (PTI); Reuters gave a close of 92.97 against 92.96. Source: PTI via DT Next, Metro Vaartha, Reuters via Business Recorder
 10-year G-Sec yield: 7.30% (▲ +0.5 bp). 7.301% on Fri 4 Dec against 7.296% on Thursday (Trading Economics). Source: Trading Economics, Reuters via MarketScreener, Upstox News
-Brent crude: $92.94 (▼ −2.51%). February contract settlement on Thu 3 Dec, down $2.39, as record US output and a rise in US crude stocks outweighed a reported tanker explosion in the Strait of Hormuz (The Nation). Source: InfoQuest, The Nation (Thailand), PTI via DT Next
+Brent crude: $91.63 (▼ −1.41%). February contract settlement on Fri 4 Dec, down $1.31, after Thursday's $2.39 fall; Reuters said the fall in US payrolls and higher US crude stocks raised demand concerns, while attacks on tankers near the Strait of Hormuz gave some support. Source: Reuters via Euronext, Xinhua via The Star, Newsquawk
 
 ============================================================
 PART 3 OF 8 · MARKET DRIVERS
@@ -137,14 +137,14 @@ Crude and other local factors, how global markets reach India, and the events an
 ============================================================
 
 3.1 · WHAT IS DRIVING MARKETS
-Lower US payrolls, crude near $91 and the Fed's 9 Dec decision frame the week after the RBI's rise
-- Crude eased for a second day: Brent traded near $91 a barrel late on Friday, down about 1.7% on the day (Trading Economics), after Thursday's 2.5% fall (Kotak Neo). US commercial crude stocks rose 3.3 million barrels to 422.2 million in the week to 27 Nov (Kotak Neo; Trading Economics), and Gulf oil loadings recovered to more than 80% of pre-war levels in November despite continued attacks on tankers (Trading Economics). Oil reaches India through the import bill, the rupee and inflation. (Trading Economics, Kotak Neo, Upstox News)
+Lower US payrolls, Brent at $91.63 and the Fed's 9 Dec decision frame the week after the RBI's rise
+- Crude eased for a second day: Brent settled at $91.63 a barrel on Friday, down 1.41%, after Thursday's 2.5% fall (Reuters; Xinhua; Kotak Neo). Reuters linked Friday's fall to the drop in US payrolls and a rise in US crude stocks, while attacks on tankers near the Strait of Hormuz gave some support. US commercial crude stocks rose 3.3 million barrels to 422.2 million in the week to 27 Nov (Kotak Neo; Trading Economics). Oil reaches India through the import bill, the rupee and inflation. (Reuters via Euronext, Xinhua via The Star, Kotak Neo, Trading Economics)
 - Reserves dipped as gold's value fell: India's foreign exchange reserves were $699.39 billion on 27 Nov, down $1.51 billion in the week, as the value of gold holdings fell while foreign currency assets rose (RBI). Reserves are the RBI's buffer for managing the rupee. (RBI weekly statistics, 4 Dec 2026, PTI via ThePrint)
 - IT shares rose as US tech futures fell: IT shares were among Friday's biggest gainers. Business Today reported that Indian IT shares rose while Nasdaq 100 futures fell on fresh doubts about AI companies, with some global money moving to Indian IT. Global technology spending reaches India through the earnings of IT exporters. (Business Today, NSE daily index file, NSE market activity report)
 
 3.2 · HOW GLOBAL MARKETS REACH INDIA
-- US jobs data, yields and the dollar: US payrolls fell in November against the rise expected in a Reuters poll, and US Treasury yields and the dollar eased in New York trade on Friday (BLS; Reuters). US yields and the dollar reach India through foreign portfolio flows and the rupee. (US Bureau of Labor Statistics, Reuters via Investing, Reuters via Kitco)
-- Technology shares fell in Asia and New York: Asian shares fell on Friday, led by South Korea and Japan, after a report that OpenAI's fourth-quarter revenue was running below its own plan (Trading Economics), and the Nasdaq 100 was down 2% in early New York trade (Upstox News). Global risk appetite reaches India through foreign flows and the shares of Indian IT exporters. (Trading Economics, Upstox News)
+- US jobs data, yields and the dollar: US payrolls fell in November against the rise expected in a Reuters poll, and the US 10-year Treasury yield ended Friday 7 basis points lower at about 5.01% while the dollar eased (BLS; AP; Reuters). US yields and the dollar reach India through foreign portfolio flows and the rupee. (US Bureau of Labor Statistics, AP via The Atlanta Journal-Constitution, Reuters via Investing, Reuters via Kitco)
+- Technology shares fell in Asia and New York: Asian shares fell on Friday, led by South Korea and Japan, after a report that OpenAI's fourth-quarter revenue was running below its own plan (Trading Economics), and the Nasdaq Composite closed 2.37% lower as AI-linked chip shares fell (AP; Xinhua). Global risk appetite reaches India through foreign flows and the shares of Indian IT exporters. (Trading Economics, AP via The Atlanta Journal-Constitution, Xinhua via The Star)
 
 3.3 · EVENTS AND DATA AHEAD
 - Wed 9 Dec: US Federal Reserve decision. The Fed's 8 to 9 Dec meeting ends with a decision in US hours (Federal Reserve). After the jobs report, traders still fully priced a quarter-point rise to a 4.00% to 4.25% range, while bets on further rises in 2027 cooled slightly, Reuters reported. (Federal Reserve, Reuters via Kitco, Federal Reserve statement, 28 Oct 2026)
@@ -161,14 +161,14 @@ The US session, world indices, rates and global events
 ============================================================
 
 4.1 · THE US SESSION
-The Kospi fell 5.01% and the Nikkei 225 2.70% on Friday, while the FTSE 100 rose 0.46%; US payrolls fell by 6,000 in November
-- The session: On Thursday the Dow slipped 0.20%, ending a seven-session winning run, while the S&P 500 edged up 0.06% and the Nasdaq Composite rose 0.34% (InfoQuest, Sharecast). (InfoQuest, Sharecast via Hargreaves Lansdown, AP via WSLS)
+The Nasdaq Composite fell 2.37% and the S&P 500 1.47% on Friday as AI-linked chip shares dropped; the Kospi fell 5.01%
+- The session: On Friday the Dow fell 0.77% to 50,760.79, the S&P 500 1.47% to 7,297.07 and the Nasdaq Composite 2.37% to 24,186.78. AP reported that sharp falls in AI-linked chip makers, including Nvidia, Broadcom and AMD, erased Wall Street's gains for the week, after a Wall Street Journal report that OpenAI was behind its fourth-quarter revenue targets. For the week the Dow and the S&P 500 were little changed and the Nasdaq rose 0.2% (Xinhua; AP; La Nación). (Xinhua via The Star, AP via The Atlanta Journal-Constitution, La Nación)
 - November jobs report: US payrolls fell by 6,000 in November, a change the BLS called essentially unchanged, against a 90,000 gain expected in a Reuters poll; unemployment edged down to 4.0% from 4.1%, average hourly earnings rose 0.2% on the month and 3.0% on the year, and September and October were revised down by a combined 78,000 (BLS, Reuters). (US Bureau of Labor Statistics, Reuters via Kitco, Reuters via Investing)
 
 4.2 · WORLD MARKETS
-US · Dow Jones                 51,156.87   −0.20%  (Close, 3 Dec)
-US · S&P 500                    7,405.98   +0.06%  (Close, 3 Dec)
-US · Nasdaq Composite          24,773.02   +0.34%  (Close, 3 Dec)
+US · Dow Jones                 50,760.79   −0.77%  (Close, 4 Dec)
+US · S&P 500                    7,297.07   −1.47%  (Close, 4 Dec)
+US · Nasdaq Composite          24,186.78   −2.37%  (Close, 4 Dec)
 Europe · FTSE 100              10,976.26   +0.46%  (Close, 4 Dec)
 Europe · DAX                   25,917.05   +0.40%  (Close, 4 Dec)
 Europe · CAC 40                 8,347.40   −0.22%  (Close, 4 Dec)
@@ -176,10 +176,10 @@ Asia · Nikkei 225              59,944.73   −2.70%  (Close, 4 Dec)
 Asia · Hang Seng               22,272.52   −1.17%  (Close, 4 Dec)
 Asia · Shanghai Composite       3,618.69   −1.24%  (Close, 4 Dec)
 Asia · Kospi                    5,241.55   −5.01%  (Close, 4 Dec)
-Rates · US 10-year yield           5.04%  ▼ −4 bp
+Rates · US 10-year yield           5.01%  ▼ −7 bp
 Rates · Dollar index              104.86  ▼ −0.22%
-Asian and European closes are for Friday 4 Dec; US closes are for Thursday 3 Dec. The US 10-year yield and the dollar index are readings in New York trade on Friday, after the jobs report. The STOXX 600 ended 0.03% higher on Friday (Reuters).
-Sources: InfoQuest, Reuters via Boursorama, dpa-AFX via ARIVA, News On Japan, Radiocor via Borsa Italiana, Korea JoongAng Daily, Sharecast via Hargreaves Lansdown, AP via WSLS, Brit Brief, investingLive, Dow Jones via finanzen Austria, Agefi-Dow Jones via ABC Bourse, AP via News4JAX, Zhitong via Longbridge, Hong Kong Wireless News via Longbridge, The Korea Times, Reuters via Investing, MarketWatch via Longbridge, Reuters via Kitco
+All closes are for Friday 4 Dec. The US 10-year yield is a Friday closing reading and the dollar index a late Friday reading in New York trade. The STOXX 600 ended 0.03% higher on Friday (Reuters).
+Sources: Xinhua via The Star, Reuters via Boursorama, dpa-AFX via ARIVA, News On Japan, Radiocor via Borsa Italiana, Korea JoongAng Daily, AP via WSLS, Brit Brief, investingLive, Dow Jones via finanzen Austria, Agefi-Dow Jones via ABC Bourse, AP via News4JAX, Zhitong via Longbridge, Hong Kong Wireless News via Longbridge, The Korea Times, AP via The Atlanta Journal-Constitution, Bloomberg via Swissinfo, Reuters via Kitco, Reuters via Investing
 
 ============================================================
 PART 5 OF 8 · GOLD AND SILVER
@@ -190,11 +190,11 @@ IBJA rates in rupees, international prices and what moved them
 IBJA's Friday afternoon rates put gold at ₹1,25,747 per 10 g, down 1.53%, and silver at ₹1,51,276 per kg, down 5.16%
 Gold 999 (₹ per 10 g): ₹1,25,747 (−1.53% from ₹1,27,695 on 3 Dec 2026 PM). IBJA PM rate, 4 Dec 2026.
 Silver 999 (₹ per kg): ₹1,51,276 (−5.16% from ₹1,59,509 on 3 Dec 2026 PM). IBJA PM rate, 4 Dec 2026.
-Spot gold, 4 Dec: $3,705 (▼ −0.70%). In New York trade on 4 Dec after the jobs report, down 0.7% (Reuters); Kitco reported $3,718.94, down 0.43%, shortly afterwards. Source: Reuters via MarketScreener, Kitco
-Spot silver, 4 Dec: $44.97 (▼ −2.00%). In New York trade on 4 Dec after the jobs report, down 2% (Reuters); Kitco reported $45.36, down 1.20%, shortly afterwards. Source: Reuters via MarketScreener, Kitco
+Spot gold, 4 Dec: $3,793 (▲ +1.63%). Late in New York trade on Fri 4 Dec, up 1.63% (Kitco); Bloomberg put it at $3,785.94, up 1.4%, around the US close. Source: Kitco, Bloomberg via Swissinfo
+Spot silver, 4 Dec: $46.24 (▲ +0.95%). Late in New York trade on Fri 4 Dec, up 0.95% (Kitco). Source: Kitco
 - IBJA's Friday morning rates were ₹1,25,242 per 10 g for gold and ₹1,50,659 per kg for silver. Rates exclude GST and making charges. (IBJA)
-- Reuters reported that gold fell more than 2% early on Friday, then recovered most of that fall after the US jobs report eased worries about higher interest rates; gold had risen nearly 3% on Thursday to its highest since 18 Nov as investors sought safety during a selloff in crypto assets. (Reuters via MarketScreener, Kitco)
-- The dollar index slipped after the jobs data but stayed on course for a sixth straight weekly gain, its longest run in about two years (Reuters). (Reuters via Kitco, Reuters via MarketScreener)
+- Kitco reported that gold was up about 1.6% near $3,793 an ounce late in New York trade on Friday, having fallen below $3,650 earlier in the session, as weak US jobs data pushed Treasury yields and the dollar lower and eased expectations of further Fed rises; the rise came despite a technology-led fall on Wall Street. Gold had risen nearly 3% on Thursday (Reuters). (Kitco, Bloomberg via Swissinfo, Reuters via MarketScreener)
+- The dollar index slipped after the jobs data; during Friday's session Reuters reported it was on course for a sixth straight weekly gain, its longest run in about two years. (Reuters via Kitco, Reuters via MarketScreener)
 - Independent analyst Tai Wong said the weak payrolls and lower revisions removed the risk of a half-point Fed rise and expected metals to resume their recent rally, while Zain Vawda of Audacity Capital said payrolls and the Fed matter far more for gold than crypto (both as reported by Reuters); these are their views, not ours. (Reuters via MarketScreener)
 IBJA rates are reference rates without GST and making charges. Expectations, where given, are those of the named sources. Source: IBJA
 
@@ -223,10 +223,10 @@ Price band ₹163 to ₹172 a share; ₹125.16 crore (fresh issue ₹99.10 crore
 Source: Upstox News, Kotak Neo
 
 Swara Baby Products (Closed)
-Closed 4 Dec
-Subscribed 0.45 times overall by early afternoon on the closing day, with QIBs at 0.99 times and retail at 0.23 times (Upstox News)
-Price band ₹105 to ₹111 a share; ₹799.88 crore (fresh issue ₹499.88 crore, offer for sale ₹300 crore); lot 135 shares
-Source: Upstox News
+Bidding closed 4 Dec with the issue subscribed 0.66 times on its original size, per NSE data, with QIBs at 1.60 times and retail at 0.28 times (PTI)
+On 6 Dec the company disclosed that the issue was cut to about ₹631.69 crore (fresh issue about ₹450 crore, offer for sale about ₹181.69 crore) from about ₹800 crore, in its prospectus dated 5 Dec filed with the Registrar of Companies (Business Standard)
+Price band ₹105 to ₹111 a share; lot 135 shares
+Source: PTI via The Week, Business Standard
 
 Monomark Engineering (India) (Closed)
 Closed 4 Dec; allotment 7 Dec; listing on BSE and NSE expected 9 Dec
@@ -286,10 +286,10 @@ The preferential issue, at ₹84.09 a share or warrant, draws ₹3,160 crore fro
 Why it matters: Bank capital sets how much a bank can lend; the bank puts its capital adequacy ratio (capital as a share of risk-weighted assets) at 16.68% on a pro forma basis, as of 30 Sep 2026, once the raise and conversions are complete (Upstox News).
 Source: Upstox News, Kotak Neo
 
-[Corporate · Sector] SpiceJet shares hit the 5% lower limit after reports it ran no scheduled flights on Thursday
-The stock closed at ₹8.46 on BSE, down 4.94%. PTI reported, citing sources, that the airline operated only charter flights on 3 Dec and has six aircraft in service; the DGCA issued it a show-cause notice on 17 Nov, and its board approved raising up to ₹5,500 crore in November (Kotak Neo; Upstox News).
+[Corporate · Sector] SpiceJet reported a March-quarter loss and its auditor raised going-concern doubt; scheduled flights are suspended until 10 Dec
+On 6 Dec SpiceJet reported a consolidated loss of ₹692.77 crore for the quarter to 31 Mar 2026, its auditor flagged significant doubt about its ability to continue as a going concern, and it said scheduled flights were suspended until 10 Dec (PTI). On Friday the stock closed at ₹8.46 on BSE, down 4.94%, at its 5% lower limit, after PTI reported, citing sources, that the airline ran only charter flights on 3 Dec; the DGCA issued it a show-cause notice on 17 Nov (Kotak Neo; Upstox News).
 Why it matters: The airline's position bears on domestic air capacity and on the lessors, lenders and suppliers exposed to it.
-Source: Kotak Neo, Upstox News
+Source: Kotak Neo, Upstox News, PTI via ThePrint
 
 [Economy · On the radar] Onion wholesale prices fell about 41% in a month as the kharif crop arrived
 The all-India average mandi price fell from a peak of ₹4,656 to ₹2,745 a quintal over the past month, and the average retail price of ₹51.63 a kg was 3.8% below the 2024 level, the consumer affairs ministry said on 4 Dec (PIB).
@@ -356,7 +356,7 @@ Results, data releases, listings and holidays in the days ahead
 Coming up: Monday 7 Dec to Monday 14 Dec
 Mon 7 Dec       New closing auction session and F&O hours begin. RBI overnight repo auction of ₹75,000 crore; SGB 2021-22 Series VIII premature redemption at ₹12,613 a unit. Encube Ethicals IPO closes; Gujarat Victory Forgings IPO opens. (Kotak Neo, RBI press release, 4 Dec 2026, Upstox News)
 Tue 8 Dec       Matangi Rubber lists on NSE and BSE at 10:00 AM IST; Integris Medtech, TMC Transformers and Travelstack Tech IPOs close; Mehta Hitech Industries and Milestone Gears IPOs open; the US Federal Reserve's two-day meeting begins. (Upstox News, Federal Reserve)
-Wed 9 Dec       Monomark Engineering expected to list; Gujarat Victory Forgings IPO closes; InCred Holdings and Veritas Finance IPOs open; US Federal Reserve decision (announced in US hours). (Kotak Neo, Upstox News, Federal Reserve)
+Wed 9 Dec       Monomark Engineering expected to list; Gujarat Victory Forgings IPO closes; InCred Holdings and Veritas Finance IPOs open; US Federal Reserve decision, due at 12:30 AM IST on Thu 10 Dec. (Kotak Neo, Upstox News, Federal Reserve)
 Thu 10 Dec      Encube Ethicals expected to list; Mehta Hitech Industries and Milestone Gears IPOs close; 7:00 PM IST: US consumer inflation for November. (Upstox News, US Bureau of Labor Statistics, CPI release schedule)
 Fri 11 Dec      Integris Medtech, TMC Transformers and Travelstack Tech expected to list; InCred Holdings and Veritas Finance IPOs close; Patanjali Foods' dividend record date. (Kotak Neo, Upstox News)
 Mon 14 Dec      4:00 PM IST: India's consumer price inflation for November (MoSPI). Gujarat Victory Forgings expected to list. (PIB, Trading Economics, Upstox News)
