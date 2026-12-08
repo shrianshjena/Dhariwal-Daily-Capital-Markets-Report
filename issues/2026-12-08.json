@@ -1,0 +1,1531 @@
+{
+  "meta": {
+    "date": "2026-12-08",
+    "weekday": "Tuesday",
+    "edition": "Morning edition",
+    "issue_number": 23,
+    "label": "Client edition 023",
+    "audience": "client",
+    "india_as_of": "Close, Mon 7 Dec 2026",
+    "global_as_of": "Closes, Mon 7 Dec",
+    "preheader": "IT shares rose 4.62% and lifted the NIFTY 50 0.87% to 25,921.20; the rupee firmed to 92.72 and Brent fell below $90 ahead of the Fed's decision.",
+    "subject": "Kubeerra Market Brief · Tue 8 Dec: NIFTY 50 up 0.87% as IT shares rise 4.62%; rupee at 92.72"
+  },
+  "brief": [
+    "The NIFTY 50 rose 0.87% to 25,921.20 and the Sensex 0.81% to 84,478.13, a second day of gains, as the Nifty IT index climbed 4.62% (Upstox News; IANS; Angel One).",
+    "Foreign investors bought a net ₹684 crore and domestic institutions ₹3,345 crore in the cash market (Kotak Neo, provisional).",
+    "The rupee closed 31 paise stronger at 92.72 per dollar (PTI), and the 10-year G-Sec yield eased to about 7.29% (SquawkNews; Trading Economics).",
+    "Brent settled 1.9% lower at $89.89 a barrel, a third straight fall (Reuters); spot gold eased about 0.5% from a two-week high (Reuters).",
+    "Overnight the S&P 500 fell 1.0% and the Nasdaq 1.5% as Nvidia and Tesla dropped (AP); the Fed announces its decision early on Thursday, India time (Newsquawk)."
+  ],
+  "snapshot": {
+    "headline": "The NIFTY 50 rose 0.87% to 25,921.20 as IT shares led a second day of gains",
+    "as_of": "Close, Mon 7 Dec 2026",
+    "indices": [
+      {
+        "name": "NIFTY 50",
+        "close": 25921.2,
+        "change": 222.3,
+        "change_pct": 0.87,
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-7-tech-m-hcl-tech-tcs-soar-5-kotak-mahindra-bank-drops-1/article-204603/"
+        }
+      },
+      {
+        "name": "BSE Sensex",
+        "close": 84478.13,
+        "change": 681.19,
+        "change_pct": 0.81,
+        "source": {
+          "name": "IANS via SocialNews",
+          "url": "https://www.socialnews.xyz/2026/12/07/sensex-rises-681-points-nifty-tops-25900-as-it-pharma-stocks-lead-gains/"
+        }
+      },
+      {
+        "name": "Nifty Bank",
+        "close": 64265.6,
+        "change": 146.85,
+        "change_pct": 0.23,
+        "source": {
+          "name": "Univest",
+          "url": "https://univest.in/blogs/sensex-today-closes-681-points-higher-nifty-25921-first-day-revised-closing-auction-december-7-2026"
+        }
+      },
+      {
+        "name": "NIFTY Midcap 100",
+        "close": 62385.6,
+        "change": 348.25,
+        "change_pct": 0.56,
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-7-tech-m-hcl-tech-tcs-soar-5-kotak-mahindra-bank-drops-1/article-204603/"
+        }
+      },
+      {
+        "name": "NIFTY Smallcap 100",
+        "close": 19915.95,
+        "change": 197.35,
+        "change_pct": 1.0,
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-7-tech-m-hcl-tech-tcs-soar-5-kotak-mahindra-bank-drops-1/article-204603/"
+        }
+      }
+    ],
+    "breadth": {
+      "advances": 1913,
+      "declines": 1722,
+      "unchanged": 125,
+      "source": {
+        "name": "Angel One",
+        "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-7-2026-tech-mahindra-and-hcltech-gain-while-kotak-bank-drops-over-1"
+      }
+    }
+  },
+  "movers": {
+    "universe": "NIFTY 50",
+    "as_of": "Close, Mon 7 Dec 2026",
+    "gainers": [
+      {
+        "name": "Tech Mahindra",
+        "change_pct": 5.38,
+        "close": 963.05,
+        "note": "as IT shares rose, the Nifty IT index up 4.62% (Upstox News; Kotak Neo)"
+      },
+      {
+        "name": "HCL Technologies",
+        "change_pct": 5.09,
+        "close": 1512.0
+      },
+      {
+        "name": "Tata Consultancy Services",
+        "change_pct": 4.66,
+        "close": 2664.6
+      }
+    ],
+    "losers": [
+      {
+        "name": "Kotak Mahindra Bank",
+        "change_pct": -1.42,
+        "close": 522.4
+      },
+      {
+        "name": "BSE",
+        "change_pct": -1.03,
+        "close": 4078.9
+      },
+      {
+        "name": "Trent",
+        "change_pct": -0.99,
+        "close": 3321.1
+      }
+    ],
+    "source": {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-7-tech-m-hcl-tech-tcs-soar-5-kotak-mahindra-bank-drops-1/article-204603/"
+    },
+    "also": [
+      {
+        "name": "Angel One",
+        "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-7-2026-tech-mahindra-and-hcltech-gain-while-kotak-bank-drops-over-1"
+      }
+    ]
+  },
+  "flows": {
+    "headline": "Foreign investors bought a net ₹684 crore and domestic institutions ₹3,345 crore on Monday",
+    "as_of": "Mon 7 Dec 2026; FII/DII provisional",
+    "tiles": [
+      {
+        "label": "FII net",
+        "value": 683.64,
+        "format": "crore_signed",
+        "provisional": true,
+        "detail": "Net buyers in the cash market on Mon 7 Dec (purchases ₹12,305 crore, sales ₹11,622 crore), after selling ₹456 crore on Friday; ₹1,024 crore net bought in December so far (Kotak Neo)",
+        "source": {
+          "name": "Kotak Neo FII/DII data",
+          "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+        }
+      },
+      {
+        "label": "DII net",
+        "value": 3344.6,
+        "format": "crore_signed",
+        "provisional": true,
+        "detail": "Net buyers on Mon 7 Dec; ₹6,254 crore net bought in December so far (Kotak Neo)",
+        "source": {
+          "name": "Kotak Neo FII/DII data",
+          "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+        }
+      },
+      {
+        "label": "USD/INR",
+        "value": 92.72,
+        "prev": 93.03,
+        "format": "fx",
+        "direction": "down",
+        "detail": "Close on Mon 7 Dec, 31 paise stronger than Friday's 93.03, as foreign inflows and a softer dollar helped (PTI)",
+        "source": {
+          "name": "PTI via The Daily Pioneer",
+          "url": "https://dailypioneer.com/business/rupee-extends-gains-settles-31-paise-higher-at-9272-against-us-dollar"
+        },
+        "also": [
+          {
+            "name": "PTI via ThePrint",
+            "url": "https://theprint.in/economy/rupee-rises-31-paise-to-92-72-against-us-dollar-amid-stocks-rally/3120225/"
+          },
+          {
+            "name": "Kotak Neo",
+            "url": "https://www.kotakneo.com/news/global-markets/usd-to-inr-today-rupee-gains-31-paise-to-close-at-92-72-after-rbi-rate-hike-ahead-of-us-fed-meeting/"
+          }
+        ]
+      },
+      {
+        "label": "10-year G-Sec yield",
+        "value": 7.29,
+        "format": "pct_level",
+        "change_bp": -2.5,
+        "direction": "down",
+        "detail": "7.2856% on Mon 7 Dec against 7.3105% on Friday (SquawkNews); Trading Economics showed about 7.28%",
+        "source": {
+          "name": "SquawkNews",
+          "url": "https://squawknews.com/news/1020751-india-10-year-benchmark-bond-yield-ends-at-7-2856"
+        },
+        "also": [
+          {
+            "name": "Trading Economics",
+            "url": "https://tradingeconomics.com/india/government-bond-yield"
+          }
+        ]
+      },
+      {
+        "label": "Brent crude",
+        "value": 89.89,
+        "format": "usd_bbl",
+        "change_pct": -1.9,
+        "detail": "Settlement on Mon 7 Dec, down $1.74 and a third straight fall; Reuters said expectations of a supply surplus outweighed new tanker attacks near the Strait of Hormuz",
+        "as_of": "7 Dec settlement",
+        "source": {
+          "name": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/oil-settles-down-almost-2-mixed-supply-outlook"
+        },
+        "also": [
+          {
+            "name": "Reuters via Nation Thailand",
+            "url": "https://www.nationthailand.com/news/world/40074378"
+          },
+          {
+            "name": "QNC News",
+            "url": "https://qncnews.com/2026/12/07/oil-settles-lower-for-a-third-straight-session-as-brent-falls-to-89-89-dollars/"
+          }
+        ]
+      }
+    ]
+  },
+  "sectors": {
+    "headline": "IT rose 4.62% and pharma 1.66%, while realty fell 2.04%",
+    "as_of": "Close, Mon 7 Dec 2026",
+    "items": [
+      {
+        "name": "Nifty IT",
+        "change_pct": 4.62
+      },
+      {
+        "name": "Nifty Pharma",
+        "change_pct": 1.66
+      },
+      {
+        "name": "Nifty Healthcare",
+        "change_pct": 1.33
+      },
+      {
+        "name": "Nifty Realty",
+        "change_pct": -2.04
+      }
+    ],
+    "source": {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-ends-in-green-as-sensex-nifty-extend-gains/"
+    }
+  },
+  "outlook": {
+    "headline": "The Fed's decision, US inflation data and Brent below $90 frame the week",
+    "drivers": [
+      {
+        "title": "Brent below $90",
+        "text": "Brent settled 1.9% lower at $89.89 on Monday, a third straight fall, as the IEA's forecast of a return to surplus outweighed tanker attacks near the Strait of Hormuz (Reuters). Ole Hansen of Saxo Bank expects prices to stay in a range for the rest of December (Reuters). Oil reaches India through the import bill, the rupee and fuel inflation.",
+        "source": {
+          "name": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/oil-settles-down-almost-2-mixed-supply-outlook"
+        },
+        "also": [
+          {
+            "name": "Reuters via Nation Thailand",
+            "url": "https://www.nationthailand.com/news/world/40074378"
+          }
+        ]
+      },
+      {
+        "title": "Lending rates follow the RBI's rise",
+        "text": "Seven public sector banks raised their repo-linked lending rates by 50 basis points from 4 or 5 Dec after the RBI's rise to 6%; Bank of Baroda's rate is now 8.65% and Punjab National Bank's 8.85% (Business Standard). Loans linked to an external benchmark reprice at their next reset.",
+        "source": {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/economy/news/major-public-sector-banks-raise-repo-linked-lending-rates-by-50-bps-126120500398_1.html"
+        },
+        "also": [
+          {
+            "name": "Ventura Securities",
+            "url": "https://www.venturasecurities.com/news/stocks/stocks-to-watch-today-december-7-spicejet-ioc-adani-ports-zydus-lifesciences-and-more/"
+          }
+        ]
+      },
+      {
+        "title": "Institutions bought and the rupee firmed",
+        "text": "Foreign and domestic institutions were both net buyers on Monday (Kotak Neo, provisional), and dealers credited foreign inflows and a softer dollar for the rupee's 31 paise gain, with expectations of a Fed rise limiting it (PTI).",
+        "source": {
+          "name": "PTI via ThePrint",
+          "url": "https://theprint.in/economy/rupee-rises-31-paise-to-92-72-against-us-dollar-amid-stocks-rally/3120225/"
+        },
+        "also": [
+          {
+            "name": "Kotak Neo FII/DII data",
+            "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+          }
+        ]
+      }
+    ],
+    "global_cues": [
+      {
+        "title": "US technology shares and Asia",
+        "text": "The Nasdaq fell 1.5% and the S&P 500 1.0% on Monday as Nvidia and Tesla dropped (AP), and the Nikkei and Kospi opened lower on Tuesday (investingLive). Global technology moves reach India through foreign flows and IT exporters' shares.",
+        "source": {
+          "name": "AP via WPTF",
+          "url": "https://www.wptf.com/2026/12/07/19770/"
+        },
+        "also": [
+          {
+            "name": "investingLive",
+            "url": "https://investinglive.com/stock-market-update/nikkei-and-kospi-open-lower-as-wall-street-s-tech-slide-follows-through-into-asia/"
+          }
+        ]
+      },
+      {
+        "title": "US yields and the dollar",
+        "text": "The US 10-year Treasury yield held near 5.0% and the dollar index eased about 0.2% to near 104.7 (Trading Economics; PTI). US yields and the dollar reach India through the rupee and the relative appeal of Indian assets to foreign investors.",
+        "source": {
+          "name": "Trading Economics",
+          "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+        },
+        "also": [
+          {
+            "name": "PTI via The Daily Pioneer",
+            "url": "https://dailypioneer.com/business/rupee-extends-gains-settles-31-paise-higher-at-9272-against-us-dollar"
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "when": "Wed 9 Dec (12:30 AM IST Thu)",
+        "title": "US Federal Reserve decision",
+        "text": "The Fed announces at 2:00 PM US Eastern time on 9 Dec, 12:30 AM IST on Thursday (Newsquawk). In a Reuters poll taken 30 Nov to 2 Dec, all 93 economists expected a 25 basis point rise to 4.00% to 4.25% (Reuters via Startup Fortune).",
+        "source": {
+          "name": "Newsquawk",
+          "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+        },
+        "also": [
+          {
+            "name": "Reuters via Startup Fortune",
+            "url": "https://startupfortune.com/reuters-poll-all-93-economists-expect-a-fed-hike-on-december-9-and-most-see-another/"
+          },
+          {
+            "name": "Kiplinger",
+            "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+          }
+        ]
+      },
+      {
+        "when": "Thu 10 Dec, 7:00 PM IST",
+        "title": "US consumer inflation for November",
+        "text": "Newsquawk's consensus has headline CPI at 3.7% on the year and core at 2.9%; the release is at 8:30 AM US Eastern time (BLS).",
+        "source": {
+          "name": "Newsquawk",
+          "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+        },
+        "also": [
+          {
+            "name": "US Bureau of Labor Statistics, CPI release schedule",
+            "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+          }
+        ]
+      },
+      {
+        "when": "Mon 14 Dec",
+        "title": "India's consumer inflation for November",
+        "text": "MoSPI releases November's consumer price index on 14 Dec (PIB); it is the first inflation reading since the RBI's rise.",
+        "source": {
+          "name": "PIB",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=3&lang=1"
+        },
+        "also": [
+          {
+            "name": "Trading Economics",
+            "url": "https://tradingeconomics.com/india/inflation-cpi"
+          }
+        ]
+      },
+      {
+        "when": "Thu 17 Dec",
+        "title": "ECB and Bank of England decisions",
+        "text": "The ECB's Governing Council meets on 16 and 17 Dec, with its decision and press conference on 17 Dec (ECB); the Bank of England announces on 17 Dec, after raising Bank Rate to 4% in November (Bank of England).",
+        "source": {
+          "name": "European Central Bank",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        },
+        "also": {
+          "name": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+        }
+      },
+      {
+        "when": "Fri 18 Dec",
+        "title": "RBI minutes and Bank of Japan decision",
+        "text": "The RBI publishes the minutes of its December meeting on 18 Dec (RBI), and the Bank of Japan's two-day meeting ends the same day (Bank of Japan).",
+        "source": {
+          "name": "RBI MPC resolution, 4 Dec 2026",
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+        },
+        "also": [
+          {
+            "name": "Bank of Japan",
+            "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+          }
+        ]
+      }
+    ]
+  },
+  "global": {
+    "headline": "The Nasdaq fell 1.5% and the S&P 500 1.0% on Monday as Nvidia and Tesla dropped",
+    "items": [
+      {
+        "region": "US",
+        "name": "Dow Jones",
+        "close": 50420.61,
+        "change_pct": -0.7,
+        "as_of": "Close, 7 Dec",
+        "source": {
+          "name": "AP via La Nación",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-1272026-nid07122026/"
+        }
+      },
+      {
+        "region": "US",
+        "name": "S&P 500",
+        "close": 7222.54,
+        "change_pct": -1.0,
+        "as_of": "Close, 7 Dec",
+        "source": {
+          "name": "AP via La Nación",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-1272026-nid07122026/"
+        }
+      },
+      {
+        "region": "US",
+        "name": "Nasdaq Composite",
+        "close": 23826.04,
+        "change_pct": -1.5,
+        "as_of": "Close, 7 Dec",
+        "source": {
+          "name": "AP via La Nación",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-1272026-nid07122026/"
+        }
+      }
+    ],
+    "note": "US closes are for Monday 7 Dec. In Europe on Monday the DAX fell 0.45%, the CAC 40 was little changed (−0.01%) and the FTSE 100 ended flat (+0.01%); in Asia the Nikkei 225 fell 0.5%, the Kospi 0.3% and the Shanghai Composite 0.5%, while the Hang Seng rose 0.4% (SquawkNews).",
+    "note_sources": [
+      {
+        "name": "SquawkNews",
+        "url": "https://squawknews.com/news/1022786-european-markets-close-mixed-euro-stoxx-50-0-21-dax-0-45-cac-40-0-01-ftse-100-0-01"
+      },
+      {
+        "name": "SquawkNews",
+        "url": "https://squawknews.com/news/1020963-asian-markets-close-nikkei-0-5-hang-seng-0-4-shanghai-0-5-kospi-0-3"
+      }
+    ],
+    "us": [
+      {
+        "title": "The session",
+        "text": "On Monday the Dow fell 0.7% to 50,420.61, the S&P 500 1.0% to 7,222.54 and the Nasdaq Composite 1.5% to 23,826.04 (AP).",
+        "source": {
+          "name": "AP via La Nación",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-1272026-nid07122026/"
+        },
+        "also": [
+          {
+            "name": "AP via WPTF",
+            "url": "https://www.wptf.com/2026/12/07/19770/"
+          }
+        ]
+      },
+      {
+        "title": "Nvidia and Tesla",
+        "text": "Tesla fell nearly 11% after its merger talks with SpaceX ended, and Nvidia fell after delaying its quarterly filing, citing material weaknesses in financial reporting controls (AP).",
+        "source": {
+          "name": "AP via CP24",
+          "url": "https://www.cp24.com/news/money/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/"
+        },
+        "also": [
+          {
+            "name": "AP via WPTF",
+            "url": "https://www.wptf.com/2026/12/07/19770/"
+          }
+        ]
+      }
+    ],
+    "extras": [
+      {
+        "label": "US 10-year yield",
+        "value": 5.0,
+        "format": "pct_level",
+        "detail": "About 5.0% on Mon 7 Dec, little changed from Friday ahead of the Fed decision (AP; Trading Economics)",
+        "as_of": "7 Dec",
+        "source": {
+          "name": "Trading Economics",
+          "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+        },
+        "also": [
+          {
+            "name": "AP via CP24",
+            "url": "https://www.cp24.com/news/money/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/"
+          }
+        ]
+      },
+      {
+        "label": "Dollar index",
+        "value": 104.7,
+        "format": "level",
+        "change_pct": -0.2,
+        "detail": "Near 104.7 on Mon 7 Dec, down about 0.2% (Trading Economics; PTI)",
+        "as_of": "7 Dec",
+        "source": {
+          "name": "Trading Economics",
+          "url": "https://tradingeconomics.com/united-states/currency"
+        },
+        "also": [
+          {
+            "name": "PTI via The Daily Pioneer",
+            "url": "https://dailypioneer.com/business/rupee-extends-gains-settles-31-paise-higher-at-9272-against-us-dollar"
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "title": "Gulf tanker attacks and a Saudi price cut",
+        "text": "The UK Maritime Trade Operations agency reported a projectile strike on a tanker in the Strait of Hormuz, and Saudi Aramco cut its January Arab Light price for Asia by $1 (Reuters). Crude reaches India through import costs, the rupee and inflation.",
+        "source": {
+          "name": "Reuters via Nation Thailand",
+          "url": "https://www.nationthailand.com/news/world/40074378"
+        }
+      }
+    ]
+  },
+  "metals": {
+    "headline": "IBJA's latest available rates, Friday afternoon's, put gold at ₹1,25,747 per 10 g; spot gold eased on Monday from a two-week high",
+    "ibja": {
+      "date": "4 Dec 2026",
+      "session": "PM",
+      "gold_999_10g": 125747.0,
+      "gold_prev": 127695.0,
+      "silver_999_kg": 151276.0,
+      "silver_prev": 159509.0,
+      "prev_date": "3 Dec 2026 PM",
+      "source": {
+        "name": "IBJA",
+        "url": "https://ibjarates.com/UploadedFiles/30DaysPdf/Pdf_9465_20261204125003442_Daily%20Opening%20and%20Closing%20Market%20Rate.pdf"
+      }
+    },
+    "international": [
+      {
+        "label": "Spot gold, 7 Dec",
+        "value": 3770.91,
+        "format": "usd_oz",
+        "change_pct": -0.5,
+        "detail": "In London trade on Mon 7 Dec, down 0.5% after touching $3,822.83, the highest since 18 Nov (Reuters); Kitco put it at $3,761.70, down 0.85%, in New York morning trade",
+        "as_of": "7 Dec",
+        "source": {
+          "name": "Reuters via MarketScreener",
+          "url": "https://www.marketscreener.com/news/gold-steadies-after-touching-two-week-high-fed-meeting-in-spotlight-ce7851d3d881f127"
+        },
+        "also": [
+          {
+            "name": "Kitco",
+            "url": "https://www.kitco.com/news/article/2026-12-07/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report"
+          }
+        ]
+      },
+      {
+        "label": "Spot silver, 7 Dec",
+        "value": 45.61,
+        "format": "usd_oz2",
+        "change_pct": -1.3,
+        "detail": "In London trade on Mon 7 Dec, down 1.3% (Reuters); Kitco reported a larger fall later in the day",
+        "as_of": "7 Dec",
+        "source": {
+          "name": "Reuters via MarketScreener",
+          "url": "https://www.marketscreener.com/news/gold-steadies-after-touching-two-week-high-fed-meeting-in-spotlight-ce7851d3d881f127"
+        },
+        "also": [
+          {
+            "name": "Kitco",
+            "url": "https://www.kitco.com/news/article/2026-12-07/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report"
+          }
+        ]
+      }
+    ],
+    "commentary": [
+      {
+        "text": "IBJA's rates for Monday 7 Dec could not be confirmed for this issue, so the figures above are Friday afternoon's, the latest available: gold down 1.53% and silver down 5.16% from Thursday afternoon (IBJA).",
+        "source": {
+          "name": "IBJA",
+          "url": "https://ibjarates.com/UploadedFiles/30DaysPdf/Pdf_9465_20261204125003442_Daily%20Opening%20and%20Closing%20Market%20Rate.pdf"
+        }
+      },
+      {
+        "text": "Reuters reported that gold rose to a two-week high earlier in the session, then eased as the dollar held near its highest level of the year ahead of the Fed decision on 9 Dec; China's central bank added gold for a 25th straight month in November.",
+        "source": {
+          "name": "Reuters via MarketScreener",
+          "url": "https://www.marketscreener.com/news/gold-steadies-after-touching-two-week-high-fed-meeting-in-spotlight-ce7851d3d881f127"
+        }
+      },
+      {
+        "text": "Kitco attributed silver's larger fall to profit-taking after last week's rebound. Independent analyst Nikos Tzabouras expects gold to stay under pressure from rising rates in coming months (Reuters).",
+        "source": {
+          "name": "Kitco",
+          "url": "https://www.kitco.com/news/article/2026-12-07/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report"
+        },
+        "also": [
+          {
+            "name": "Reuters via MarketScreener",
+            "url": "https://www.marketscreener.com/news/gold-steadies-after-touching-two-week-high-fed-meeting-in-spotlight-ce7851d3d881f127"
+          }
+        ]
+      }
+    ]
+  },
+  "results": [],
+  "big_movers": [],
+  "corporate_actions": {
+    "window": "Tue 8 Dec to Fri 11 Dec",
+    "headline": "Record dates this week include CKK Retail Mart's bonus, S P Apparels' split and Patanjali Foods' dividend",
+    "note": "Reported dates only; not a recommendation.",
+    "items": [
+      {
+        "company": "Sukhjit Starch & Chemicals",
+        "action": "Buyback of up to 18 lakh shares, about ₹45 crore",
+        "date": "Tue 8 Dec",
+        "details": "Record date",
+        "source": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-jojo-ckk-retail-patanjali-foods/"
+        }
+      },
+      {
+        "company": "CKK Retail Mart",
+        "action": "Bonus issue in the ratio 5:1",
+        "date": "Tue 8 Dec",
+        "details": "Record date",
+        "source": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-jojo-ckk-retail-patanjali-foods/"
+        }
+      },
+      {
+        "company": "S P Apparels",
+        "action": "Stock split: one ₹10 share into five ₹2 shares",
+        "date": "Thu 10 Dec",
+        "details": "Record date",
+        "source": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-jojo-ckk-retail-patanjali-foods/"
+        }
+      },
+      {
+        "company": "Patanjali Foods",
+        "action": "Second interim dividend of ₹1.25 a share",
+        "date": "Fri 11 Dec",
+        "details": "Record date; payment on or before 25 Dec",
+        "source": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-jojo-ckk-retail-patanjali-foods/"
+        }
+      },
+      {
+        "company": "Hindware Home Innovation",
+        "action": "Demerger and amalgamation under an NCLT-approved scheme: one ₹2 share each of HHIL Limited and Hindware Limited for each ₹2 share held",
+        "date": "Fri 11 Dec",
+        "details": "Record date; the scheme took effect on 1 Dec",
+        "source": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-jojo-ckk-retail-patanjali-foods/"
+        }
+      },
+      {
+        "company": "JOJO",
+        "action": "Stock split: one ₹5 share into five ₹1 shares",
+        "date": "Fri 11 Dec",
+        "details": "Record date",
+        "source": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-jojo-ckk-retail-patanjali-foods/"
+        }
+      }
+    ]
+  },
+  "stories": [
+    {
+      "topic": "Global",
+      "relevance": "On the radar",
+      "headline": "GIFT Nifty was a little higher early on Tuesday",
+      "what": "GIFT Nifty, which trades overnight in Gujarat's international financial centre, was at 26,028 early on Tuesday, up 0.09% (Upstox News).",
+      "why": "It reflects how offshore traders priced Indian shares after Monday's close; it is not a forecast of the session.",
+      "source": {
+        "name": "Upstox News",
+        "url": "https://upstox.com/news/market-news/stocks/strong-start-ahead-for-indian-stocks-gift-nifty-futures-signal-gap-up-open-on-dec-8-key-things-to-track-today/article-204615/"
+      }
+    },
+    {
+      "topic": "Markets",
+      "relevance": "Market-wide",
+      "headline": "Monday was the first session under NSE's revised closing auction",
+      "what": "The closing auction now runs from 3:30 to 3:40 PM; the NIFTY 50 was at 25,832.35 during the auction and closed at 25,921.20 (Univest).",
+      "why": "The closing price is the reference for fund NAVs and index values, so the way it is set matters to every investor.",
+      "source": {
+        "name": "Univest",
+        "url": "https://univest.in/blogs/sensex-today-closes-681-points-higher-nifty-25921-first-day-revised-closing-auction-december-7-2026"
+      },
+      "also": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/stock-market-timing-to-change-from-december-7-what-is-cas-and-how-will-it-affect-traders/"
+        }
+      ]
+    }
+  ],
+  "ipos": {
+    "headline": "Three IPOs close today, Mehta Hitech and Milestone Gears open, and Matangi Rubber lists",
+    "items": [
+      {
+        "company": "Matangi Rubber",
+        "status": "Closed",
+        "facts": [
+          "Lists on NSE and BSE on 8 Dec",
+          "Subscribed 218.26 times overall",
+          "Price band ₹163 to ₹172 a share; ₹125.16 crore"
+        ],
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/ipo/matangi-rubber-ipo-allotment-how-to-check-status-online-on-nse-bse-bigshare-services-listing-date-time-here/article-204444/"
+        },
+        "also": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/ipo/matangi-rubber-ltd-ipo/"
+        }
+      },
+      {
+        "company": "Encube Ethicals",
+        "status": "Closed",
+        "facts": [
+          "Closed 7 Dec; allotment 8 Dec; listing expected 10 Dec",
+          "Subscribed 35.81 times overall during the closing afternoon, before the final count (NSE data via Upstox News)",
+          "Price band ₹625 to ₹657 a share; ₹2,830.79 crore, all offer for sale"
+        ],
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/ipo/encube-ethicals-ipo-subscribed-35-81-times-so-far-on-day-3-check-allotment-date-and-steps/article-204589/"
+        }
+      },
+      {
+        "company": "Integris Medtech",
+        "status": "Open",
+        "facts": [
+          "Open 4 to 8 Dec; allotment 9 Dec; listing expected 11 Dec",
+          "Subscribed 0.18 times overall by early afternoon on day two",
+          "Price band ₹450 to ₹473 a share; ₹1,112.60 crore (fresh issue ₹600 crore)"
+        ],
+        "source": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/ipo/integris-medtech-ltd-ipo/"
+        },
+        "also": {
+          "name": "JM Financial",
+          "url": "https://www.jmfinancialservices.in/market-news-and-insights/1753393"
+        }
+      },
+      {
+        "company": "TMC Transformers (India)",
+        "status": "Open",
+        "facts": [
+          "Open 4 to 8 Dec; allotment 9 Dec; listing expected 11 Dec",
+          "Subscribed 0.52 times overall at the end of day two",
+          "Price band ₹611 to ₹642 a share; ₹550 crore, all fresh issue"
+        ],
+        "source": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/ipo/tmc-transformers-india-ipo/"
+        },
+        "also": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/ipo/tmc-transformers-travelstack-tech-ip-os-kick-off-on-dec-4-key-dates-price-bands-and-lot-sizes/article-204224/"
+        }
+      },
+      {
+        "company": "Travelstack Tech",
+        "status": "Open",
+        "facts": [
+          "Open 4 to 8 Dec; allotment 9 Dec; listing expected 11 Dec",
+          "Price band ₹166 to ₹175 a share; ₹662.65 crore"
+        ],
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/ipo/tmc-transformers-travelstack-tech-ip-os-kick-off-on-dec-4-key-dates-price-bands-and-lot-sizes/article-204224/"
+        }
+      },
+      {
+        "company": "Gujarat Victory Forgings",
+        "status": "Open",
+        "facts": [
+          "Open 7 to 9 Dec; allotment 10 Dec; listing expected 14 Dec",
+          "Price band ₹142 to ₹152 a share; ₹281.20 crore"
+        ],
+        "source": {
+          "name": "Upstox",
+          "url": "https://upstox.com/ipo/gujarat-victory-forging-limited-ipo/"
+        }
+      },
+      {
+        "company": "Mehta Hitech Industries",
+        "status": "Upcoming",
+        "facts": [
+          "Opens 8 Dec, closes 10 Dec; listing expected 15 Dec",
+          "Price band ₹225 to ₹240 a share; ₹153.50 crore"
+        ],
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/ipo/upcoming-ip-os-dec-7-week-gujarat-victory-forging-mehta-hitech-milestone-gears-in-cred-holdings-7-other-issues-to-open-10-listings-scheduled/article-204498/"
+        },
+        "also": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/ipo/mehta-hitech-industries-ltd-ipo/"
+        }
+      },
+      {
+        "company": "Milestone Gears",
+        "status": "Upcoming",
+        "facts": [
+          "Opens 8 Dec, closes 10 Dec; listing expected 15 Dec",
+          "Price band ₹211 to ₹222 a share; ₹975 crore"
+        ],
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/ipo/upcoming-ip-os-dec-7-week-gujarat-victory-forging-mehta-hitech-milestone-gears-in-cred-holdings-7-other-issues-to-open-10-listings-scheduled/article-204498/"
+        },
+        "also": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/ipo/milestone-gears-ltd-ipo/"
+        }
+      },
+      {
+        "company": "InCred Holdings",
+        "status": "Upcoming",
+        "facts": [
+          "Opens 9 Dec, closes 11 Dec; listing expected 16 Dec"
+        ],
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/ipo/upcoming-ip-os-dec-7-week-gujarat-victory-forging-mehta-hitech-milestone-gears-in-cred-holdings-7-other-issues-to-open-10-listings-scheduled/article-204498/"
+        },
+        "also": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/ipo/incred-holdings-ipo/"
+        }
+      },
+      {
+        "company": "Veritas Finance",
+        "status": "Upcoming",
+        "facts": [
+          "Opens 9 Dec, closes 11 Dec; listing expected 16 Dec"
+        ],
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/ipo/upcoming-ip-os-dec-7-week-gujarat-victory-forging-mehta-hitech-milestone-gears-in-cred-holdings-7-other-issues-to-open-10-listings-scheduled/article-204498/"
+        }
+      }
+    ],
+    "note": "Facts only. Kubeerra does not give views on IPO applications."
+  },
+  "mf": {
+    "headline": "In October, equity funds took in a net ₹32,994 crore, a 68th straight month of net inflows, and industry assets rose 0.9% to ₹83.39 lakh crore (AMFI)",
+    "period": "October 2026 (November's are not yet published)",
+    "stats": [
+      {
+        "label": "Total net inflows",
+        "value": 1.74,
+        "format": "lakh_crore",
+        "flow": true,
+        "detail": "₹1,73,829 crore, after a ₹1,33,376 crore net outflow in September (AMFI)",
+        "source": {
+          "name": "AMFI Monthly Note, October 2026",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_October2026_cd03bc1103.pdf"
+        },
+        "also": [
+          {
+            "name": "Kotak Neo",
+            "url": "https://www.kotakneo.com/news/mutual-funds/equity-mutual-fund-inflows-fall-14-percent-october-2026-sip-contributions/"
+          }
+        ]
+      },
+      {
+        "label": "Equity fund net inflows",
+        "value": 32994,
+        "format": "crore",
+        "flow": true,
+        "change_pct": -13.87,
+        "detail": "Down from ₹38,307 crore in September; a 68th straight month of net inflows (AMFI)",
+        "source": {
+          "name": "AMFI Monthly Note, October 2026",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_October2026_cd03bc1103.pdf"
+        },
+        "also": [
+          {
+            "name": "Kotak Neo",
+            "url": "https://www.kotakneo.com/news/mutual-funds/equity-mutual-fund-inflows-fall-14-percent-october-2026-sip-contributions/"
+          }
+        ]
+      },
+      {
+        "label": "SIP contributions",
+        "value": 32160,
+        "format": "crore",
+        "detail": "Against ₹32,490 crore in September; about 10 crore SIP accounts contributed (AMFI)",
+        "source": {
+          "name": "AMFI Monthly Note, October 2026",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_October2026_cd03bc1103.pdf"
+        },
+        "also": [
+          {
+            "name": "Kotak Neo",
+            "url": "https://www.kotakneo.com/news/mutual-funds/equity-mutual-fund-inflows-fall-14-percent-october-2026-sip-contributions/"
+          }
+        ]
+      },
+      {
+        "label": "Industry assets",
+        "value": 83.39,
+        "format": "lakh_crore",
+        "change_pct": 0.9,
+        "detail": "End-October, up 0.9% from September; AMFI attributed the rise to higher markets and net inflows",
+        "source": {
+          "name": "AMFI Monthly Note, October 2026",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_October2026_cd03bc1103.pdf"
+        },
+        "also": [
+          {
+            "name": "Kotak Neo",
+            "url": "https://www.kotakneo.com/news/mutual-funds/equity-mutual-fund-inflows-fall-14-percent-october-2026-sip-contributions/"
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Among equity categories in October, large and mid cap funds took a net ₹8,484 crore, small cap ₹6,407 crore, flexi cap ₹4,980 crore and mid cap ₹4,893 crore; ELSS had a net outflow of ₹578 crore (AMFI).",
+        "source": {
+          "name": "AMFI Monthly Note, October 2026",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_October2026_cd03bc1103.pdf"
+        }
+      },
+      {
+        "text": "Debt funds took a net ₹1,13,438 crore after a ₹1,83,156 crore net outflow in September, led by liquid funds (₹70,534 crore) and overnight funds (₹54,893 crore) (AMFI).",
+        "source": {
+          "name": "AMFI Monthly Note, October 2026",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_October2026_cd03bc1103.pdf"
+        }
+      },
+      {
+        "text": "Passive funds took a net ₹23,384 crore, including ₹3,474 crore into gold ETFs and ₹3,092 crore into silver ETFs; folios rose by 15.80 lakh to 28.78 crore (AMFI).",
+        "source": {
+          "name": "AMFI Monthly Note, October 2026",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_October2026_cd03bc1103.pdf"
+        }
+      }
+    ],
+    "nfos": [
+      {
+        "scheme": "Axis Nifty LargeMidcap 250 Index Fund",
+        "fund_house": "Axis Mutual Fund",
+        "category": "Index fund tracking the Nifty LargeMidcap 250 Index",
+        "dates": "27 Nov to 11 Dec",
+        "min_investment": "₹100",
+        "riskometer": "Very High",
+        "source": {
+          "name": "Axis Mutual Fund NFO page",
+          "url": "https://www.axismf.com/nfo/np-dg"
+        }
+      },
+      {
+        "scheme": "Mirae Asset Contra Fund",
+        "fund_house": "Mirae Asset Mutual Fund",
+        "category": "Contra fund (equity scheme following a contrarian investment strategy)",
+        "dates": "27 Nov to 11 Dec",
+        "min_investment": "₹5,000",
+        "riskometer": "Very High",
+        "source": {
+          "name": "Mirae Asset Mutual Fund KIM",
+          "url": "https://www.miraeassetmf.co.in/docs/default-source/application-form-kim/2-kim_mirae-asset-contra-fund.pdf"
+        }
+      }
+    ],
+    "nfo_summary": {
+      "text": "Several other new fund offers are open this week and are not named here, because no fund house document giving their riskometer levels could be opened for this issue; they include index, life cycle, fixed maturity, debt index, ETF and fund of funds schemes (Upstox News). Each scheme's category, riskometer level and terms are in its scheme information document. This list is reported for information only and is not a recommendation.",
+      "source": {
+        "name": "Upstox News",
+        "url": "https://upstox.com/news/personal-finance/mutual-funds/new-fund-offers-10-mutual-fund-nf-os-and-1-sif-to-open-this-week-what-investors-should-know/article-204578/"
+      }
+    },
+    "regulatory": [
+      {
+        "body": "SEBI",
+        "date": "From 24 Dec",
+        "text": "Under a SEBI circular of 25 Nov, from 24 Dec an investor who has already updated a name change in PAN and Aadhaar need not give separate proof of it, KYC records whose address has been verified at source are tagged as validated and can be used across intermediaries, and a mutual fund must tell the KYC registration agency when a client's folios have had a zero balance for six months.",
+        "source": {
+          "name": "SEBI circular",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795605346389.pdf"
+        }
+      }
+    ],
+    "link": {
+      "name": "scheme information document",
+      "url": "https://www.kubeerra.com/kim-sid-sai"
+    },
+    "category_explainer": {
+      "category": "Fund of Funds",
+      "text": "Under SEBI's scheme categories, a fund of funds invests in other mutual fund schemes, in India, overseas or both, and keeps at least 95% of its total assets in those underlying schemes (SEBI). SEBI's February 2026 circular groups funds of funds by what they hold, such as equity, debt, hybrid, commodity and overseas schemes; a fund of funds in its domestic-and-overseas sub-categories keeps at least 35% in each. Its risk follows the schemes it holds, and each scheme's riskometer level is in its fund house's documents.",
+      "source": {
+        "name": "SEBI circular",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1772079826878.pdf"
+      },
+      "also": [
+        {
+          "name": "SEBI circular page",
+          "url": "https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html"
+        }
+      ]
+    }
+  },
+  "learn": {
+    "id": "L-025",
+    "title": "How SEBI groups funds of funds by what they hold",
+    "paragraphs": [
+      "A fund of funds is a mutual fund scheme that invests in other mutual fund schemes rather than directly in shares or bonds. Under SEBI's categories it keeps at least 95% of its total assets in the underlying schemes, which may be in India, overseas or both (SEBI).",
+      "Some funds of funds hold a single scheme, such as an ETF; others spread money across several equity, debt or commodity schemes, and SEBI sets minimum allocations for some of these types (SEBI).",
+      "Because its risk follows the schemes it holds, a fund of funds' scheme information document is the place to read its expenses, its riskometer level and the risks of the underlying schemes."
+    ],
+    "illustration": null,
+    "link": {
+      "name": "Kubeerra guide: How to read a mutual fund factsheet",
+      "url": "https://www.kubeerra.com/blogs/how-to-read-a-mutual-fund-factsheet"
+    },
+    "sources": [
+      {
+        "name": "SEBI circular",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1772079826878.pdf"
+      },
+      {
+        "name": "SEBI circular page",
+        "url": "https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html"
+      }
+    ]
+  },
+  "day_ahead_title": "Coming up: Tuesday 8 Dec to Tuesday 15 Dec",
+  "day_ahead": [
+    {
+      "time": "Tue 8 Dec",
+      "event": "10:00 AM IST: Matangi Rubber lists. Integris Medtech, TMC Transformers and Travelstack Tech IPOs close; Mehta Hitech and Milestone Gears IPOs open. Record dates for Sukhjit Starch's buyback and CKK Retail Mart's bonus. The Fed's two-day meeting begins; Reserve Bank of Australia decision.",
+      "source": {
+        "name": "Upstox News",
+        "url": "https://upstox.com/news/market-news/ipo/matangi-rubber-ipo-allotment-how-to-check-status-online-on-nse-bse-bigshare-services-listing-date-time-here/article-204444/"
+      },
+      "also": [
+        {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/ipo/upcoming-ip-os-dec-7-week-gujarat-victory-forging-mehta-hitech-milestone-gears-in-cred-holdings-7-other-issues-to-open-10-listings-scheduled/article-204498/"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-jojo-ckk-retail-patanjali-foods/"
+        },
+        {
+          "name": "Newsquawk",
+          "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+        }
+      ]
+    },
+    {
+      "time": "Wed 9 Dec",
+      "event": "Monomark Engineering expected to list; Gujarat Victory Forgings IPO closes; InCred Holdings and Veritas Finance IPOs open; China's November consumer prices.",
+      "source": {
+        "name": "Upstox News",
+        "url": "https://upstox.com/news/market-news/ipo/upcoming-ip-os-dec-7-week-gujarat-victory-forging-mehta-hitech-milestone-gears-in-cred-holdings-7-other-issues-to-open-10-listings-scheduled/article-204498/"
+      },
+      "also": [
+        {
+          "name": "Newsquawk",
+          "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+        },
+        {
+          "name": "Anand Rathi",
+          "url": "https://anandrathi.com/ipo/monomark-engineering-india-ltd-ipo-details"
+        }
+      ]
+    },
+    {
+      "time": "Thu 10 Dec",
+      "event": "12:30 AM IST: US Federal Reserve decision. Encube Ethicals expected to list; S P Apparels' split record date; 7:00 PM IST: US consumer inflation for November.",
+      "source": {
+        "name": "Newsquawk",
+        "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+      },
+      "also": [
+        {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/ipo/encube-ethicals-ipo-subscribed-35-81-times-so-far-on-day-3-check-allotment-date-and-steps/article-204589/"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-jojo-ckk-retail-patanjali-foods/"
+        },
+        {
+          "name": "US Bureau of Labor Statistics, CPI release schedule",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        }
+      ]
+    },
+    {
+      "time": "Fri 11 Dec",
+      "event": "Integris Medtech, TMC Transformers and Travelstack Tech expected to list; InCred and Veritas IPOs close; record dates for Patanjali Foods' dividend, the JOJO split and the Hindware Home Innovation demerger.",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-jojo-ckk-retail-patanjali-foods/"
+      },
+      "also": [
+        {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/ipo/tmc-transformers-travelstack-tech-ip-os-kick-off-on-dec-4-key-dates-price-bands-and-lot-sizes/article-204224/"
+        }
+      ]
+    },
+    {
+      "time": "Mon 14 Dec",
+      "event": "India's consumer price inflation for November (MoSPI). Gujarat Victory Forgings expected to list.",
+      "source": {
+        "name": "MoSPI October 2026 CPI release",
+        "url": "https://www.mospi.gov.in/uploads/latestreleasesfiles/1794480048335-Press%20Release%20of%20CPI%20for%20October%202026%20.pdf"
+      },
+      "also": [
+        {
+          "name": "Upstox",
+          "url": "https://upstox.com/ipo/gujarat-victory-forging-limited-ipo/"
+        }
+      ]
+    },
+    {
+      "time": "Tue 15 Dec",
+      "event": "Mehta Hitech Industries and Milestone Gears expected to list.",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/ipo/milestone-gears-ltd-ipo/"
+      },
+      "also": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/ipo/mehta-hitech-industries-ltd-ipo/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-7-tech-m-hcl-tech-tcs-soar-5-kotak-mahindra-bank-drops-1/article-204603/"
+    },
+    {
+      "name": "IANS via SocialNews",
+      "url": "https://www.socialnews.xyz/2026/12/07/sensex-rises-681-points-nifty-tops-25900-as-it-pharma-stocks-lead-gains/"
+    },
+    {
+      "name": "Univest",
+      "url": "https://univest.in/blogs/sensex-today-closes-681-points-higher-nifty-25921-first-day-revised-closing-auction-december-7-2026"
+    },
+    {
+      "name": "Angel One",
+      "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-7-2026-tech-mahindra-and-hcltech-gain-while-kotak-bank-drops-over-1"
+    },
+    {
+      "name": "Kotak Neo FII/DII data",
+      "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+    },
+    {
+      "name": "PTI via The Daily Pioneer",
+      "url": "https://dailypioneer.com/business/rupee-extends-gains-settles-31-paise-higher-at-9272-against-us-dollar"
+    },
+    {
+      "name": "PTI via ThePrint",
+      "url": "https://theprint.in/economy/rupee-rises-31-paise-to-92-72-against-us-dollar-amid-stocks-rally/3120225/"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/global-markets/usd-to-inr-today-rupee-gains-31-paise-to-close-at-92-72-after-rbi-rate-hike-ahead-of-us-fed-meeting/"
+    },
+    {
+      "name": "SquawkNews",
+      "url": "https://squawknews.com/news/1020751-india-10-year-benchmark-bond-yield-ends-at-7-2856"
+    },
+    {
+      "name": "Trading Economics",
+      "url": "https://tradingeconomics.com/india/government-bond-yield"
+    },
+    {
+      "name": "Reuters via Euronext",
+      "url": "https://live.euronext.com/en/financial-news/oil-settles-down-almost-2-mixed-supply-outlook"
+    },
+    {
+      "name": "Reuters via Nation Thailand",
+      "url": "https://www.nationthailand.com/news/world/40074378"
+    },
+    {
+      "name": "QNC News",
+      "url": "https://qncnews.com/2026/12/07/oil-settles-lower-for-a-third-straight-session-as-brent-falls-to-89-89-dollars/"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-ends-in-green-as-sensex-nifty-extend-gains/"
+    },
+    {
+      "name": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/major-public-sector-banks-raise-repo-linked-lending-rates-by-50-bps-126120500398_1.html"
+    },
+    {
+      "name": "Ventura Securities",
+      "url": "https://www.venturasecurities.com/news/stocks/stocks-to-watch-today-december-7-spicejet-ioc-adani-ports-zydus-lifesciences-and-more/"
+    },
+    {
+      "name": "AP via WPTF",
+      "url": "https://www.wptf.com/2026/12/07/19770/"
+    },
+    {
+      "name": "investingLive",
+      "url": "https://investinglive.com/stock-market-update/nikkei-and-kospi-open-lower-as-wall-street-s-tech-slide-follows-through-into-asia/"
+    },
+    {
+      "name": "Trading Economics",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "name": "Newsquawk",
+      "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+    },
+    {
+      "name": "Reuters via Startup Fortune",
+      "url": "https://startupfortune.com/reuters-poll-all-93-economists-expect-a-fed-hike-on-december-9-and-most-see-another/"
+    },
+    {
+      "name": "Kiplinger",
+      "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+    },
+    {
+      "name": "US Bureau of Labor Statistics, CPI release schedule",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "name": "PIB",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=3&lang=1"
+    },
+    {
+      "name": "Trading Economics",
+      "url": "https://tradingeconomics.com/india/inflation-cpi"
+    },
+    {
+      "name": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    },
+    {
+      "name": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+    },
+    {
+      "name": "RBI MPC resolution, 4 Dec 2026",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+    },
+    {
+      "name": "Bank of Japan",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    },
+    {
+      "name": "AP via La Nación",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-1272026-nid07122026/"
+    },
+    {
+      "name": "SquawkNews",
+      "url": "https://squawknews.com/news/1022786-european-markets-close-mixed-euro-stoxx-50-0-21-dax-0-45-cac-40-0-01-ftse-100-0-01"
+    },
+    {
+      "name": "SquawkNews",
+      "url": "https://squawknews.com/news/1020963-asian-markets-close-nikkei-0-5-hang-seng-0-4-shanghai-0-5-kospi-0-3"
+    },
+    {
+      "name": "AP via CP24",
+      "url": "https://www.cp24.com/news/money/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/"
+    },
+    {
+      "name": "Trading Economics",
+      "url": "https://tradingeconomics.com/united-states/currency"
+    },
+    {
+      "name": "IBJA",
+      "url": "https://ibjarates.com/UploadedFiles/30DaysPdf/Pdf_9465_20261204125003442_Daily%20Opening%20and%20Closing%20Market%20Rate.pdf"
+    },
+    {
+      "name": "Reuters via MarketScreener",
+      "url": "https://www.marketscreener.com/news/gold-steadies-after-touching-two-week-high-fed-meeting-in-spotlight-ce7851d3d881f127"
+    },
+    {
+      "name": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-07/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-jojo-ckk-retail-patanjali-foods/"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/stocks/strong-start-ahead-for-indian-stocks-gift-nifty-futures-signal-gap-up-open-on-dec-8-key-things-to-track-today/article-204615/"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-timing-to-change-from-december-7-what-is-cas-and-how-will-it-affect-traders/"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/ipo/matangi-rubber-ipo-allotment-how-to-check-status-online-on-nse-bse-bigshare-services-listing-date-time-here/article-204444/"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/ipo/matangi-rubber-ltd-ipo/"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/ipo/encube-ethicals-ipo-subscribed-35-81-times-so-far-on-day-3-check-allotment-date-and-steps/article-204589/"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/ipo/integris-medtech-ltd-ipo/"
+    },
+    {
+      "name": "JM Financial",
+      "url": "https://www.jmfinancialservices.in/market-news-and-insights/1753393"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/ipo/tmc-transformers-india-ipo/"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/ipo/tmc-transformers-travelstack-tech-ip-os-kick-off-on-dec-4-key-dates-price-bands-and-lot-sizes/article-204224/"
+    },
+    {
+      "name": "Upstox",
+      "url": "https://upstox.com/ipo/gujarat-victory-forging-limited-ipo/"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/ipo/upcoming-ip-os-dec-7-week-gujarat-victory-forging-mehta-hitech-milestone-gears-in-cred-holdings-7-other-issues-to-open-10-listings-scheduled/article-204498/"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/ipo/mehta-hitech-industries-ltd-ipo/"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/ipo/milestone-gears-ltd-ipo/"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/ipo/incred-holdings-ipo/"
+    },
+    {
+      "name": "AMFI Monthly Note, October 2026",
+      "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_October2026_cd03bc1103.pdf"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/mutual-funds/equity-mutual-fund-inflows-fall-14-percent-october-2026-sip-contributions/"
+    },
+    {
+      "name": "Axis Mutual Fund NFO page",
+      "url": "https://www.axismf.com/nfo/np-dg"
+    },
+    {
+      "name": "Mirae Asset Mutual Fund KIM",
+      "url": "https://www.miraeassetmf.co.in/docs/default-source/application-form-kim/2-kim_mirae-asset-contra-fund.pdf"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/personal-finance/mutual-funds/new-fund-offers-10-mutual-fund-nf-os-and-1-sif-to-open-this-week-what-investors-should-know/article-204578/"
+    },
+    {
+      "name": "SEBI circular",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795605346389.pdf"
+    },
+    {
+      "name": "SEBI circular",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1772079826878.pdf"
+    },
+    {
+      "name": "SEBI circular page",
+      "url": "https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html"
+    },
+    {
+      "name": "Anand Rathi",
+      "url": "https://anandrathi.com/ipo/monomark-engineering-india-ltd-ipo-details"
+    },
+    {
+      "name": "MoSPI October 2026 CPI release",
+      "url": "https://www.mospi.gov.in/uploads/latestreleasesfiles/1794480048335-Press%20Release%20of%20CPI%20for%20October%202026%20.pdf"
+    }
+  ],
+  "technicals": {
+    "headline": "The NIFTY 50 closed above its 20-day, 50-day and 200-day averages",
+    "as_of": "close, 7 Dec 2026",
+    "items": [
+      {
+        "index": "NIFTY 50",
+        "open": null,
+        "high": null,
+        "low": null,
+        "close": 25921.2,
+        "prev_close": 25698.9,
+        "change_pct": 0.87,
+        "sma20": 25529.7,
+        "sma50": 23996.68,
+        "sma200": 23999.78,
+        "sessions": 230,
+        "pe": null,
+        "source": {
+          "name": "Market-close report",
+          "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-7-tech-m-hcl-tech-tcs-soar-5-kotak-mahindra-bank-drops-1/article-204603/"
+        }
+      }
+    ],
+    "vix": null,
+    "trend": {
+      "index": "NIFTY 50",
+      "points": [
+        {
+          "date": "2026-11-05",
+          "close": 24536.6
+        },
+        {
+          "date": "2026-11-06",
+          "close": 25030.35
+        },
+        {
+          "date": "2026-11-08",
+          "close": 24986.4
+        },
+        {
+          "date": "2026-11-09",
+          "close": 25044.65
+        },
+        {
+          "date": "2026-11-11",
+          "close": 25255.05
+        },
+        {
+          "date": "2026-11-12",
+          "close": 25299.35
+        },
+        {
+          "date": "2026-11-13",
+          "close": 25144.3
+        },
+        {
+          "date": "2026-11-16",
+          "close": 25291.1
+        },
+        {
+          "date": "2026-11-17",
+          "close": 25387.4
+        },
+        {
+          "date": "2026-11-18",
+          "close": 25227.95
+        },
+        {
+          "date": "2026-11-19",
+          "close": 25514.3
+        },
+        {
+          "date": "2026-11-20",
+          "close": 25800.6
+        },
+        {
+          "date": "2026-11-23",
+          "close": 25349.65
+        },
+        {
+          "date": "2026-11-25",
+          "close": 25819.25
+        },
+        {
+          "date": "2026-11-26",
+          "close": 25884.5
+        },
+        {
+          "date": "2026-11-27",
+          "close": 25607.2
+        },
+        {
+          "date": "2026-11-30",
+          "close": 26150.55
+        },
+        {
+          "date": "2026-12-01",
+          "close": 25893.25
+        },
+        {
+          "date": "2026-12-02",
+          "close": 25670.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 25648.5
+        },
+        {
+          "date": "2026-12-04",
+          "close": 25698.9
+        },
+        {
+          "date": "2026-12-07",
+          "close": 25921.2
+        }
+      ],
+      "source": {
+        "name": "NSE daily index files",
+        "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-7-tech-m-hcl-tech-tcs-soar-5-kotak-mahindra-bank-drops-1/article-204603/"
+      }
+    },
+    "sources_label": "NSE daily index files; market-close reports for 7 Dec",
+    "note": "Levels from NSE's daily index files; the 7 Dec levels are from market-close reports until NSE publishes its file. Averages are simple averages of the last 20, 50 and 200 closes, calculated by Kubeerra. These describe where prices have been; they are not a forecast, a signal or a recommendation."
+  }
+}

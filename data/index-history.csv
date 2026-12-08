@@ -1144,3 +1144,6 @@ date,index,open,high,low,close,points_change,change_pct,pe,pb,div_yield,source_u
 2026-12-04,NIFTY BANK,63285.7,64379.7,62616,64118.75,843.05,1.33,14.17,1.93,0.98,https://nsearchives.nseindia.com/content/indices/ind_close_all_04122026.csv
 2026-12-04,NIFTY MIDCAP 100,62045.8,62071.65,61312.15,62037.35,-11.45,-0.02,27.86,3.95,0.87,https://nsearchives.nseindia.com/content/indices/ind_close_all_04122026.csv
 2026-12-04,NIFTY SMALLCAP 100,19759.45,19759.7,19543.05,19718.6,-39.4,-0.2,35.14,3.84,0.61,https://nsearchives.nseindia.com/content/indices/ind_close_all_04122026.csv
+2026-12-07,NIFTY 50,,,,25921.2,222.3,0.87,,,,https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-7-tech-m-hcl-tech-tcs-soar-5-kotak-mahindra-bank-drops-1/article-204603/
+2026-12-07,NIFTY MIDCAP 100,,,,62385.6,348.25,0.56,,,,https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-7-tech-m-hcl-tech-tcs-soar-5-kotak-mahindra-bank-drops-1/article-204603/
+2026-12-07,NIFTY SMALLCAP 100,,,,19915.95,197.35,1,,,,https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-7-tech-m-hcl-tech-tcs-soar-5-kotak-mahindra-bank-drops-1/article-204603/
