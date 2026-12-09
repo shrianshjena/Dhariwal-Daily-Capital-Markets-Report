@@ -46,3 +46,6 @@ date,session,gold_999_10g,silver_999_kg,source_url,note
 2026-12-03,PM,127695,159509,https://ibjarates.com/,"PM history table on ibjarates.com, fetched 4 Dec 2026; 4 Dec AM not yet uploaded"
 2026-12-04,AM,125242,150659,https://ibjarates.com/UploadedFiles/30DaysPdf/Pdf_9465_20261204125003442_Daily%20Opening%20and%20Closing%20Market%20Rate.pdf,"IBJA 30-day PDF row 04-Dec-26, fetched 4 Dec 2026 night"
 2026-12-04,PM,125747,151276,https://ibjarates.com/UploadedFiles/30DaysPdf/Pdf_9465_20261204125003442_Daily%20Opening%20and%20Closing%20Market%20Rate.pdf,"IBJA 30-day PDF row 04-Dec-26, fetched 4 Dec 2026 night"
+2026-12-07,AM,128585,158056,https://www.ibjarates.com/,"AM history table and 30-day PDF row 07-Dec-26, fetched 9 Dec 2026"
+2026-12-07,PM,128945,157533,https://www.ibjarates.com/,"PM history table and 30-day PDF row 07-Dec-26, fetched 9 Dec 2026"
+2026-12-08,AM,129053,157600,https://www.ibjarates.com/,"AM panel; gold matches 30-day PDF row 08-Dec-26; PM not yet published in the copy fetched 9 Dec 2026"
