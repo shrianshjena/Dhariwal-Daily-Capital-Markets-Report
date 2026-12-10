@@ -24,5 +24,6 @@
   {"id": "L-023", "date": "2026-12-04", "title": "Why a fund house can pause SIPs into an overseas scheme", "issue": "issues/2026-12-04.json", "topics": ["SIP", "overseas investment limit", "fund house notices", "SEBI"]},
   {"id": "L-024", "date": "2026-12-07", "title": "Why a repo rate rise moves some debt funds more than others", "issue": "issues/2026-12-07.json", "topics": ["repo rate", "bond yields", "debt funds", "Macaulay duration"]},
   {"id": "L-025", "date": "2026-12-08", "title": "How SEBI groups funds of funds by what they hold", "issue": "issues/2026-12-08.json", "topics": ["fund of funds", "SEBI categories", "asset allocation", "scheme information document"]},
-  {"id": "L-026", "date": "2026-12-09", "title": "What a large cap fund must hold, and what that does not change", "issue": "issues/2026-12-09.json", "topics": ["large cap fund", "SEBI categories", "market risk", "riskometer"]}
+  {"id": "L-026", "date": "2026-12-09", "title": "What a large cap fund must hold, and what that does not change", "issue": "issues/2026-12-09.json", "topics": ["large cap fund", "SEBI categories", "market risk", "riskometer"]},
+  {"id": "L-027", "date": "2026-12-10", "title": "Why a fund category's assets can fall in a month when money flows in", "issue": "issues/2026-12-10.json", "topics": ["assets under management", "net flows", "mark-to-market", "factsheet"]}
 ]

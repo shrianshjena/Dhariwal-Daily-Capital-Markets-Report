@@ -1,0 +1,1480 @@
+{
+  "meta": {
+    "date": "2026-12-10",
+    "weekday": "Thursday",
+    "edition": "Morning edition",
+    "issue_number": 25,
+    "label": "Client edition 025",
+    "audience": "client",
+    "india_as_of": "Close, Wed 9 Dec 2026",
+    "global_as_of": "Closes, Wed 9 Dec",
+    "preheader": "The NIFTY 50 rose 0.11% to 25,963.35 ahead of the Fed, which raised US rates by a quarter point overnight; foreign investors were provisional net buyers of ₹3,412 crore.",
+    "subject": "Kubeerra Market Brief · Thu 10 Dec: NIFTY 50 at 25,963.35; the Fed raises rates by a quarter point"
+  },
+  "brief": [
+    "The NIFTY 50 rose 28 points (0.11%) to 25,963.35 and the Sensex 105.51 points (0.13%) to 84,512.45, as IT and PSU bank shares gained while realty and FMCG fell (DSIJ; Upstox News).",
+    "Foreign investors bought a net ₹3,412 crore in the cash market and domestic institutions sold ₹654 crore (exchange data, provisional), a day after a ₹10,230 crore foreign sale.",
+    "The US Federal Reserve raised its policy rate by a quarter point to 4.00% to 4.25% in a unanimous vote; US stocks ended nearly flat and the 10-year Treasury yield fell (Fox Business; Reuters; Xinhua).",
+    "IBJA's Wednesday morning rate put gold at ₹1,28,075 per 10 g, while spot gold rose 2.1% overnight after the Fed decision (IBJA; The Nation).",
+    "Today: Encube Ethicals is expected to list, the Milestone Gears IPO closes, and US consumer inflation for November is due at 7:00 PM IST (Angel One; BLS)."
+  ],
+  "snapshot": {
+    "headline": "The NIFTY 50 rose 0.11% to 25,963.35 in a cautious session ahead of the Fed decision",
+    "as_of": "Close, Wed 9 Dec 2026",
+    "indices": [
+      {
+        "name": "NIFTY 50",
+        "close": 25963.35,
+        "change": 28.0,
+        "change_pct": 0.11,
+        "source": {
+          "name": "DSIJ",
+          "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"
+        }
+      },
+      {
+        "name": "BSE Sensex",
+        "close": 84512.45,
+        "change": 105.51,
+        "change_pct": 0.13,
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-9-sensex-nifty-50-close-flat-nifty-smallcap-100-outshines-eternal-hcl-tech-lead-gains/article-204750/"
+        }
+      },
+      {
+        "name": "Nifty Bank",
+        "close": 64295.95,
+        "change": 140.3,
+        "change_pct": 0.22,
+        "source": {
+          "name": "DSIJ",
+          "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"
+        }
+      },
+      {
+        "name": "NIFTY Midcap 100",
+        "close": 62833.1,
+        "change": -74.75,
+        "change_pct": -0.13,
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-9-sensex-nifty-50-close-flat-nifty-smallcap-100-outshines-eternal-hcl-tech-lead-gains/article-204750/"
+        }
+      },
+      {
+        "name": "NIFTY Smallcap 100",
+        "close": 20105.65,
+        "change": 153.1,
+        "change_pct": 0.78,
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-9-sensex-nifty-50-close-flat-nifty-smallcap-100-outshines-eternal-hcl-tech-lead-gains/article-204750/"
+        }
+      },
+      {
+        "name": "India VIX",
+        "close": 14.44,
+        "change": 0.01,
+        "change_pct": 0.06,
+        "neutral": true,
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-9-sensex-nifty-50-close-flat-nifty-smallcap-100-outshines-eternal-hcl-tech-lead-gains/article-204750/"
+        }
+      }
+    ],
+    "breadth": {
+      "advances": 1666,
+      "declines": 1946,
+      "unchanged": 136,
+      "source": {
+        "name": "DSIJ",
+        "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"
+      }
+    }
+  },
+  "movers": {
+    "universe": "NIFTY 50",
+    "as_of": "Close, Wed 9 Dec 2026",
+    "gainers": [
+      {
+        "name": "Eternal",
+        "change_pct": 6.05,
+        "close": 402.35,
+        "note": "to a record high, taking its market value above ₹4 lakh crore (Money9live)"
+      },
+      {
+        "name": "HCL Technologies",
+        "change_pct": 3.19,
+        "close": 1604.6
+      },
+      {
+        "name": "Power Grid",
+        "change_pct": 2.44,
+        "close": 269.0
+      }
+    ],
+    "losers": [
+      {
+        "name": "Adani Enterprises",
+        "change_pct": -2.06,
+        "close": 2514.0
+      },
+      {
+        "name": "ONGC",
+        "change_pct": -1.52,
+        "close": 221.59
+      },
+      {
+        "name": "NTPC",
+        "change_pct": -1.46,
+        "close": null
+      }
+    ],
+    "source": {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-9-sensex-nifty-50-close-flat-nifty-smallcap-100-outshines-eternal-hcl-tech-lead-gains/article-204750/"
+    },
+    "also": [
+      {
+        "name": "Money9live",
+        "url": "https://www.money9live.com/share-market/closing-bell-sensex-nifty-december-9-2026-now-today-top-losers-and-gainers-article-117647.html"
+      },
+      {
+        "name": "ETV Bharat",
+        "url": "https://www.etvbharat.com/hi/business/stock-market-closing-9-december-2026-bse-nse-sensex-nifty-today-top-gainers-losers-hin26120904129"
+      }
+    ]
+  },
+  "flows": {
+    "headline": "Foreign investors were provisional net buyers of ₹3,412 crore on Wednesday, after a net sale of ₹10,230 crore on Tuesday",
+    "as_of": "Wed 9 Dec 2026; FII/DII provisional",
+    "tiles": [
+      {
+        "label": "FII net",
+        "value": 3412.23,
+        "format": "crore_signed",
+        "provisional": true,
+        "detail": "Net buyers in the cash market on Wed 9 Dec, after selling ₹10,230 crore on Tuesday; ₹5,794 crore net sold in December so far (exchange provisional data via Tapetide)",
+        "source": {
+          "name": "Tapetide (exchange provisional data)",
+          "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
+        },
+        "also": [
+          {
+            "name": "Kotak Neo FII/DII data",
+            "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+          }
+        ]
+      },
+      {
+        "label": "DII net",
+        "value": -654.44,
+        "format": "crore_signed",
+        "provisional": true,
+        "detail": "Net sellers on Wed 9 Dec, after buying ₹14,879 crore on Tuesday; ₹20,479 crore net bought in December so far (Tapetide)",
+        "source": {
+          "name": "Tapetide (exchange provisional data)",
+          "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
+        }
+      },
+      {
+        "label": "USD/INR",
+        "value": 92.53,
+        "prev": 92.535,
+        "format": "fx",
+        "direction": "flat",
+        "detail": "Close on Wed 9 Dec, broadly unchanged from Tuesday's 92.535 (Reuters); PTI reported a provisional 92.54. Reuters cited dollar sales by a foreign bank, offset by block-deal outflows and caution before the Fed",
+        "source": {
+          "name": "Reuters via Business Recorder",
+          "url": "https://www.brecorder.com/news/40452806/indian-rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision"
+        },
+        "also": [
+          {
+            "name": "PTI via Daily Excelsior",
+            "url": "https://www.dailyexcelsior.com/rupee-rises-10-paise-to-close-at-92-54-against-us-dollar/"
+          }
+        ]
+      },
+      {
+        "label": "10-year G-Sec yield",
+        "value": 7.257,
+        "format": "pct_level",
+        "change_bp": -3.1,
+        "direction": "down",
+        "detail": "About 7.257% on Wed 9 Dec against 7.2879% on Tuesday (Trading Economics; Reuters)",
+        "source": {
+          "name": "Trading Economics",
+          "url": "https://tradingeconomics.com/india/government-bond-yield"
+        },
+        "also": [
+          {
+            "name": "Reuters via Business Recorder",
+            "url": "https://www.brecorder.com/news/40452793/india-bonds-seen-rangebound-ahead-of-fed-decision"
+          }
+        ]
+      },
+      {
+        "label": "Brent crude",
+        "value": 89.7,
+        "format": "usd_bbl",
+        "change_pct": -1.16,
+        "detail": "Settlement on Wed 9 Dec, down $1.05, after larger-than-expected US crude and fuel stock builds; attacks on tankers near Hormuz limited the fall (The Nation; Reuters)",
+        "as_of": "9 Dec settlement",
+        "source": {
+          "name": "The Nation (Thailand)",
+          "url": "https://www.nationthailand.com/news/world/40074465"
+        },
+        "also": [
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5077961"
+          }
+        ]
+      }
+    ]
+  },
+  "sectors": {
+    "headline": "IT rose 1.41% and PSU banks 1.36%, while consumer durables fell 1.67% and realty 1.24%",
+    "as_of": "Close, Wed 9 Dec 2026",
+    "items": [
+      {
+        "name": "Nifty IT",
+        "change_pct": 1.41
+      },
+      {
+        "name": "Nifty PSU Bank",
+        "change_pct": 1.36
+      },
+      {
+        "name": "Nifty Pharma",
+        "change_pct": 0.28
+      },
+      {
+        "name": "Nifty Auto",
+        "change_pct": -0.51
+      },
+      {
+        "name": "Nifty Metal",
+        "change_pct": -0.5
+      },
+      {
+        "name": "Nifty FMCG",
+        "change_pct": -0.83
+      },
+      {
+        "name": "Nifty Realty",
+        "change_pct": -1.24
+      },
+      {
+        "name": "Nifty Consumer Durables",
+        "change_pct": -1.67
+      }
+    ],
+    "source": {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-9-sensex-nifty-50-close-flat-nifty-smallcap-100-outshines-eternal-hcl-tech-lead-gains/article-204750/"
+    }
+  },
+  "outlook": {
+    "headline": "The Fed's quarter-point rise, US inflation data tonight and Brent near $90 frame the day",
+    "drivers": [
+      {
+        "title": "Foreign investors bought on Wednesday",
+        "text": "Foreign investors were provisional net buyers of ₹3,412 crore on Wednesday, after a net sale of ₹10,230 crore on Tuesday (exchange data via Tapetide). Foreign flows feed the rupee and demand for large-cap shares.",
+        "source": {
+          "name": "Tapetide (exchange provisional data)",
+          "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
+        },
+        "also": [
+          {
+            "name": "Kotak Neo FII/DII data",
+            "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+          }
+        ]
+      },
+      {
+        "title": "Brent just below $90",
+        "text": "Brent settled at $89.70 on Wednesday, down 1.16%, after US crude and fuel stocks rose more than expected (The Nation; Reuters). Oil reaches India through the import bill, the rupee and fuel inflation.",
+        "source": {
+          "name": "The Nation (Thailand)",
+          "url": "https://www.nationthailand.com/news/world/40074465"
+        },
+        "also": [
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5077961"
+          }
+        ]
+      },
+      {
+        "title": "The RBI after last week's rise",
+        "text": "The RBI raised the repo rate by 50 basis points to 6% on 4 Dec and kept a calibrated tightening stance (Moneylife). Economists in a Reuters poll expect a further 25 basis point rise in February (Business Standard). Policy rates feed bond yields, loan rates and deposit rates.",
+        "source": {
+          "name": "Moneylife",
+          "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"
+        },
+        "also": [
+          {
+            "name": "Business Standard (Reuters poll)",
+            "url": "https://www.business-standard.com/economy/news/india-s-retail-inflation-likely-rose-to-6-3-in-nov-above-rbi-target-poll-126120900305_1.html"
+          }
+        ]
+      },
+      {
+        "title": "SAIL stake sale",
+        "text": "The government plans to sell up to 7% of SAIL through an offer for sale at a floor price of ₹148 a share, which Business Standard says could raise about ₹4,279 crore; Upstox News describes a 3.5% offer with a further 3.5% if oversubscribed. Government stake sales add share supply and count toward disinvestment receipts.",
+        "source": {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/govt-plans-to-offload-up-to-7-stake-in-sail-via-ofs-eyes-4-279-crore-126120901324_1.html"
+        },
+        "also": [
+          {
+            "name": "Upstox News",
+            "url": "https://upstox.com/news/market-news/stocks/sail-ofs-govt-to-sell-up-to-7-stake-at-148-per-share-check-retail-and-employee-quota/article-204768/"
+          }
+        ]
+      }
+    ],
+    "global_cues": [
+      {
+        "title": "US stocks flat after the hike",
+        "text": "US stocks ended a choppy session nearly flat after the Fed's decision: the S&P 500 rose 0.01%, the Dow slipped 0.01% and the Nasdaq rose 0.16% (AP; Xinhua). US moves reach India through overnight risk appetite and foreign fund flows.",
+        "source": {
+          "name": "AP via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
+        },
+        "also": [
+          {
+            "name": "Xinhua",
+            "url": "https://english.news.cn/northamerica/20261210/94cc23840b5c4d21b2bbb9d92e6a2346/c.html"
+          }
+        ]
+      },
+      {
+        "title": "Treasury yields and the dollar eased",
+        "text": "The US 10-year Treasury yield fell about 7 basis points to around 4.94% (Xinhua) and the dollar index ended about 0.14% lower near 104.61 (Babypips). Lower US yields and a softer dollar reach India through the rupee and the relative appeal of Indian assets.",
+        "source": {
+          "name": "Xinhua",
+          "url": "https://english.news.cn/northamerica/20261210/94cc23840b5c4d21b2bbb9d92e6a2346/c.html"
+        },
+        "also": [
+          {
+            "name": "Babypips",
+            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09"
+          }
+        ]
+      },
+      {
+        "title": "Asia opened higher",
+        "text": "Early on Thursday the Nikkei rose about 1.8%, the Kospi as much as 3.5% and MSCI's broadest index of Asia-Pacific shares outside Japan about 1%, while S&P 500 futures edged lower (Reuters). Regional moves reach India through shared foreign fund allocations.",
+        "source": {
+          "name": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5077961"
+        },
+        "also": [
+          {
+            "name": "Reuters via Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-markets-stage-relief-rally-012629538.html"
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "when": "Thu 10 Dec, 7:00 PM IST",
+        "title": "US consumer inflation for November",
+        "text": "Released at 8:30 AM US Eastern time (BLS). A FactSet median of 11 estimates sees headline inflation at 3.7% year on year and core at 2.9% (FactSet).",
+        "source": {
+          "name": "FactSet",
+          "url": "https://insight.factset.com/consumer-price-index-cpi-for-november-2026-is-projected-to-rise-3.7-year-over-year"
+        },
+        "also": [
+          {
+            "name": "BLS release schedule",
+            "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+          }
+        ]
+      },
+      {
+        "when": "Mon 14 Dec",
+        "title": "India's November inflation",
+        "text": "A Reuters poll of 36 economists sees retail inflation at 6.30%, up from 6.09% in October, and wholesale inflation at 11.95% (Business Standard). The wholesale release date is on the Office of the Economic Adviser's calendar.",
+        "source": {
+          "name": "Business Standard (Reuters poll)",
+          "url": "https://www.business-standard.com/economy/news/india-s-retail-inflation-likely-rose-to-6-3-in-nov-above-rbi-target-poll-126120900305_1.html"
+        },
+        "also": [
+          {
+            "name": "Office of the Economic Adviser",
+            "url": "https://eaindustry.nic.in/uploaded_files/wpi/Advance_Release_Calander_WPI_OPPI_IPPI.pdf"
+          }
+        ]
+      },
+      {
+        "when": "Thu 17 and Fri 18 Dec",
+        "title": "Bank of England, ECB and Bank of Japan",
+        "text": "The Bank of England and the European Central Bank announce decisions on 17 Dec and the Bank of Japan on 18 Dec (FXNX).",
+        "source": {
+          "name": "FXNX",
+          "url": "https://fxnx.com/en/blog/december-2026-central-bank-fortnight-fomc-ecb-boe-boj-snb-2"
+        }
+      }
+    ]
+  },
+  "global": {
+    "headline": "US stocks ended nearly flat after the Fed raised rates by a quarter point; Europe rose and Asia fell on Wednesday",
+    "items": [
+      {
+        "region": "US",
+        "name": "Dow Jones",
+        "close": 50735.17,
+        "change_pct": -0.01,
+        "as_of": "Close, 9 Dec",
+        "source": {
+          "name": "AP via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
+        }
+      },
+      {
+        "region": "US",
+        "name": "S&P 500",
+        "close": 7258.07,
+        "change_pct": 0.01,
+        "as_of": "Close, 9 Dec",
+        "source": {
+          "name": "AP via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
+        }
+      },
+      {
+        "region": "US",
+        "name": "Nasdaq Composite",
+        "close": 24063.38,
+        "change_pct": 0.16,
+        "as_of": "Close, 9 Dec",
+        "source": {
+          "name": "AP via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
+        }
+      }
+    ],
+    "note": "US closes are for Wednesday 9 Dec. In Europe on Wednesday the DAX rose 0.84% to 25,975.26, the CAC 40 0.79% to 8,375.78 and the FTSE 100 0.24% (dpa-AFX; AFP; Zonebourse); in Asia the Kospi fell 1.27%, the Nikkei 225 1.13%, the Hang Seng 0.49% and the Shanghai Composite 0.12% (Yonhap; Trading Economics; Longbridge).",
+    "note_sources": [
+      {
+        "name": "dpa-AFX via ARIVA.DE",
+        "url": "https://www.ariva.de/news/wdh-roundup-aktien-frankfurt-schluss-dax-vor-12236263"
+      },
+      {
+        "name": "AFP via Boursorama",
+        "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-la-fed-2a219add4a0e8f31fe49d098bf723355"
+      },
+      {
+        "name": "Zonebourse (AWP/AFP)",
+        "url": "https://www.zonebourse.com/actualite-bourse/les-bourses-europeennes-terminent-dans-le-vert-ce7850dbdb8cf02c"
+      },
+      {
+        "name": "Yonhap via K-VIBE",
+        "url": "https://korean-vibe.com/article/179564761570183"
+      },
+      {
+        "name": "Trading Economics",
+        "url": "https://tradingeconomics.com/japan/stock-market"
+      },
+      {
+        "name": "Longbridge",
+        "url": "https://longbridge.com/en/news/308179467"
+      },
+      {
+        "name": "Trading Economics",
+        "url": "https://tradingeconomics.com/china/stock-market"
+      }
+    ],
+    "us": [
+      {
+        "title": "The session",
+        "text": "On Wednesday the Dow slipped 0.01% to 50,735.17, the S&P 500 rose 0.01% to 7,258.07 and the Nasdaq Composite 0.16% to 24,063.38, after the Fed raised its rate by a quarter point to 4.00% to 4.25% (AP; Xinhua).",
+        "source": {
+          "name": "AP via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
+        },
+        "also": [
+          {
+            "name": "Xinhua",
+            "url": "https://english.news.cn/northamerica/20261210/94cc23840b5c4d21b2bbb9d92e6a2346/c.html"
+          }
+        ]
+      },
+      {
+        "title": "Companies",
+        "text": "Micron rose about 11% after a limit on share buybacks expired, Chewy about 28% on its results and Petco fell about 24% after cutting its outlook (Xinhua). After hours, Broadcom rose 3.8% on its revenue forecast and Nvidia 2.7% after filing its delayed quarterly report (Reuters).",
+        "source": {
+          "name": "Xinhua",
+          "url": "https://english.news.cn/northamerica/20261210/94cc23840b5c4d21b2bbb9d92e6a2346/c.html"
+        },
+        "also": [
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5077961"
+          }
+        ]
+      }
+    ],
+    "extras": [
+      {
+        "label": "US 10-year yield",
+        "value": 4.94,
+        "format": "pct_level",
+        "change_bp": -7,
+        "detail": "About 4.94% on Wed 9 Dec, down about 7 basis points despite the rate rise (Xinhua)",
+        "as_of": "9 Dec",
+        "source": {
+          "name": "Xinhua",
+          "url": "https://english.news.cn/northamerica/20261210/94cc23840b5c4d21b2bbb9d92e6a2346/c.html"
+        }
+      },
+      {
+        "label": "Dollar index",
+        "value": 104.61,
+        "format": "level",
+        "change_pct": -0.14,
+        "detail": "Near 104.61 on Wed 9 Dec, about 0.14% lower after giving up its gain on the statement (Babypips)",
+        "as_of": "9 Dec",
+        "source": {
+          "name": "Babypips",
+          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09"
+        }
+      }
+    ],
+    "events": [
+      {
+        "title": "The Fed points to more rises in 2027",
+        "text": "The Fed voted 12 to 0 for a 25 basis point rise to 4.00% to 4.25%; in its projections nine officials see two rises in 2027 and eight see three (Fox Business). CME FedWatch put the chance of a January rise at 71% (Reuters via The Nation). A narrower gap between US and Indian yields can weigh on foreign flows and the rupee.",
+        "source": {
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/economy/fed-officials-signal-least-two-more-rate-hikes-2027-curb-inflation"
+        },
+        "also": [
+          {
+            "name": "The Nation (Thailand)",
+            "url": "https://www.nationthailand.com/business/trading-investment/40074466"
+          },
+          {
+            "name": "Reuters via Yahoo Finance",
+            "url": "https://finance.yahoo.com/economy/policy/articles/trading-day-fed-fires-engines-220856171.html"
+          }
+        ]
+      },
+      {
+        "title": "Shipping near Hormuz",
+        "text": "Attacks on tankers near the Strait of Hormuz limited the fall in oil even as US stockpiles grew (The Nation; Reuters). Crude reaches India through import costs, the rupee and inflation.",
+        "source": {
+          "name": "The Nation (Thailand)",
+          "url": "https://www.nationthailand.com/news/world/40074465"
+        },
+        "also": [
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5077961"
+          }
+        ]
+      }
+    ]
+  },
+  "metals": {
+    "headline": "IBJA's Wednesday morning rate put gold at ₹1,28,075 per 10 g; spot gold rose 2.1% after the Fed decision",
+    "ibja": {
+      "date": "9 Dec 2026",
+      "session": "AM",
+      "gold_999_10g": 128075.0,
+      "gold_prev": 128966.0,
+      "silver_999_kg": 154734.0,
+      "silver_prev": 157250.0,
+      "prev_date": "8 Dec 2026 PM",
+      "source": {
+        "name": "IBJA",
+        "url": "https://ibjarates.com/index.aspx"
+      },
+      "also": [
+        {
+          "name": "Patna Press (citing IBJA)",
+          "url": "https://patnapress.com/gold-silver-price-today-december-9-2026-patna-24-carat-gold-rate/"
+        }
+      ]
+    },
+    "international": [
+      {
+        "label": "Spot gold, 9 Dec",
+        "value": 3834.65,
+        "format": "usd_oz",
+        "change_pct": 2.1,
+        "detail": "In New York afternoon trade on Wed 9 Dec, a three-week high (The Nation); Babypips reported about $3,843",
+        "as_of": "9 Dec",
+        "source": {
+          "name": "The Nation (Thailand)",
+          "url": "https://www.nationthailand.com/business/trading-investment/40074466"
+        },
+        "also": [
+          {
+            "name": "Babypips",
+            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09"
+          }
+        ]
+      },
+      {
+        "label": "Spot silver, 9 Dec",
+        "value": 47.0,
+        "format": "usd_oz2",
+        "change_pct": 4.3,
+        "detail": "In New York afternoon trade on Wed 9 Dec (The Nation)",
+        "as_of": "9 Dec",
+        "source": {
+          "name": "The Nation (Thailand)",
+          "url": "https://www.nationthailand.com/business/trading-investment/40074466"
+        }
+      }
+    ],
+    "commentary": [
+      {
+        "text": "IBJA's Wednesday morning rates put gold 999 at ₹1,28,075 per 10 g and silver 999 at ₹1,54,734 per kg, ₹891 and ₹2,516 below Tuesday afternoon's ₹1,28,966 and ₹1,57,250 (IBJA; Patna Press). IBJA's rates exclude GST and making charges.",
+        "source": {
+          "name": "IBJA",
+          "url": "https://ibjarates.com/index.aspx"
+        },
+        "also": [
+          {
+            "name": "Patna Press (citing IBJA)",
+            "url": "https://patnapress.com/gold-silver-price-today-december-9-2026-patna-24-carat-gold-rate/"
+          }
+        ]
+      },
+      {
+        "text": "The Nation reported that gold reversed an early fall of about 1% after the Fed's quarter-point rise, as Chair Kevin Warsh's comments on further rises were read as less aggressive, and that a fall in US Treasury yields lowered the cost of holding bullion.",
+        "source": {
+          "name": "The Nation (Thailand)",
+          "url": "https://www.nationthailand.com/business/trading-investment/40074466"
+        }
+      },
+      {
+        "text": "Fawad Razaqzada of Forex.com said year-end seasonal patterns could leave gold ending the year firmer, according to The Nation, which also noted that the People's Bank of China has added to its reserves for 25 months in a row.",
+        "source": {
+          "name": "The Nation (Thailand)",
+          "url": "https://www.nationthailand.com/business/trading-investment/40074466"
+        }
+      }
+    ]
+  },
+  "results": [],
+  "big_movers": [],
+  "corporate_actions": {
+    "window": "Thu 10 Dec to Fri 11 Dec",
+    "headline": "Record dates include S P Apparels' split today and Patanjali Foods' dividend on Friday",
+    "note": "Reported dates only; not a recommendation.",
+    "items": [
+      {
+        "company": "S P Apparels",
+        "action": "Stock split: one ₹10 share into five ₹2 shares",
+        "date": "Thu 10 Dec",
+        "details": "Record date",
+        "source": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-jojo-ckk-retail-patanjali-foods/"
+        }
+      },
+      {
+        "company": "Patanjali Foods",
+        "action": "Second interim dividend of ₹1.25 a share (face value ₹2)",
+        "date": "Fri 11 Dec",
+        "details": "Record date; payment on or before 25 Dec",
+        "source": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/stocks/patanjali-foods-declares-interim-dividend-per-share-fixes-december-11-as-record-date"
+        },
+        "also": [
+          {
+            "name": "Kotak Neo",
+            "url": "https://www.kotakneo.com/news/market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-jojo-ckk-retail-patanjali-foods/"
+          }
+        ]
+      },
+      {
+        "company": "Hindware Home Innovation",
+        "action": "Demerger and amalgamation: one ₹2 share each of HHIL Limited and Hindware Limited for each ₹2 share held",
+        "date": "Fri 11 Dec",
+        "details": "Record date",
+        "source": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-jojo-ckk-retail-patanjali-foods/"
+        }
+      },
+      {
+        "company": "JOJO",
+        "action": "Stock split: one ₹5 share into five ₹1 shares",
+        "date": "Fri 11 Dec",
+        "details": "Record date",
+        "source": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-jojo-ckk-retail-patanjali-foods/"
+        }
+      }
+    ]
+  },
+  "stories": [
+    {
+      "topic": "Markets",
+      "relevance": "On the radar",
+      "headline": "Blackstone reported to sell about 9% of Mphasis in a block deal today",
+      "what": "Blackstone is expected to sell about 1.74 crore Mphasis shares, about 9% of the company, at a floor price of ₹2,390 in a block deal on 10 Dec, according to NDTV Profit as cited by Upstox News. On Wednesday about ₹2,000 crore of One 97 Communications (Paytm) shares changed hands at ₹1,709.15 each (Upstox News).",
+      "why": "Large block sales move shares between holders and can swell a single day's institutional flow figures.",
+      "source": {
+        "name": "Upstox News (citing NDTV Profit)",
+        "url": "https://upstox.com/news/market-news/stocks/mphasi-s-shares-likely-to-change-hands-in-block-deal-on-dec-10-paytm-sees-trade-worth-2-000-crore-on-wednesday/article-204764/"
+      },
+      "also": [
+        {
+          "name": "TheReader.AI (summary of Economic Times)",
+          "url": "https://thereader.ai/news/business/stocks-in-news-coal-india-ntpc-green-energy-power-grid-mphasis-sail-and-jsw-infrastructure-6b19f7445f7d57f352b38f03"
+        }
+      ]
+    },
+    {
+      "topic": "Economy",
+      "relevance": "Market-wide",
+      "headline": "Economists expect retail inflation of 6.30% for November",
+      "what": "The median of 36 economists polled by Reuters from 3 to 9 Dec puts November's retail inflation at 6.30%, up from 6.09% in October, with core inflation steady at 4.50%; the data is due on 14 Dec (Business Standard).",
+      "why": "Inflation readings shape expectations for RBI policy, which feed bond yields and loan and deposit rates.",
+      "source": {
+        "name": "Business Standard (Reuters poll)",
+        "url": "https://www.business-standard.com/economy/news/india-s-retail-inflation-likely-rose-to-6-3-in-nov-above-rbi-target-poll-126120900305_1.html"
+      }
+    }
+  ],
+  "ipos": {
+    "headline": "Encube Ethicals lists today, Milestone Gears closes and InCred Holdings remains open",
+    "items": [
+      {
+        "company": "Encube Ethicals",
+        "status": "Closed",
+        "facts": [
+          "Listing expected on BSE and NSE on 10 Dec",
+          "Subscribed 85.96 times overall at the close of bidding on 7 Dec, subject to reconciliation (Angel One)",
+          "Price band ₹625 to ₹657 a share; ₹2,830.79 crore, all offer for sale"
+        ],
+        "source": {
+          "name": "Angel One",
+          "url": "https://angelone.in/news/ipos/encube-ethicals-limited-ipo-allotment-status"
+        },
+        "also": {
+          "name": "JM Financial",
+          "url": "https://www.jmfinancialservices.in/market-news-and-insights/1753202"
+        }
+      },
+      {
+        "company": "Milestone Gears",
+        "status": "Open",
+        "facts": [
+          "Open 8 to 10 Dec; listing expected 15 Dec",
+          "Subscribed 0.19 times overall during the afternoon of 9 Dec (Kotak Neo)",
+          "Price band ₹211 to ₹222 a share; ₹975 crore (fresh issue ₹800 crore, offer for sale ₹175 crore)"
+        ],
+        "source": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/ipo/milestone-gears-ltd-ipo/"
+        }
+      },
+      {
+        "company": "InCred Holdings",
+        "status": "Open",
+        "facts": [
+          "Open 9 to 11 Dec; listing expected 16 Dec",
+          "Price band ₹123 to ₹130 a share; about ₹1,494 crore (fresh issue ₹750 crore and an offer for sale)"
+        ],
+        "source": {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/ipo-corner/story/incred-holdings-ipo-price-band-announced-check-issue-opening-date-571262-2026-12-04"
+        }
+      },
+      {
+        "company": "Integris Medtech",
+        "status": "Closed",
+        "facts": [
+          "Closed 8 Dec; listing expected 11 Dec",
+          "Subscribed 1.97 times overall at the close of 8 Dec, subject to reconciliation (Angel One)",
+          "Price band ₹450 to ₹473 a share; ₹1,112.60 crore"
+        ],
+        "source": {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/ipos/integris-medtech-limited-ipo-allotment-status"
+        }
+      },
+      {
+        "company": "TMC Transformers (India)",
+        "status": "Closed",
+        "facts": [
+          "Closed 8 Dec; listing expected 11 Dec",
+          "Subscribed 3.29 times overall on the final day (Kotak Neo)",
+          "Price band ₹611 to ₹642 a share; ₹550 crore, all fresh issue"
+        ],
+        "source": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/ipo/tmc-transformers-india-ipo/"
+        }
+      },
+      {
+        "company": "Travelstack Tech",
+        "status": "Closed",
+        "facts": [
+          "Closed 8 Dec; listing expected 11 Dec",
+          "Subscribed 0.93 times overall on the final day (Kotak Neo)",
+          "Price band ₹166 to ₹175 a share; ₹662.65 crore"
+        ],
+        "source": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/ipo/travelstack-tech-ltd-ipo/"
+        }
+      },
+      {
+        "company": "Gujarat Victory Forgings",
+        "status": "Closed",
+        "facts": [
+          "Closed 9 Dec; allotment 10 Dec; listing expected 14 Dec",
+          "Price band ₹142 to ₹152 a share; ₹281.20 crore (fresh issue ₹98.80 crore, offer for sale ₹182.40 crore)"
+        ],
+        "source": {
+          "name": "JM Financial",
+          "url": "https://www.jmfinancialservices.in/market-news-and-insights/1753588"
+        },
+        "also": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/ipo/gujarat-victory-forgings-ipo/"
+        }
+      }
+    ],
+    "note": "Facts only. Kubeerra does not give views on IPO applications."
+  },
+  "mf": {
+    "headline": "In October, equity funds took in a net ₹32,994 crore, a 68th straight month of net inflows, and SIP contributions were ₹32,160 crore (AMFI)",
+    "period": "October 2026 (November's are not yet published)",
+    "stats": [
+      {
+        "label": "Total net inflows",
+        "value": 1.74,
+        "format": "lakh_crore",
+        "flow": true,
+        "detail": "₹1,73,829 crore, after a net outflow of about ₹1.33 lakh crore in September (AMFI; Kotak Neo)",
+        "source": {
+          "name": "AMFI Monthly Note, October 2026",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_October2026_cd03bc1103.pdf"
+        },
+        "also": [
+          {
+            "name": "Kotak Neo",
+            "url": "https://www.kotakneo.com/news/mutual-funds/equity-mutual-fund-inflows-fall-14-percent-october-2026-sip-contributions/"
+          }
+        ]
+      },
+      {
+        "label": "Equity fund net inflows",
+        "value": 32994,
+        "format": "crore",
+        "flow": true,
+        "change_pct": -13.87,
+        "detail": "Down from ₹38,307 crore in September; a 68th straight month of net inflows (AMFI)",
+        "source": {
+          "name": "AMFI Monthly Note, October 2026",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_October2026_cd03bc1103.pdf"
+        },
+        "also": [
+          {
+            "name": "Angel One",
+            "url": "https://www.angelone.in/news/mutual-funds/amfi-october-2026-data-net-equity-inflows-decline-13-87-to-32-993-64-crore"
+          }
+        ]
+      },
+      {
+        "label": "SIP contributions",
+        "value": 32160,
+        "format": "crore",
+        "detail": "Against ₹32,490 crore in September; about 10 crore SIP accounts contributed (AMFI)",
+        "source": {
+          "name": "AMFI Monthly Note, October 2026",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_October2026_cd03bc1103.pdf"
+        },
+        "also": [
+          {
+            "name": "Kotak Neo",
+            "url": "https://www.kotakneo.com/news/mutual-funds/equity-mutual-fund-inflows-fall-14-percent-october-2026-sip-contributions/"
+          }
+        ]
+      },
+      {
+        "label": "Industry assets",
+        "value": 83.39,
+        "format": "lakh_crore",
+        "change_pct": 0.9,
+        "detail": "End-October net assets of ₹83,38,858 crore, up 0.9% from September (AMFI)",
+        "source": {
+          "name": "AMFI Monthly Note, October 2026",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_October2026_cd03bc1103.pdf"
+        },
+        "also": [
+          {
+            "name": "EquityBulls",
+            "url": "https://www.equitybulls.com/news/379006/highlights-amfi-mutual-fund-industry-monthly-data-october-2026"
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Among equity categories in October, large and mid cap funds took a net ₹8,484 crore, small cap ₹6,408 crore, flexi cap ₹4,980 crore and mid cap ₹4,893 crore; ELSS had a net outflow of ₹578 crore (Cafemutual; AMFI).",
+        "source": {
+          "name": "Cafemutual",
+          "url": "https://cafemutual.com/news/industry/39287-amfi-monthly-mutual-fund-industry-bounce-back-with-rs-17-lakh-crore-inflows-in-october"
+        }
+      },
+      {
+        "text": "Hybrid funds took a net ₹3,514 crore after a small outflow in September, led by arbitrage funds (₹3,929 crore) and multi asset allocation funds (₹1,515 crore); balanced advantage and equity savings funds had net outflows (Cafemutual).",
+        "source": {
+          "name": "Cafemutual",
+          "url": "https://cafemutual.com/news/industry/39287-amfi-monthly-mutual-fund-industry-bounce-back-with-rs-17-lakh-crore-inflows-in-october"
+        }
+      },
+      {
+        "text": "Passive funds took a net ₹23,384 crore, including ₹3,474 crore into gold ETFs and ₹3,092 crore into silver ETFs; folios rose by 15.80 lakh to 28.78 crore (AMFI).",
+        "source": {
+          "name": "AMFI Monthly Note, October 2026",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_October2026_cd03bc1103.pdf"
+        }
+      }
+    ],
+    "nfos": [],
+    "nfo_summary": {
+      "text": "About ten new fund offers remain open and are not named here, because no fund house document giving their riskometer levels could be opened for this issue; they include contra, balanced advantage, index, life cycle, ETF and fund of funds schemes (Cafemutual). Each scheme's category, riskometer level and terms are in its scheme information document. This list is reported for information only and is not a recommendation.",
+      "source": {
+        "name": "Cafemutual",
+        "url": "https://cafemutual.com/news/nfo/38428-nfos-open-on-december-7"
+      }
+    },
+    "regulatory": [
+      {
+        "body": "SEBI",
+        "date": "From 1 Apr 2027",
+        "text": "Under a SEBI circular of 5 Nov, each mutual fund scheme may net its purchase and sale money obligations in the cash market from 1 April 2027; securities still settle gross, and there is no netting across schemes (SEBI).",
+        "source": {
+          "name": "SEBI circular",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1793874209372.pdf"
+        }
+      }
+    ],
+    "link": {
+      "name": "scheme information document",
+      "url": "https://www.kubeerra.com/kim-sid-sai"
+    },
+    "category_explainer": {
+      "category": "Mid Cap Fund",
+      "text": "Under SEBI's scheme categories, a mid cap fund is an open-ended equity scheme that keeps at least 65% of its assets in shares and equity-related instruments of mid cap companies (AMFI). Mid cap shares can rise and fall more sharply than those of the largest companies; each scheme's riskometer level is in its fund house's documents.",
+      "source": {
+        "name": "AMFI, SEBI categorisation of mutual fund schemes",
+        "url": "https://amfiindia.com/investor-corner/knowledge-center/SEBI-categorization-of-mutual-fund-schemes.html"
+      },
+      "also": [
+        {
+          "name": "SEBI circular of 26 Feb 2026",
+          "url": "https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html"
+        }
+      ]
+    }
+  },
+  "learn": {
+    "id": "L-027",
+    "title": "Why a fund category's assets can fall in a month when money flows in",
+    "paragraphs": [
+      "A fund's assets under management change for two reasons: money coming in or going out (net flows), and the change in the market value of what the fund already holds (mark-to-market gains or losses).",
+      "In October, equity funds took in a net ₹32,994 crore, yet their combined assets fell 1.1% to ₹37,14,550 crore, which AMFI put down to mark-to-market losses. Net flows show what investors did; the change in assets also reflects what the market did. The factsheet of each scheme shows its assets and holdings."
+    ],
+    "illustration": null,
+    "link": {
+      "name": "Kubeerra guide: How to read a mutual fund factsheet",
+      "url": "https://www.kubeerra.com/blogs/how-to-read-a-mutual-fund-factsheet"
+    },
+    "sources": [
+      {
+        "name": "AMFI Monthly Note, October 2026",
+        "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_October2026_cd03bc1103.pdf"
+      }
+    ]
+  },
+  "day_ahead_title": "Coming up: Thursday 10 Dec to Friday 18 Dec",
+  "day_ahead": [
+    {
+      "time": "Thu 10 Dec",
+      "event": "Encube Ethicals expected to list; Milestone Gears IPO closes; Gujarat Victory Forgings allotment; S P Apparels split record date. 7:00 PM IST: US consumer inflation for November.",
+      "source": {
+        "name": "Angel One",
+        "url": "https://angelone.in/news/ipos/encube-ethicals-limited-ipo-allotment-status"
+      },
+      "also": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/ipo/milestone-gears-ltd-ipo/"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/ipo/gujarat-victory-forgings-ipo/"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-jojo-ckk-retail-patanjali-foods/"
+        }
+      ]
+    },
+    {
+      "time": "Fri 11 Dec",
+      "event": "Integris Medtech, TMC Transformers and Travelstack Tech expected to list; InCred Holdings IPO closes; record dates for Patanjali Foods' dividend, the JOJO split and the Hindware Home Innovation demerger.",
+      "source": {
+        "name": "Angel One",
+        "url": "https://www.angelone.in/news/ipos/integris-medtech-limited-ipo-allotment-status"
+      },
+      "also": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/ipo/tmc-transformers-india-ipo/"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/ipo/travelstack-tech-ltd-ipo/"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-jojo-ckk-retail-patanjali-foods/"
+        }
+      ]
+    },
+    {
+      "time": "Mon 14 Dec",
+      "event": "India's retail and wholesale inflation for November; Gujarat Victory Forgings expected to list.",
+      "source": {
+        "name": "Business Standard (Reuters poll)",
+        "url": "https://www.business-standard.com/economy/news/india-s-retail-inflation-likely-rose-to-6-3-in-nov-above-rbi-target-poll-126120900305_1.html"
+      },
+      "also": [
+        {
+          "name": "Office of the Economic Adviser",
+          "url": "https://eaindustry.nic.in/uploaded_files/wpi/Advance_Release_Calander_WPI_OPPI_IPPI.pdf"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/ipo/gujarat-victory-forgings-ipo/"
+        }
+      ]
+    },
+    {
+      "time": "Tue 15 Dec",
+      "event": "Milestone Gears expected to list. 7:00 PM IST: US producer prices for November.",
+      "source": {
+        "name": "BLS release schedule",
+        "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+      },
+      "also": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/ipo/milestone-gears-ltd-ipo/"
+        }
+      ]
+    },
+    {
+      "time": "Wed 16 Dec",
+      "event": "InCred Holdings expected to list.",
+      "source": {
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/markets/ipo-corner/story/incred-holdings-ipo-price-band-announced-check-issue-opening-date-571262-2026-12-04"
+      }
+    },
+    {
+      "time": "Thu 17 and Fri 18 Dec",
+      "event": "Bank of England and ECB decisions on 17 Dec; Bank of Japan on 18 Dec.",
+      "source": {
+        "name": "FXNX",
+        "url": "https://fxnx.com/en/blog/december-2026-central-bank-fortnight-fomc-ecb-boe-boj-snb-2"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "DSIJ",
+      "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-9-sensex-nifty-50-close-flat-nifty-smallcap-100-outshines-eternal-hcl-tech-lead-gains/article-204750/"
+    },
+    {
+      "name": "Money9live",
+      "url": "https://www.money9live.com/share-market/closing-bell-sensex-nifty-december-9-2026-now-today-top-losers-and-gainers-article-117647.html"
+    },
+    {
+      "name": "ETV Bharat",
+      "url": "https://www.etvbharat.com/hi/business/stock-market-closing-9-december-2026-bse-nse-sensex-nifty-today-top-gainers-losers-hin26120904129"
+    },
+    {
+      "name": "Tapetide (exchange provisional data)",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
+    },
+    {
+      "name": "Kotak Neo FII/DII data",
+      "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+    },
+    {
+      "name": "Reuters via Business Recorder",
+      "url": "https://www.brecorder.com/news/40452806/indian-rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision"
+    },
+    {
+      "name": "PTI via Daily Excelsior",
+      "url": "https://www.dailyexcelsior.com/rupee-rises-10-paise-to-close-at-92-54-against-us-dollar/"
+    },
+    {
+      "name": "Trading Economics",
+      "url": "https://tradingeconomics.com/india/government-bond-yield"
+    },
+    {
+      "name": "Reuters via Business Recorder",
+      "url": "https://www.brecorder.com/news/40452793/india-bonds-seen-rangebound-ahead-of-fed-decision"
+    },
+    {
+      "name": "The Nation (Thailand)",
+      "url": "https://www.nationthailand.com/news/world/40074465"
+    },
+    {
+      "name": "Reuters via Investing.com",
+      "url": "https://www.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5077961"
+    },
+    {
+      "name": "Moneylife",
+      "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"
+    },
+    {
+      "name": "Business Standard (Reuters poll)",
+      "url": "https://www.business-standard.com/economy/news/india-s-retail-inflation-likely-rose-to-6-3-in-nov-above-rbi-target-poll-126120900305_1.html"
+    },
+    {
+      "name": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/govt-plans-to-offload-up-to-7-stake-in-sail-via-ofs-eyes-4-279-crore-126120901324_1.html"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/stocks/sail-ofs-govt-to-sell-up-to-7-stake-at-148-per-share-check-retail-and-employee-quota/article-204768/"
+    },
+    {
+      "name": "AP via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
+    },
+    {
+      "name": "Xinhua",
+      "url": "https://english.news.cn/northamerica/20261210/94cc23840b5c4d21b2bbb9d92e6a2346/c.html"
+    },
+    {
+      "name": "Babypips",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09"
+    },
+    {
+      "name": "Reuters via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-markets-stage-relief-rally-012629538.html"
+    },
+    {
+      "name": "FactSet",
+      "url": "https://insight.factset.com/consumer-price-index-cpi-for-november-2026-is-projected-to-rise-3.7-year-over-year"
+    },
+    {
+      "name": "BLS release schedule",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "name": "Office of the Economic Adviser",
+      "url": "https://eaindustry.nic.in/uploaded_files/wpi/Advance_Release_Calander_WPI_OPPI_IPPI.pdf"
+    },
+    {
+      "name": "FXNX",
+      "url": "https://fxnx.com/en/blog/december-2026-central-bank-fortnight-fomc-ecb-boe-boj-snb-2"
+    },
+    {
+      "name": "dpa-AFX via ARIVA.DE",
+      "url": "https://www.ariva.de/news/wdh-roundup-aktien-frankfurt-schluss-dax-vor-12236263"
+    },
+    {
+      "name": "AFP via Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-la-fed-2a219add4a0e8f31fe49d098bf723355"
+    },
+    {
+      "name": "Zonebourse (AWP/AFP)",
+      "url": "https://www.zonebourse.com/actualite-bourse/les-bourses-europeennes-terminent-dans-le-vert-ce7850dbdb8cf02c"
+    },
+    {
+      "name": "Yonhap via K-VIBE",
+      "url": "https://korean-vibe.com/article/179564761570183"
+    },
+    {
+      "name": "Trading Economics",
+      "url": "https://tradingeconomics.com/japan/stock-market"
+    },
+    {
+      "name": "Longbridge",
+      "url": "https://longbridge.com/en/news/308179467"
+    },
+    {
+      "name": "Trading Economics",
+      "url": "https://tradingeconomics.com/china/stock-market"
+    },
+    {
+      "name": "Fox Business",
+      "url": "https://www.foxbusiness.com/economy/fed-officials-signal-least-two-more-rate-hikes-2027-curb-inflation"
+    },
+    {
+      "name": "The Nation (Thailand)",
+      "url": "https://www.nationthailand.com/business/trading-investment/40074466"
+    },
+    {
+      "name": "Reuters via Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trading-day-fed-fires-engines-220856171.html"
+    },
+    {
+      "name": "IBJA",
+      "url": "https://ibjarates.com/index.aspx"
+    },
+    {
+      "name": "Patna Press (citing IBJA)",
+      "url": "https://patnapress.com/gold-silver-price-today-december-9-2026-patna-24-carat-gold-rate/"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-jojo-ckk-retail-patanjali-foods/"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/stocks/patanjali-foods-declares-interim-dividend-per-share-fixes-december-11-as-record-date"
+    },
+    {
+      "name": "Upstox News (citing NDTV Profit)",
+      "url": "https://upstox.com/news/market-news/stocks/mphasi-s-shares-likely-to-change-hands-in-block-deal-on-dec-10-paytm-sees-trade-worth-2-000-crore-on-wednesday/article-204764/"
+    },
+    {
+      "name": "TheReader.AI (summary of Economic Times)",
+      "url": "https://thereader.ai/news/business/stocks-in-news-coal-india-ntpc-green-energy-power-grid-mphasis-sail-and-jsw-infrastructure-6b19f7445f7d57f352b38f03"
+    },
+    {
+      "name": "Angel One",
+      "url": "https://angelone.in/news/ipos/encube-ethicals-limited-ipo-allotment-status"
+    },
+    {
+      "name": "JM Financial",
+      "url": "https://www.jmfinancialservices.in/market-news-and-insights/1753202"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/ipo/milestone-gears-ltd-ipo/"
+    },
+    {
+      "name": "Business Today",
+      "url": "https://www.businesstoday.in/markets/ipo-corner/story/incred-holdings-ipo-price-band-announced-check-issue-opening-date-571262-2026-12-04"
+    },
+    {
+      "name": "Angel One",
+      "url": "https://www.angelone.in/news/ipos/integris-medtech-limited-ipo-allotment-status"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/ipo/tmc-transformers-india-ipo/"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/ipo/travelstack-tech-ltd-ipo/"
+    },
+    {
+      "name": "JM Financial",
+      "url": "https://www.jmfinancialservices.in/market-news-and-insights/1753588"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/ipo/gujarat-victory-forgings-ipo/"
+    },
+    {
+      "name": "AMFI Monthly Note, October 2026",
+      "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_October2026_cd03bc1103.pdf"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/mutual-funds/equity-mutual-fund-inflows-fall-14-percent-october-2026-sip-contributions/"
+    },
+    {
+      "name": "Angel One",
+      "url": "https://www.angelone.in/news/mutual-funds/amfi-october-2026-data-net-equity-inflows-decline-13-87-to-32-993-64-crore"
+    },
+    {
+      "name": "EquityBulls",
+      "url": "https://www.equitybulls.com/news/379006/highlights-amfi-mutual-fund-industry-monthly-data-october-2026"
+    },
+    {
+      "name": "Cafemutual",
+      "url": "https://cafemutual.com/news/industry/39287-amfi-monthly-mutual-fund-industry-bounce-back-with-rs-17-lakh-crore-inflows-in-october"
+    },
+    {
+      "name": "Cafemutual",
+      "url": "https://cafemutual.com/news/nfo/38428-nfos-open-on-december-7"
+    },
+    {
+      "name": "SEBI circular",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1793874209372.pdf"
+    },
+    {
+      "name": "AMFI, SEBI categorisation of mutual fund schemes",
+      "url": "https://amfiindia.com/investor-corner/knowledge-center/SEBI-categorization-of-mutual-fund-schemes.html"
+    },
+    {
+      "name": "SEBI circular of 26 Feb 2026",
+      "url": "https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html"
+    }
+  ],
+  "technicals": {
+    "headline": "The NIFTY 50 closed above its 20-day, 50-day and 200-day averages",
+    "as_of": "close, 9 Dec 2026",
+    "items": [
+      {
+        "index": "NIFTY 50",
+        "open": 25937.9,
+        "high": 26041.85,
+        "low": 25840.2,
+        "close": 25963.35,
+        "prev_close": 25935.35,
+        "change_pct": 0.11,
+        "sma20": 25623.09,
+        "sma50": 24110.58,
+        "sma200": 24003.51,
+        "sessions": 232,
+        "pe": null,
+        "source": {
+          "name": "Market-close report",
+          "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"
+        }
+      },
+      {
+        "index": "Nifty Bank",
+        "open": null,
+        "high": null,
+        "low": null,
+        "close": 64295.95,
+        "prev_close": 64155.65,
+        "change_pct": 0.22,
+        "sma20": 63132.41,
+        "sma50": 58525.88,
+        "sma200": 56960.7,
+        "sessions": 232,
+        "pe": null,
+        "source": {
+          "name": "Market-close report",
+          "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"
+        }
+      }
+    ],
+    "vix": null,
+    "trend": {
+      "index": "NIFTY 50",
+      "points": [
+        {
+          "date": "2026-11-08",
+          "close": 24986.4
+        },
+        {
+          "date": "2026-11-09",
+          "close": 25044.65
+        },
+        {
+          "date": "2026-11-11",
+          "close": 25255.05
+        },
+        {
+          "date": "2026-11-12",
+          "close": 25299.35
+        },
+        {
+          "date": "2026-11-13",
+          "close": 25144.3
+        },
+        {
+          "date": "2026-11-16",
+          "close": 25291.1
+        },
+        {
+          "date": "2026-11-17",
+          "close": 25387.4
+        },
+        {
+          "date": "2026-11-18",
+          "close": 25227.95
+        },
+        {
+          "date": "2026-11-19",
+          "close": 25514.3
+        },
+        {
+          "date": "2026-11-20",
+          "close": 25800.6
+        },
+        {
+          "date": "2026-11-23",
+          "close": 25349.65
+        },
+        {
+          "date": "2026-11-25",
+          "close": 25819.25
+        },
+        {
+          "date": "2026-11-26",
+          "close": 25884.5
+        },
+        {
+          "date": "2026-11-27",
+          "close": 25607.2
+        },
+        {
+          "date": "2026-11-30",
+          "close": 26150.55
+        },
+        {
+          "date": "2026-12-01",
+          "close": 25893.25
+        },
+        {
+          "date": "2026-12-02",
+          "close": 25670.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 25648.5
+        },
+        {
+          "date": "2026-12-04",
+          "close": 25698.9
+        },
+        {
+          "date": "2026-12-07",
+          "close": 25921.2
+        },
+        {
+          "date": "2026-12-08",
+          "close": 25935.35
+        },
+        {
+          "date": "2026-12-09",
+          "close": 25963.35
+        }
+      ],
+      "source": {
+        "name": "NSE daily index files",
+        "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"
+      }
+    },
+    "sources_label": "NSE daily index files; market-close reports for 9 Dec",
+    "note": "Levels from NSE's daily index files; the 9 Dec levels are from market-close reports until NSE publishes its file. Averages are simple averages of the last 20, 50 and 200 closes, calculated by Kubeerra. These describe where prices have been; they are not a forecast, a signal or a recommendation."
+  }
+}

@@ -49,3 +49,6 @@ date,session,gold_999_10g,silver_999_kg,source_url,note
 2026-12-07,AM,128585,158056,https://www.ibjarates.com/,"AM history table and 30-day PDF row 07-Dec-26, fetched 9 Dec 2026"
 2026-12-07,PM,128945,157533,https://www.ibjarates.com/,"PM history table and 30-day PDF row 07-Dec-26, fetched 9 Dec 2026"
 2026-12-08,AM,129053,157600,https://www.ibjarates.com/,"AM panel; gold matches 30-day PDF row 08-Dec-26; PM not yet published in the copy fetched 9 Dec 2026"
+2026-12-08,PM,128966,157250,https://ibjarates.com/index.aspx,"PM history table 08/12/2026 (second, unlabelled table), stored copy of 9 Dec 2026 12:53 UTC read 10 Dec 2026"
+2026-12-09,AM,128075,154734,https://ibjarates.com/index.aspx,"Current-rates table AM (undated; copy of 9 Dec 2026 12:53 UTC); gold and silver confirmed by Patna Press's reported change from 8 Dec PM"
+2026-12-09,PM,128701,155650,https://ibjarates.com/index.aspx,"Current-rates table PM (undated; copy of 9 Dec 2026 12:53 UTC, after the PM fixing), read 10 Dec 2026"
