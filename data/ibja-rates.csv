@@ -52,3 +52,5 @@ date,session,gold_999_10g,silver_999_kg,source_url,note
 2026-12-08,PM,128966,157250,https://ibjarates.com/index.aspx,"PM history table 08/12/2026 (second, unlabelled table), stored copy of 9 Dec 2026 12:53 UTC read 10 Dec 2026"
 2026-12-09,AM,128075,154734,https://ibjarates.com/index.aspx,"Current-rates table AM (undated; copy of 9 Dec 2026 12:53 UTC); gold and silver confirmed by Patna Press's reported change from 8 Dec PM"
 2026-12-09,PM,128701,155650,https://ibjarates.com/index.aspx,"Current-rates table PM (undated; copy of 9 Dec 2026 12:53 UTC, after the PM fixing), read 10 Dec 2026"
+2026-12-10,AM,129224,156600,https://ibjarates.com,"Current-rates table AM (copy of 10 Dec 2026 12:38 IST), read 11 Dec 2026; matches LetsInvest's IBJA page"
+2026-12-10,PM,129160,156600,https://letsinvest.in/gold/rates,"IBJA PM rates as quoted by LetsInvest, read 11 Dec 2026; ibjarates.com copy predates the PM fixing"

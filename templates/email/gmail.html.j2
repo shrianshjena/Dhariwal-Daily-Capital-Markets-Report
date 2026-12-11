@@ -101,7 +101,8 @@
 {% if sectors %}{{ tab() }}
 {% for s in sectors.top + sectors.bottom %}<tr><td style="font-size:13px;padding:3px 8px 3px 0">{{ s.name|replace("Nifty ", "") }}</td><td width="45%"><div style="height:10px;width:{{ ((s.change_pct|abs) / sectors.max * 100)|round(1) if sectors.max else 0 }}%;background-color:{{ UP if s.change_pct >= 0 else DN }}"></div></td><td align="right" style="font-size:13px;padding-left:8px">{{ chg(s.change_pct) }}</td></tr>
 {% endfor %}</table>{% endif %}
-{{ note("The four strongest and four weakest NSE sector indices on the day; the PDF has the full scoreboard.") }}
+{%- set NW = {1:"one",2:"two",3:"three",4:"four"} -%}
+{{ note(("The " ~ NW.get(sectors.top|length, sectors.top|length|string) ~ " strongest and " ~ NW.get(sectors.bottom|length, sectors.bottom|length|string) ~ " weakest NSE sector indices on the day; the PDF has the full scoreboard.") if sectors else "The PDF has the full sector scoreboard.") }}
 {{ src(SC|srcs) }}
 {{ cardclose() }}
 {%- set FL = issue.flows %}
