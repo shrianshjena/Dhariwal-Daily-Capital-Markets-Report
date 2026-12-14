@@ -1,0 +1,1709 @@
+{
+  "meta": {
+    "date": "2026-12-14",
+    "weekday": "Monday",
+    "edition": "Morning edition",
+    "issue_number": 27,
+    "label": "Client edition 027",
+    "audience": "client",
+    "india_as_of": "Close, Fri 11 Dec 2026",
+    "global_as_of": "Closes, Fri 11 Dec",
+    "preheader": "The NIFTY 50 rose 0.79% to 25,921.80 as banks and autos gained and Brent fell 6%; India's November inflation figure is due today.",
+    "subject": "Kubeerra Market Brief · Mon 14 Dec: NIFTY 50 at 25,921.80; Brent falls 6%"
+  },
+  "brief": [
+    "The NIFTY 50 rose 202.35 points (0.79%) to 25,921.80 and the Sensex 765.41 points (0.91%) to 84,605.19 on Friday, recovering from a lower start as banks and autos gained; more NSE shares fell than rose (NSE; Upstox News; Angel One).",
+    "Brent crude settled 6.0% lower at $84.77 a barrel, its lowest close since August, after a US House vote to curb the Iran war (The Nation; Kitco); the rupee rose 22 paise to 92.51 a dollar (PTI).",
+    "Foreign institutions were provisional net sellers of ₹444 crore in the cash market and domestic institutions net buyers of ₹1,272 crore on Friday (Kotak Neo; PTI).",
+    "On Friday the Nasdaq Composite rose 1.09% and the S&P 500 0.28%, while the Dow fell 0.31%; all three ended the week lower (LA NACION).",
+    "India's consumer price inflation for November is due today: economists polled by Reuters expect 6.30%, after 6.09% in October (Business Today)."
+  ],
+  "snapshot": {
+    "headline": "The NIFTY 50 rose 0.79% to 25,921.80 as banks and autos gained, while more shares fell than rose",
+    "as_of": "Close, Fri 11 Dec 2026",
+    "indices": [
+      {
+        "name": "NIFTY 50",
+        "close": 25921.8,
+        "change": 202.35,
+        "change_pct": 0.79,
+        "source": {
+          "name": "NSE daily index file",
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv"
+        }
+      },
+      {
+        "name": "BSE Sensex",
+        "close": 84605.19,
+        "change": 765.41,
+        "change_pct": 0.91,
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-11-tata-motors-pv-axis-bank-gain-3-indi-go-up-2-dr-reddy-s-fall-3/article-204922/"
+        }
+      },
+      {
+        "name": "Nifty Bank",
+        "close": 64552.9,
+        "change": 683.35,
+        "change_pct": 1.07,
+        "source": {
+          "name": "NSE daily index file",
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv"
+        }
+      },
+      {
+        "name": "NIFTY Midcap 100",
+        "close": 62360.75,
+        "change": 78.5,
+        "change_pct": 0.13,
+        "source": {
+          "name": "NSE daily index file",
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv"
+        }
+      },
+      {
+        "name": "NIFTY Smallcap 100",
+        "close": 19844.25,
+        "change": -79.45,
+        "change_pct": -0.4,
+        "source": {
+          "name": "NSE daily index file",
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv"
+        }
+      }
+    ],
+    "breadth": {
+      "advances": 1626,
+      "declines": 2003,
+      "unchanged": 117,
+      "source": {
+        "name": "Angel One",
+        "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-11-2026-tata-motors-pv-and-axis-bank-gain-while-dr-reddy-s-drops-over-3"
+      }
+    }
+  },
+  "movers": {
+    "universe": "NIFTY 50",
+    "as_of": "Close, Fri 11 Dec 2026",
+    "gainers": [
+      {
+        "name": "Tata Motors Passenger Vehicles",
+        "change_pct": 3.35,
+        "close": 266.65
+      },
+      {
+        "name": "Axis Bank",
+        "change_pct": 3.05,
+        "close": 1467.5
+      },
+      {
+        "name": "InterGlobe Aviation (IndiGo)",
+        "change_pct": 2.75,
+        "close": 5820.0
+      }
+    ],
+    "losers": [
+      {
+        "name": "Dr. Reddy's Laboratories",
+        "change_pct": -3.47,
+        "close": 1367.8
+      },
+      {
+        "name": "Infosys",
+        "change_pct": -1.95,
+        "close": 1204.0
+      },
+      {
+        "name": "Adani Enterprises",
+        "change_pct": -1.48,
+        "close": 2475.4
+      }
+    ],
+    "source": {
+      "name": "NSE bhavcopy, 11 Dec 2026",
+      "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_11122026.csv"
+    },
+    "also": [
+      {
+        "name": "Angel One",
+        "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-11-2026-tata-motors-pv-and-axis-bank-gain-while-dr-reddy-s-drops-over-3"
+      },
+      {
+        "name": "Upstox News",
+        "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-11-tata-motors-pv-axis-bank-gain-3-indi-go-up-2-dr-reddy-s-fall-3/article-204922/"
+      }
+    ]
+  },
+  "flows": {
+    "headline": "Foreign institutions were provisional net sellers of ₹444 crore on Friday and domestic institutions net buyers of ₹1,272 crore",
+    "as_of": "Fri 11 Dec 2026; FII/DII provisional",
+    "tiles": [
+      {
+        "label": "FII net",
+        "value": -444.45,
+        "format": "crore_signed",
+        "provisional": true,
+        "detail": "Net sellers in the cash market on Fri 11 Dec (PTI; Kotak Neo), after buying ₹4,986 crore on Thursday; ₹1,253 crore net sold in December up to 11 Dec (Kotak Neo)",
+        "source": {
+          "name": "Kotak Neo FII/DII data",
+          "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+        },
+        "also": [
+          {
+            "name": "PTI via ThePrint",
+            "url": "https://theprint.in/economy/rupee-rises-22-paise-to-92-51-against-us-dollar-on-softer-crude-oil-prices/3124270/"
+          }
+        ]
+      },
+      {
+        "label": "DII net",
+        "value": 1272.32,
+        "format": "crore_signed",
+        "provisional": true,
+        "detail": "Net buyers on Fri 11 Dec, after buying ₹3,944 crore on Thursday; ₹25,696 crore net bought in December up to 11 Dec (Kotak Neo)",
+        "source": {
+          "name": "Kotak Neo FII/DII data",
+          "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+        }
+      },
+      {
+        "label": "USD/INR",
+        "value": 92.51,
+        "prev": 92.73,
+        "format": "fx",
+        "direction": "up",
+        "detail": "Close on Fri 11 Dec, 22 paise stronger than Thursday's 92.73, as forex traders cited foreign inflows, softer crude and a weaker dollar (PTI)",
+        "source": {
+          "name": "PTI via ThePrint",
+          "url": "https://theprint.in/economy/rupee-rises-22-paise-to-92-51-against-us-dollar-on-softer-crude-oil-prices/3124270/"
+        },
+        "also": [
+          {
+            "name": "PTI via Daily Excelsior",
+            "url": "https://www.dailyexcelsior.com/rupee-rises-22-paise-to-92-51-against-us-dollar-on-softer-crude-oil-prices/"
+          },
+          {
+            "name": "PTI via Deccan Herald",
+            "url": "https://www.deccanherald.com/business/rupee-falls-15-paise-to-close-at-9273-against-us-dollar-4249713"
+          }
+        ]
+      },
+      {
+        "label": "10-year G-Sec yield",
+        "value": 7.2184,
+        "format": "pct_level",
+        "detail": "CCIL's indicative yield for 9 to 10-year government bonds on Fri 11 Dec; Trading Economics put the 10-year yield at about 7.22%, a two-week low",
+        "source": {
+          "name": "CCIL",
+          "url": "https://www.ccilindia.com/tenorwise-indicative-yields"
+        },
+        "also": [
+          {
+            "name": "Trading Economics",
+            "url": "https://tradingeconomics.com/india/government-bond-yield/news/601827"
+          }
+        ]
+      },
+      {
+        "label": "Brent crude",
+        "value": 84.77,
+        "format": "usd_bbl",
+        "change_pct": -6.0,
+        "detail": "Settlement on Fri 11 Dec, down $5.41 and its lowest close since August, after a US House vote to curb the Iran war; down 7.5% for the week (The Nation; Kitco)",
+        "as_of": "11 Dec settlement",
+        "source": {
+          "name": "The Nation (Thailand)",
+          "url": "https://www.nationthailand.com/news/world/40074539"
+        },
+        "also": [
+          {
+            "name": "Kitco",
+            "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
+          },
+          {
+            "name": "STL News",
+            "url": "https://www.stl.news/stock-market-closing-report-december-11-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "sectors": {
+    "headline": "Autos (+1.64%) and private banks (+1.50%) led, while IT (−0.88%) and metals (−0.87%) fell",
+    "as_of": "Close, Fri 11 Dec 2026",
+    "items": [
+      {
+        "name": "Nifty Auto",
+        "change_pct": 1.64
+      },
+      {
+        "name": "Nifty Private Bank",
+        "change_pct": 1.5
+      },
+      {
+        "name": "Nifty Financial Services",
+        "change_pct": 1.39
+      },
+      {
+        "name": "Nifty Realty",
+        "change_pct": 1.13
+      },
+      {
+        "name": "Nifty Bank",
+        "change_pct": 1.07
+      },
+      {
+        "name": "Nifty PSU Bank",
+        "change_pct": 0.6
+      },
+      {
+        "name": "Nifty FMCG",
+        "change_pct": 0.24
+      },
+      {
+        "name": "Nifty Energy",
+        "change_pct": -0.09
+      },
+      {
+        "name": "Nifty Pharma",
+        "change_pct": -0.11
+      },
+      {
+        "name": "Nifty Metal",
+        "change_pct": -0.87
+      },
+      {
+        "name": "Nifty IT",
+        "change_pct": -0.88
+      }
+    ],
+    "source": {
+      "name": "NSE daily index file",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv"
+    }
+  },
+  "outlook": {
+    "headline": "Brent fell 6% on Friday and India's November inflation figure is due today",
+    "drivers": [
+      {
+        "title": "Crude below $85",
+        "text": "Brent settled at $84.77 on Friday, down 6.0% on the day and 7.5% on the week, after the US House voted to curb the Iran war and Israel's leadership changed (EnergyNow; Reuters). Crude reaches India through the import bill, the rupee and fuel inflation.",
+        "source": {
+          "name": "EnergyNow",
+          "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+        },
+        "also": [
+          {
+            "name": "Reuters via Virginia Business",
+            "url": "https://virginiabusiness.com/oil-falls-after-us-house-vote-iran-war-netanyahu-ouster/"
+          }
+        ]
+      },
+      {
+        "title": "The rupee at 92.51",
+        "text": "The rupee closed 22 paise stronger at 92.51 a dollar on foreign inflows, softer crude and a weaker dollar (PTI). Dilip Parmar of HDFC Securities expects spot USD/INR to trade between 92.20 and 93, according to PTI. The rupee feeds import costs and foreign investors' returns in dollar terms.",
+        "source": {
+          "name": "PTI via ThePrint",
+          "url": "https://theprint.in/economy/rupee-rises-22-paise-to-92-51-against-us-dollar-on-softer-crude-oil-prices/3124270/"
+        }
+      },
+      {
+        "title": "Inflation and the RBI",
+        "text": "November's consumer price inflation is due today: a Reuters poll of 36 economists has a median of 6.30% and an Informist poll 6.31%, after October's 6.09%, above the RBI's 6% upper tolerance limit (Business Today). The RBI raised the repo rate by 50 basis points to 6% on 4 Dec (Moneylife); inflation readings feed rate expectations, bond yields and loan rates.",
+        "source": {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/india/story/indias-inflation-likely-rose-to-6-3-in-november-on-elevated-food-prices-572956-2026-12-13"
+        },
+        "also": [
+          {
+            "name": "Moneylife",
+            "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"
+          }
+        ]
+      },
+      {
+        "title": "Bond yields",
+        "text": "Trading Economics put the 10-year government bond yield at about 7.22% on Friday, a two-week low, and linked the fall to lower US Treasury yields and softer crude. Bond yields set borrowing costs and the value of debt fund holdings.",
+        "source": {
+          "name": "Trading Economics",
+          "url": "https://tradingeconomics.com/india/government-bond-yield/news/601827"
+        }
+      },
+      {
+        "title": "Foreign flows",
+        "text": "Foreign institutions were provisional net sellers of ₹444 crore on Friday after net buying of ₹4,986 crore on Thursday (Kotak Neo; PTI). Foreign flows affect demand for large-cap shares and the supply of dollars for the rupee.",
+        "source": {
+          "name": "Kotak Neo FII/DII data",
+          "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+        },
+        "also": [
+          {
+            "name": "PTI via ThePrint",
+            "url": "https://theprint.in/economy/rupee-rises-22-paise-to-92-51-against-us-dollar-on-softer-crude-oil-prices/3124270/"
+          }
+        ]
+      }
+    ],
+    "global_cues": [
+      {
+        "title": "US stocks mixed on Friday",
+        "text": "The Nasdaq Composite rose 1.09% and the S&P 500 0.28% as chip shares recovered part of Thursday's fall, while the Dow fell 0.31%; all three ended the week lower (LA NACION; Reuters). US moves reach India through overnight risk appetite and foreign fund flows.",
+        "source": {
+          "name": "LA NACION (news services)",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+        },
+        "also": [
+          {
+            "name": "Reuters via The Korea Times",
+            "url": "https://koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery"
+          }
+        ]
+      },
+      {
+        "title": "US yields and the Fed",
+        "text": "The Fed raised its target range by 25 basis points to 4.00% to 4.25% on 9 Dec and signalled two more rises in 2027 (Benzinga); the 10-year Treasury yield ended Friday at 4.88% (Advisor Perspectives). A narrower gap between US and Indian yields can weigh on foreign flows.",
+        "source": {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/markets/economic-data/26/12/64028873/november-inflation-cpi-data"
+        },
+        "also": [
+          {
+            "name": "Advisor Perspectives",
+            "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/11/treasury-yields-snapshot-december-11-2026"
+          }
+        ]
+      },
+      {
+        "title": "Asia fell on Friday",
+        "text": "On Friday the Kospi fell 5.36% and the Nikkei 225 3.76% on concern about the financing of AI projects (Magica News; InvestingCube). Regional moves reach India through shared foreign fund allocations to emerging Asia.",
+        "source": {
+          "name": "InvestingCube",
+          "url": "https://www.investingcube.com/indices/nikkei-225-sinks-3-76-as-ai-funding-fears-hit-japanese-stocks/"
+        },
+        "also": [
+          {
+            "name": "Magica News",
+            "url": "https://magica.com/news/kospi-falls-ai-financing-concerns"
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "when": "Mon 14 Dec",
+        "title": "India's inflation figures for November",
+        "text": "Wholesale and consumer price inflation are scheduled for today (Office of the Economic Adviser; Business Today). Economists polled by Reuters expect consumer price inflation of 6.30%.",
+        "source": {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/india/story/indias-inflation-likely-rose-to-6-3-in-november-on-elevated-food-prices-572956-2026-12-13"
+        },
+        "also": [
+          {
+            "name": "Office of the Economic Adviser",
+            "url": "https://eaindustry.nic.in/uploaded_files/wpi/Advance_Release_Calander_WPI_OPPI_IPPI.pdf"
+          }
+        ]
+      },
+      {
+        "when": "Mon 14 and Tue 15 Dec",
+        "title": "G20 summit in Florida",
+        "text": "US President Trump hosts G20 leaders in Florida and is due to meet China's President Xi (Reuters); Trump said the US and China would extend a trade truce set to expire on 10 Jan (AP).",
+        "source": {
+          "name": "Reuters via Devdiscourse",
+          "url": "https://www.devdiscourse.com/article/international/4019912-graphic-take-five-2026s-last-act"
+        },
+        "also": [
+          {
+            "name": "AP via CP24",
+            "url": "https://www.cp24.com/news/world/2026/12/10/trump-says-us-and-china-will-extend-a-trade-truce-set-to-expire-jan-10-as-he-prepares-to-meet-xi/"
+          }
+        ]
+      },
+      {
+        "when": "Tue 15 Dec",
+        "title": "US producer prices for November",
+        "text": "Producer prices and the Empire State manufacturing survey are scheduled (Finviz).",
+        "source": {
+          "name": "Finviz",
+          "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+        }
+      },
+      {
+        "when": "Thu 17 Dec",
+        "title": "Bank of England and ECB decisions",
+        "text": "In a Reuters poll, 30 of 56 economists expect the Bank of England to hold Bank Rate at 4% and 26 expect a quarter-point rise; all 73 economists in another Reuters poll expect the ECB to raise its deposit rate to 2.75% (FXStreet).",
+        "source": {
+          "name": "FXStreet (Reuters poll)",
+          "url": "https://fxstreet.com/news/poll-boe-rates-hold-at-4-favored-by-economists-reuters-202612101604"
+        },
+        "also": [
+          {
+            "name": "FXStreet (Reuters poll)",
+            "url": "https://www.fxstreet.com/news/economists-unanimously-expect-ecb-rate-hike-next-week-reuters-poll-202612091403"
+          },
+          {
+            "name": "MUFG Research",
+            "url": "https://www.mufgresearch.com/fx/fx-weekly-11-december-2026"
+          }
+        ]
+      },
+      {
+        "when": "Fri 18 Dec",
+        "title": "Bank of Japan decision",
+        "text": "All 70 economists in a Reuters poll expect a quarter-point rise to 1.5% (FXStreet).",
+        "source": {
+          "name": "FXStreet (Reuters poll)",
+          "url": "https://www.fxstreet.com/news/boj-to-raise-rates-by-a-quarter-point-in-december-reuters-poll-202612092334"
+        }
+      }
+    ]
+  },
+  "global": {
+    "headline": "US stocks ended a weak week mixed on Friday as chip shares recovered and energy shares fell with oil",
+    "items": [
+      {
+        "region": "US",
+        "name": "Dow Jones",
+        "close": 48993.88,
+        "change_pct": -0.31,
+        "as_of": "Close, 11 Dec",
+        "source": {
+          "name": "LA NACION (news services)",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+        }
+      },
+      {
+        "region": "US",
+        "name": "S&P 500",
+        "close": 7066.17,
+        "change_pct": 0.28,
+        "as_of": "Close, 11 Dec",
+        "source": {
+          "name": "LA NACION (news services)",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+        }
+      },
+      {
+        "region": "US",
+        "name": "Nasdaq Composite",
+        "close": 23587.96,
+        "change_pct": 1.09,
+        "as_of": "Close, 11 Dec",
+        "source": {
+          "name": "LA NACION (news services)",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+        }
+      },
+      {
+        "region": "Europe",
+        "name": "FTSE 100",
+        "close": 10790.92,
+        "change_pct": -0.79,
+        "as_of": "Close, 11 Dec",
+        "source": {
+          "name": "Share Talk",
+          "url": "https://www.share-talk.com/ftse-100-falls-86-points-as-oil-prices-slump-below-85.md"
+        }
+      },
+      {
+        "region": "Europe",
+        "name": "DAX",
+        "close": 25268.49,
+        "change_pct": -1.31,
+        "as_of": "Close, 11 Dec",
+        "source": {
+          "name": "JournalArta",
+          "url": "https://journalarta.com/en/2026/12/11/ftse-100-closes-0-89-lower-as-bank-losses-oil-slide-and-flat-uk-gdp-weigh/"
+        }
+      },
+      {
+        "region": "Asia",
+        "name": "Nikkei 225",
+        "close": 57564.61,
+        "change_pct": -3.76,
+        "as_of": "Close, 11 Dec",
+        "source": {
+          "name": "InvestingCube",
+          "url": "https://www.investingcube.com/indices/nikkei-225-sinks-3-76-as-ai-funding-fears-hit-japanese-stocks/"
+        }
+      },
+      {
+        "region": "Asia",
+        "name": "Hang Seng",
+        "close": 22227.41,
+        "change_pct": -0.88,
+        "as_of": "Close, 11 Dec",
+        "source": {
+          "name": "South China Morning Post",
+          "url": "https://scmp.com/business/china-business/article/3377666/hong-kong-stocks-slide-turmoil-us-equities-underscores-ai-financing-jitters"
+        }
+      }
+    ],
+    "note": "On Friday the CAC 40 fell 0.37% to 8,230.29 (Easybourse), the Kospi 5.36% to 5,064.32 (Magica News; News1) and the Shanghai Composite 0.65% to 3,629.10 (Reuters via Newsweek Japan).",
+    "note_sources": [
+      {
+        "name": "Easybourse",
+        "url": "https://www.easybourse.com/marches/point-tendance/68709/leurope-dans-rouge-paris-limite-casse.html"
+      },
+      {
+        "name": "Magica News",
+        "url": "https://magica.com/news/kospi-falls-ai-financing-concerns"
+      },
+      {
+        "name": "News1",
+        "url": "https://www.news1.kr/en/economy/1000021307"
+      },
+      {
+        "name": "Reuters via Newsweek Japan",
+        "url": "https://www.newsweekjapan.jp/articles/-/343013"
+      }
+    ],
+    "us": [
+      {
+        "title": "The session",
+        "text": "On Friday the Dow fell 154.71 points (0.31%) to 48,993.88, while the S&P 500 rose 19.60 points (0.28%) to 7,066.17 and the Nasdaq Composite 253.62 points (1.09%) to 23,587.96; all three ended the week lower (LA NACION; Kitco).",
+        "source": {
+          "name": "LA NACION (news services)",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+        },
+        "also": [
+          {
+            "name": "Kitco",
+            "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
+          }
+        ]
+      },
+      {
+        "title": "Chips and energy",
+        "text": "Chip shares recovered part of Thursday's AI-led fall and airlines rose as oil fell more than 5%, while Exxon Mobil and Chevron fell more than 5% (Reuters); energy was the weakest S&P 500 sector, down about 4.9%, and technology rose 1.2% (STL News).",
+        "source": {
+          "name": "Reuters via The Korea Times",
+          "url": "https://koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery"
+        },
+        "also": [
+          {
+            "name": "STL News",
+            "url": "https://www.stl.news/stock-market-closing-report-december-11-2026/"
+          }
+        ]
+      },
+      {
+        "title": "Yields and the dollar",
+        "text": "The 10-year Treasury yield eased to 4.88% (Advisor Perspectives), and the dollar index slipped about 0.5% to 105.14 in Friday trade, still on course for a seventh straight weekly rise (Reuters via Kitco).",
+        "source": {
+          "name": "Advisor Perspectives",
+          "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/11/treasury-yields-snapshot-december-11-2026"
+        },
+        "also": [
+          {
+            "name": "Reuters via Kitco",
+            "url": "https://www.kitco.com/news/off-the-wire/2026-12-11/dollar-set-seventh-consecutive-weekly-rise-traders-seek-safety"
+          }
+        ]
+      }
+    ],
+    "extras": [
+      {
+        "label": "US 10-year yield",
+        "value": 4.88,
+        "format": "pct_level",
+        "detail": "4.88% on Fri 11 Dec (Advisor Perspectives); Reuters reported the yield about 4 basis points lower, at a two-week low, in Friday morning trade",
+        "as_of": "11 Dec",
+        "source": {
+          "name": "Advisor Perspectives",
+          "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/11/treasury-yields-snapshot-december-11-2026"
+        },
+        "also": [
+          {
+            "name": "Reuters via Kitco",
+            "url": "https://www.kitco.com/news/off-the-wire/2026-12-11/gold-rises-softer-oil-and-yields-set-weekly-loss-fed-rate-hike-bets"
+          }
+        ]
+      },
+      {
+        "label": "Dollar index",
+        "value": 105.14,
+        "format": "level",
+        "change_pct": -0.5,
+        "detail": "About 105.14 in Friday trade on 11 Dec, down about 0.5% on the day and up about 0.2% on the week (Reuters)",
+        "as_of": "11 Dec",
+        "source": {
+          "name": "Reuters via Kitco",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-11/dollar-set-seventh-consecutive-weekly-rise-traders-seek-safety"
+        }
+      }
+    ],
+    "events": [
+      {
+        "title": "The Fed signals more rises",
+        "text": "After raising its range by 25 basis points to 4.00% to 4.25% on 9 Dec, the Fed projected further tightening in 2027 (Kitco; Benzinga). A narrower gap between US and Indian yields can weigh on foreign flows and the rupee.",
+        "source": {
+          "name": "Kitco",
+          "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
+        },
+        "also": [
+          {
+            "name": "Benzinga",
+            "url": "https://www.benzinga.com/markets/economic-data/26/12/64028873/november-inflation-cpi-data"
+          }
+        ]
+      },
+      {
+        "title": "Oil falls on Iran de-escalation hopes",
+        "text": "Brent fell 6% on 11 Dec after the US House voted 213 to 208 to curb US involvement in the Iran war and Israel's prime minister was replaced (The Nation; Reuters). Cheaper crude eases India's import bill.",
+        "source": {
+          "name": "The Nation (Thailand)",
+          "url": "https://www.nationthailand.com/news/world/40074539"
+        },
+        "also": [
+          {
+            "name": "Reuters via Virginia Business",
+            "url": "https://virginiabusiness.com/oil-falls-after-us-house-vote-iran-war-netanyahu-ouster/"
+          }
+        ]
+      },
+      {
+        "title": "Central bank week",
+        "text": "The Bank of England and the ECB announce decisions on 17 Dec and the Bank of Japan on 18 Dec; MUFG Research expects quarter-point rises from all three. Global rates feed the dollar, bond yields and foreign flows to India.",
+        "source": {
+          "name": "MUFG Research",
+          "url": "https://www.mufgresearch.com/fx/fx-weekly-11-december-2026"
+        }
+      }
+    ]
+  },
+  "metals": {
+    "headline": "IBJA's Friday afternoon rate put gold at ₹1,27,241 per 10 g, ₹1,916 lower; spot gold rose 1.2% in New York as oil and yields fell",
+    "ibja": {
+      "date": "11 Dec 2026",
+      "session": "PM",
+      "gold_999_10g": 127241.0,
+      "gold_prev": 129157.0,
+      "silver_999_kg": 152967.0,
+      "silver_prev": 157405.0,
+      "prev_date": "10 Dec 2026 PM",
+      "source": {
+        "name": "IBJA",
+        "url": "https://ibjarates.com/index.aspx"
+      }
+    },
+    "international": [
+      {
+        "label": "Spot gold, 11 Dec",
+        "value": 3727.1,
+        "format": "usd_oz",
+        "change_pct": 1.22,
+        "detail": "In late New York trade on Fri 11 Dec (Kitco); Reuters reported a loss of about 1.4% for the week",
+        "as_of": "11 Dec",
+        "source": {
+          "name": "Kitco",
+          "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
+        },
+        "also": [
+          {
+            "name": "Reuters via Kitco",
+            "url": "https://www.kitco.com/news/off-the-wire/2026-12-11/gold-rises-softer-oil-and-yields-set-weekly-loss-fed-rate-hike-bets"
+          }
+        ]
+      },
+      {
+        "label": "Spot silver, 11 Dec",
+        "value": 43.67,
+        "format": "usd_oz2",
+        "change_pct": 1.52,
+        "detail": "In late New York trade on Fri 11 Dec (Kitco)",
+        "as_of": "11 Dec",
+        "source": {
+          "name": "Kitco",
+          "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
+        }
+      }
+    ],
+    "commentary": [
+      {
+        "text": "IBJA's Friday afternoon rates put gold 999 at ₹1,27,241 per 10 g and silver 999 at ₹1,52,967 per kg, ₹1,916 and ₹4,438 below Thursday afternoon's ₹1,29,157 and ₹1,57,405; the Friday morning rates were ₹1,25,145 and ₹1,48,788 (IBJA). IBJA's rates exclude GST and making charges.",
+        "source": {
+          "name": "IBJA",
+          "url": "https://ibjarates.com/index.aspx"
+        }
+      },
+      {
+        "text": "Reuters reported that gold rose on Friday as oil fell and the US 10-year yield slipped to a two-week low, but was set for a weekly loss after the Fed's rise and its projection of more tightening in 2027.",
+        "source": {
+          "name": "Reuters via Kitco",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-11/gold-rises-softer-oil-and-yields-set-weekly-loss-fed-rate-hike-bets"
+        },
+        "also": [
+          {
+            "name": "Reuters via The Edge Malaysia",
+            "url": "https://theedgemalaysia.com/node/829316"
+          }
+        ]
+      },
+      {
+        "text": "Ricardo Evangelista of ActivTrades said central bank buying and geopolitical uncertainty should support gold, and that signs of the Fed nearing the end of its rises could bring a recovery, according to Reuters.",
+        "source": {
+          "name": "Reuters via Kitco",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-11/gold-rises-softer-oil-and-yields-set-weekly-loss-fed-rate-hike-bets"
+        }
+      }
+    ]
+  },
+  "results": [],
+  "big_movers": [
+    {
+      "company": "PI Industries",
+      "change_pct": -15.27,
+      "close": 1348.1,
+      "reason": "Fell to a 52-week low after brokerage notes flagged pricing pressure on its product Axeev from generic versions (Moneycontrol; CNBC-TV18).",
+      "source": {
+        "name": "Moneycontrol via TradingView",
+        "url": "https://www.tradingview.com/news/moneycontrol:e7e3a746d094b:0-pi-industries-shares-crash-15-to-hit-52-week-low-as-bofa-downgrades-stock-360-one-flags-axeev-pricing-pressure/"
+      },
+      "also": [
+        {
+          "name": "NSE bhavcopy, 11 Dec 2026",
+          "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_11122026.csv"
+        },
+        {
+          "name": "CNBC-TV18 via TradingView",
+          "url": "https://www.tradingview.com/news/cnbctv:bca94d775094b:0/"
+        }
+      ]
+    },
+    {
+      "company": "Swiggy",
+      "change_pct": 12.67,
+      "close": 217.23,
+      "reason": "Rose on reports that its Instamart quick-commerce service will leave about ten smaller cities as part of cost cuts (Upstox News).",
+      "source": {
+        "name": "Upstox News",
+        "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-11-tata-motors-pv-axis-bank-gain-3-indi-go-up-2-dr-reddy-s-fall-3/article-204922/"
+      },
+      "also": [
+        {
+          "name": "NSE bhavcopy, 11 Dec 2026",
+          "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_11122026.csv"
+        }
+      ]
+    }
+  ],
+  "corporate_actions": {
+    "window": "Mon 14 Dec to Fri 18 Dec",
+    "headline": "GAIL's board meets on 16 Dec to consider an interim dividend",
+    "note": "Reported dates only; not a recommendation.",
+    "items": [
+      {
+        "company": "GAIL (India)",
+        "action": "Board meeting to consider an interim dividend for 2026-27",
+        "date": "Wed 16 Dec",
+        "details": "Record date 22 Dec if declared",
+        "source": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/stocks/gail-dividend-2026-board-meeting-on-16-december-for-fy27-interim-payout-stock-gains-16-in-3-months/"
+        }
+      }
+    ]
+  },
+  "stories": [
+    {
+      "topic": "Policy",
+      "relevance": "Sector",
+      "headline": "India and Canada concluded talks on a trade agreement",
+      "what": "In a joint statement in Ottawa on 12 Dec, the two prime ministers announced the conclusion of negotiations on a Comprehensive Economic Partnership Agreement after seven rounds, with a goal of CAD 70 billion in two-way trade by 2030; agriculture and dairy are protected for India (Global Affairs Canada; ANI).",
+      "why": "Once signed and in force, the agreement changes tariff access for exporters in sectors such as textiles, leather, gems and jewellery and seafood.",
+      "source": {
+        "name": "Global Affairs Canada",
+        "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/india-inde/cepa-apeg/2026-12-12-joint-statement.aspx?lang=eng"
+      },
+      "also": [
+        {
+          "name": "ANI via Asianet Newsable",
+          "url": "https://newsable.asianetnews.com/world/pm-modi-hails-india-canada-future-during-successful-ottawa-visit-articleshow-bxq6mxc"
+        }
+      ]
+    },
+    {
+      "topic": "Economy",
+      "relevance": "On the radar",
+      "headline": "Foreign exchange reserves fell $802 million to $698.59 billion",
+      "what": "RBI data released on 11 Dec show reserves for the week to 4 Dec fell as foreign currency assets dropped $5.46 billion, while gold reserves rose $4.74 billion to $95.93 billion (ANI; NewsOnAir).",
+      "why": "Reserves are the RBI's buffer for steadying the rupee.",
+      "source": {
+        "name": "ANI via NewKerala",
+        "url": "https://www.newkerala.com/news/a/indias-forex-reserves-decline-despite-usd-474-billion-692.htm"
+      },
+      "also": [
+        {
+          "name": "NewsOnAir",
+          "url": "https://newsonair.gov.in/indias-foreign-exchange-reserves-decline-in-the-first-week-of-december/"
+        }
+      ]
+    },
+    {
+      "topic": "Corporate",
+      "relevance": "On the radar",
+      "headline": "Reliance agreed to pay ₹16,371 crore to settle the KG-D6 gas dispute",
+      "what": "Reliance said in a filing on 11 Dec that it will pay the Centre in two equal instalments, in December 2026 and April 2027, after mediation appointed by the Supreme Court; the settlement covers its 66.67% share without an admission of liability, and BP's share is still in mediation (Business Today; Reuters).",
+      "why": "It settles a long-running claim by the Centre against Reliance over gas from the KG-D6 block.",
+      "source": {
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/latest/corporate/story/reliance-and-centre-settle-kg-basin-gas-migration-case-for-rs16371-crore-572550-2026-12-11"
+      },
+      "also": [
+        {
+          "name": "Reuters via Khaleej Times",
+          "url": "https://www.khaleejtimes.com/asia/reliance-pay-nearly-2-billion-settle-gas-dispute-india"
+        }
+      ]
+    },
+    {
+      "topic": "Corporate",
+      "relevance": "On the radar",
+      "headline": "The appellate tribunal reserved its order on SpiceJet's share suspension",
+      "what": "The Securities Appellate Tribunal heard SpiceJet's appeal against BSE's suspension of trading in its shares on 11 Dec and reserved its order on interim relief; SpiceJet filed its March-quarter results on 6 Dec and its June-quarter results were still pending (Moneylife; Deccan Herald).",
+      "why": "The order decides whether the shares can trade again while the filings are completed.",
+      "source": {
+        "name": "Moneylife",
+        "url": "https://www.moneylife.in/article/spicejet-invokes-indigoair-india-duopoly-in-arguments-against-bse-trading-suspension-sat-reserves-order/82429.html"
+      },
+      "also": [
+        {
+          "name": "Deccan Herald",
+          "url": "https://www.deccanherald.com/business/bse-suspends-trading-in-spicejet-shares-airline-challenges-decision-before-sat-4248930"
+        }
+      ]
+    }
+  ],
+  "ipos": {
+    "headline": "OYO and Atomberg close bidding on 15 Dec; InCred Holdings allots shares today",
+    "items": [
+      {
+        "company": "Oravel Stays (OYO)",
+        "status": "Open",
+        "facts": [
+          "Open 11 to 15 Dec; allotment 16 Dec; listing expected 18 Dec",
+          "Subscribed 0.40 times overall on day one, 11 Dec (YourStory)",
+          "Price band ₹12 to ₹13 a share; lot of 1,153 shares; ₹3,350 crore, all fresh issue"
+        ],
+        "source": {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/oyo-ipo-subscribed-40-on-day-one-of-bidding"
+        },
+        "also": {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/ipos/oravel-stays-oyo-ipo-to-open-for-subscription-on-december-11-2026-with-3-350-crore-fresh-issue"
+        }
+      },
+      {
+        "company": "Atomberg Technologies",
+        "status": "Open",
+        "facts": [
+          "Open 11 to 15 Dec; allotment 16 Dec; listing expected 18 Dec",
+          "Subscribed 2.0 times overall on day one, 11 Dec (JM Financial)",
+          "Price band ₹120 to ₹127 a share; lot of 118 shares; about ₹1,330 crore (fresh issue ₹425 crore and an offer for sale)"
+        ],
+        "source": {
+          "name": "JM Financial",
+          "url": "https://www.jmfinancialservices.in/market-news-and-insights/1754247"
+        },
+        "also": {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/ipo/atomberg-technologies-ipo"
+        }
+      },
+      {
+        "company": "InCred Holdings",
+        "status": "Closed",
+        "facts": [
+          "Closed 11 Dec; allotment 14 Dec; listing expected 16 Dec",
+          "Subscribed 4.50 times overall on the final day, subject to reconciliation (Angel One)",
+          "Price band ₹123 to ₹130 a share; ₹1,494.05 crore"
+        ],
+        "source": {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/ipos/incred-holdings-limited-ipo-allotment-status"
+        }
+      },
+      {
+        "company": "Svatantra Microfin",
+        "status": "Upcoming",
+        "facts": [
+          "Opens 16 Dec, closes 18 Dec",
+          "Price band ₹104 to ₹110 a share; ₹2,115 crore (fresh issue ₹1,365 crore, offer for sale ₹750 crore)"
+        ],
+        "source": {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/ipo/advent-backed-svatantra-microfin-sets-104-110-price-band-for-2-115-cr-ipo-126121100108_1.html"
+        },
+        "also": {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/ananya-birla-led-svatantra-microfins-rs-2115-cr-ipo-to-open-on-dec-16"
+        }
+      },
+      {
+        "company": "Sillverton Industries",
+        "status": "Upcoming",
+        "facts": [
+          "Opens 16 Dec, closes 18 Dec; listing expected 23 Dec",
+          "Price band ₹68 to ₹72 a share; lot of 208 shares; ₹425 crore"
+        ],
+        "source": {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/markets/ipo/sillverton-industries-ltd-ipo-74519"
+        },
+        "also": {
+          "name": "PTI via Business Standard",
+          "url": "https://www.business-standard.com/markets/ipo/eight-ipos-including-carlsberg-svatantra-microfin-to-open-next-week-126121300415_1.html"
+        }
+      }
+    ],
+    "note": "Facts only. Kubeerra does not give views on IPO applications."
+  },
+  "mf": {
+    "headline": "In November, industry assets rose 6.6% to ₹88.89 lakh crore as AMFI says mark-to-market gains outweighed net outflows of ₹4,179 crore",
+    "period": "November 2026 (AMFI data released 10 Dec)",
+    "stats": [
+      {
+        "label": "Industry assets",
+        "value": 88.89,
+        "format": "lakh_crore",
+        "change_pct": 6.6,
+        "detail": "Net assets at 30 Nov, up from ₹83.39 lakh crore at end-October; AMFI attributes the rise to mark-to-market gains outweighing net outflows (AMFI; Upstox News)",
+        "source": {
+          "name": "AMFI monthly note",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        "also": [
+          {
+            "name": "Upstox News",
+            "url": "https://upstox.com/news/personal-finance/mutual-funds/amfi-november-2026-data-equity-inflows-fall-79-to-rs-6-929-crore-as-aum-rises-to-rs-88-89-lakh-crore/article-204792/"
+          }
+        ]
+      },
+      {
+        "label": "Net flows, all funds",
+        "value": -4178.72,
+        "format": "crore_signed",
+        "flow": true,
+        "detail": "Net outflows across all mutual funds in November, led by debt funds (AMFI; Cafemutual)",
+        "source": {
+          "name": "AMFI monthly note",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        "also": [
+          {
+            "name": "Cafemutual",
+            "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+          }
+        ]
+      },
+      {
+        "label": "Equity fund net inflows",
+        "value": 6929.26,
+        "format": "crore",
+        "flow": true,
+        "change_pct": -79.0,
+        "detail": "Down from ₹32,994 crore in October; AMFI's note cites profit-booking during the market rally (AMFI; Cafemutual)",
+        "source": {
+          "name": "AMFI monthly note",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        "also": [
+          {
+            "name": "Cafemutual",
+            "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+          }
+        ]
+      },
+      {
+        "label": "SIP contributions",
+        "value": 31965,
+        "format": "crore",
+        "detail": "Against ₹32,160 crore in October; SIP assets ₹19.47 lakh crore (AMFI; Cafemutual)",
+        "source": {
+          "name": "AMFI monthly note",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        "also": [
+          {
+            "name": "Cafemutual",
+            "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Passive funds took a net ₹14,685 crore, against ₹23,384 crore in October: ETFs took a net ₹16,486 crore, with gold ETFs taking ₹9,077 crore and silver ETFs ₹9,278 crore, while index funds had net outflows of ₹1,801 crore (AMFI).",
+        "source": {
+          "name": "AMFI monthly note",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        }
+      },
+      {
+        "text": "Among equity categories, small cap (₹5,258 crore), mid cap (₹3,801 crore), flexi cap (₹3,122 crore) and multi cap (₹1,719 crore) funds had net inflows, while large cap (₹3,521 crore), thematic (₹2,245 crore) and ELSS (₹1,283 crore) funds had net outflows (Cafemutual).",
+        "source": {
+          "name": "Cafemutual",
+          "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+        }
+      },
+      {
+        "text": "Debt funds had net outflows of ₹28,667 crore: overnight funds had net outflows of ₹30,599 crore and money market funds of ₹17,234 crore, while liquid funds took ₹23,945 crore; AMFI's note says bond yields stayed volatile amid higher-than-expected domestic inflation.",
+        "source": {
+          "name": "AMFI monthly note",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        }
+      },
+      {
+        "text": "Hybrid funds took a net ₹2,783 crore, with arbitrage funds taking ₹5,845 crore, while balanced advantage funds had net outflows of ₹1,837 crore; folios rose by 17.87 lakh to 28.96 crore (AMFI).",
+        "source": {
+          "name": "AMFI monthly note",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        }
+      }
+    ],
+    "fund_news": [
+      {
+        "who": "UTI Mutual Fund",
+        "date": "From 9 Dec",
+        "text": "Changed the fund manager of two equity schemes, an ELSS fund and a multi cap fund (Upstox News).",
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/personal-finance/mutual-funds/tata-mutual-fund-uti-mf-change-fund-managers-of-23-schemes/article-204929/"
+        }
+      },
+      {
+        "who": "Tata Mutual Fund",
+        "date": "From 7 Dec",
+        "text": "Added a co-fund manager to 21 of its passive schemes, which include index funds and ETFs (Upstox News).",
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/personal-finance/mutual-funds/tata-mutual-fund-uti-mf-change-fund-managers-of-23-schemes/article-204929/"
+        }
+      },
+      {
+        "who": "Kotak Mahindra Mutual Fund",
+        "date": "From 7 Dec",
+        "text": "Removed the exit load on new investments in one of its target-maturity debt index funds, which had charged 0.25% on redemptions within 30 days (Value Research Online). Reported fund house news only; not a recommendation.",
+        "source": {
+          "name": "Value Research Online",
+          "url": "https://www.valueresearchonline.com/stories/230449/change-in-the-exit-load-structure-of-kotak-crisil-ibx-aaa-financial-services-index-sep-2027-fund/"
+        }
+      }
+    ],
+    "nfos": [],
+    "nfo_summary": {
+      "text": "At least nine new fund offers listed by Cafemutual on 7 Dec are still open on 14 Dec, with closing dates up to 21 Dec, and are not named here, because no fund house document giving their riskometer level could be opened for this issue; they include index, ETF, contra, large and mid cap, balanced advantage, life cycle and fund of funds schemes (Cafemutual). Each scheme's category, riskometer level and terms are in its scheme information document. This list is reported for information only and is not a recommendation.",
+      "source": {
+        "name": "Cafemutual",
+        "url": "https://cafemutual.com/news/nfo/38428-nfos-open-on-december-7"
+      }
+    },
+    "regulatory": [
+      {
+        "body": "SEBI",
+        "date": "From 7 Dec 2026",
+        "text": "SEBI's closing auction session runs from 3:30 PM to 3:40 PM for eligible stocks after normal trading ends; the 3:00 PM cut-off for a same-day mutual fund NAV is unchanged, and equity NAVs use the official closing prices (Upstox News).",
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/personal-finance/mutual-funds/sebi-s-new-closing-auction-starts-december-7-what-it-means-for-mutual-fund-investors/article-204356/"
+        }
+      }
+    ],
+    "link": {
+      "name": "scheme information document",
+      "url": "https://www.kubeerra.com/kim-sid-sai"
+    },
+    "category_explainer": {
+      "category": "Flexi Cap Fund",
+      "text": "Under SEBI's scheme categories, a flexi cap fund is an equity scheme that must keep at least 65% of its assets in equity and equity-related instruments (AMFI). SEBI describes it as an open-ended dynamic equity scheme that invests across large cap, mid cap and small cap stocks, with no fixed share for any one size of company (SEBI circular of 6 Nov 2020). Because the mix of company sizes can change over time, so can the scheme's risk; each scheme's riskometer level is in its fund house's documents.",
+      "source": {
+        "name": "AMFI, SEBI categorisation of mutual fund schemes",
+        "url": "https://amfiindia.com/investor-corner/knowledge-center/SEBI-categorization-of-mutual-fund-schemes.html"
+      },
+      "also": [
+        {
+          "name": "SEBI circular, 6 Nov 2020",
+          "url": "https://www.sebi.gov.in/legal/circulars/nov-2020/circular-on-introduction-of-flexi-cap-fund-as-a-new-category-under-equity-schemes_48108.html"
+        }
+      ]
+    }
+  },
+  "learn": {
+    "id": "L-029",
+    "title": "What changes in KYC from 24 December",
+    "paragraphs": [
+      "KYC (know your customer) is the identity and address check an investor completes before investing through a mutual fund, broker or other market intermediary. KYC registration agencies keep these records so that a completed KYC can be used across intermediaries.",
+      "Under a SEBI circular of 25 Nov 2026, from 24 Dec common account-opening details will be held centrally at the KYC registration agencies, so investors need not submit them again to each intermediary; intermediaries need not verify again a mobile number already verified and linked to Aadhaar, and a name change already shown in PAN and Aadhaar needs no separate proof (SEBI; Kotak Neo). The change is about paperwork; it does not change how any investment works."
+    ],
+    "illustration": null,
+    "link": {
+      "name": "Kubeerra mutual fund services",
+      "url": "https://www.kubeerra.com/services/mutual-funds"
+    },
+    "sources": [
+      {
+        "name": "SEBI circular, 25 Nov 2026",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795605346389.pdf"
+      },
+      {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/regulations/sebi-new-kyc-rules-from-december-24-2026-ease-demat-account-opening-with-six-key-changes/"
+      }
+    ]
+  },
+  "day_ahead_title": "Coming up: Monday 14 Dec to Friday 18 Dec",
+  "day_ahead": [
+    {
+      "time": "Mon 14 Dec",
+      "event": "India's wholesale and consumer price inflation for November; OYO and Atomberg IPOs on day two of bidding; InCred Holdings allotment; G20 summit in Florida (14 and 15 Dec).",
+      "source": {
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/india/story/indias-inflation-likely-rose-to-6-3-in-november-on-elevated-food-prices-572956-2026-12-13"
+      },
+      "also": [
+        {
+          "name": "Office of the Economic Adviser",
+          "url": "https://eaindustry.nic.in/uploaded_files/wpi/Advance_Release_Calander_WPI_OPPI_IPPI.pdf"
+        },
+        {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/ipos/incred-holdings-limited-ipo-allotment-status"
+        },
+        {
+          "name": "Reuters via Devdiscourse",
+          "url": "https://www.devdiscourse.com/article/international/4019912-graphic-take-five-2026s-last-act"
+        }
+      ]
+    },
+    {
+      "time": "Tue 15 Dec",
+      "event": "OYO and Atomberg IPOs close; NIFTY weekly options expiry; US producer prices for November.",
+      "source": {
+        "name": "YourStory",
+        "url": "https://yourstory.com/2026/12/oyo-ipo-subscribed-40-on-day-one-of-bidding"
+      },
+      "also": [
+        {
+          "name": "Ventura Securities",
+          "url": "https://www.venturasecurities.com/blog/fo-expiry-dates-in-december-2026-nse-bse-and-mcx-calendar/"
+        },
+        {
+          "name": "Finviz",
+          "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+        },
+        {
+          "name": "JM Financial",
+          "url": "https://www.jmfinancialservices.in/market-news-and-insights/1754247"
+        }
+      ]
+    },
+    {
+      "time": "Wed 16 Dec",
+      "event": "InCred Holdings expected to list; Svatantra Microfin and Sillverton Industries IPOs open; GAIL board meeting on an interim dividend; US retail sales for November.",
+      "source": {
+        "name": "Angel One",
+        "url": "https://www.angelone.in/news/ipos/incred-holdings-limited-ipo-allotment-status"
+      },
+      "also": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/ipo/advent-backed-svatantra-microfin-sets-104-110-price-band-for-2-115-cr-ipo-126121100108_1.html"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/stocks/gail-dividend-2026-board-meeting-on-16-december-for-fy27-interim-payout-stock-gains-16-in-3-months/"
+        },
+        {
+          "name": "Finviz",
+          "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+        }
+      ]
+    },
+    {
+      "time": "Thu 17 Dec",
+      "event": "Sensex weekly options expiry; Carlsberg India IPO opens. 5:30 PM IST: Bank of England decision. 6:45 PM IST: ECB decision.",
+      "source": {
+        "name": "PTI via Business Standard",
+        "url": "https://www.business-standard.com/markets/ipo/eight-ipos-including-carlsberg-svatantra-microfin-to-open-next-week-126121300415_1.html"
+      },
+      "also": [
+        {
+          "name": "Ventura Securities",
+          "url": "https://www.venturasecurities.com/blog/fo-expiry-dates-in-december-2026-nse-bse-and-mcx-calendar/"
+        },
+        {
+          "name": "MUFG Research",
+          "url": "https://www.mufgresearch.com/fx/fx-weekly-11-december-2026"
+        }
+      ]
+    },
+    {
+      "time": "Fri 18 Dec",
+      "event": "Bank of Japan decision; OYO and Atomberg expected to list; Svatantra Microfin and Sillverton Industries IPOs close.",
+      "source": {
+        "name": "FXStreet (Reuters poll)",
+        "url": "https://www.fxstreet.com/news/boj-to-raise-rates-by-a-quarter-point-in-december-reuters-poll-202612092334"
+      },
+      "also": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/oyo-ipo-subscribed-40-on-day-one-of-bidding"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/ipo/advent-backed-svatantra-microfin-sets-104-110-price-band-for-2-115-cr-ipo-126121100108_1.html"
+        },
+        {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/ipo/atomberg-technologies-ipo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "NSE daily index file",
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-11-tata-motors-pv-axis-bank-gain-3-indi-go-up-2-dr-reddy-s-fall-3/article-204922/"
+    },
+    {
+      "name": "Angel One",
+      "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-11-2026-tata-motors-pv-and-axis-bank-gain-while-dr-reddy-s-drops-over-3"
+    },
+    {
+      "name": "NSE bhavcopy, 11 Dec 2026",
+      "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_11122026.csv"
+    },
+    {
+      "name": "Kotak Neo FII/DII data",
+      "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+    },
+    {
+      "name": "PTI via ThePrint",
+      "url": "https://theprint.in/economy/rupee-rises-22-paise-to-92-51-against-us-dollar-on-softer-crude-oil-prices/3124270/"
+    },
+    {
+      "name": "PTI via Daily Excelsior",
+      "url": "https://www.dailyexcelsior.com/rupee-rises-22-paise-to-92-51-against-us-dollar-on-softer-crude-oil-prices/"
+    },
+    {
+      "name": "PTI via Deccan Herald",
+      "url": "https://www.deccanherald.com/business/rupee-falls-15-paise-to-close-at-9273-against-us-dollar-4249713"
+    },
+    {
+      "name": "CCIL",
+      "url": "https://www.ccilindia.com/tenorwise-indicative-yields"
+    },
+    {
+      "name": "Trading Economics",
+      "url": "https://tradingeconomics.com/india/government-bond-yield/news/601827"
+    },
+    {
+      "name": "The Nation (Thailand)",
+      "url": "https://www.nationthailand.com/news/world/40074539"
+    },
+    {
+      "name": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
+    },
+    {
+      "name": "STL News",
+      "url": "https://www.stl.news/stock-market-closing-report-december-11-2026/"
+    },
+    {
+      "name": "EnergyNow",
+      "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+    },
+    {
+      "name": "Reuters via Virginia Business",
+      "url": "https://virginiabusiness.com/oil-falls-after-us-house-vote-iran-war-netanyahu-ouster/"
+    },
+    {
+      "name": "Business Today",
+      "url": "https://www.businesstoday.in/india/story/indias-inflation-likely-rose-to-6-3-in-november-on-elevated-food-prices-572956-2026-12-13"
+    },
+    {
+      "name": "Moneylife",
+      "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"
+    },
+    {
+      "name": "LA NACION (news services)",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+    },
+    {
+      "name": "Reuters via The Korea Times",
+      "url": "https://koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery"
+    },
+    {
+      "name": "Benzinga",
+      "url": "https://www.benzinga.com/markets/economic-data/26/12/64028873/november-inflation-cpi-data"
+    },
+    {
+      "name": "Advisor Perspectives",
+      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/11/treasury-yields-snapshot-december-11-2026"
+    },
+    {
+      "name": "InvestingCube",
+      "url": "https://www.investingcube.com/indices/nikkei-225-sinks-3-76-as-ai-funding-fears-hit-japanese-stocks/"
+    },
+    {
+      "name": "Magica News",
+      "url": "https://magica.com/news/kospi-falls-ai-financing-concerns"
+    },
+    {
+      "name": "Office of the Economic Adviser",
+      "url": "https://eaindustry.nic.in/uploaded_files/wpi/Advance_Release_Calander_WPI_OPPI_IPPI.pdf"
+    },
+    {
+      "name": "Reuters via Devdiscourse",
+      "url": "https://www.devdiscourse.com/article/international/4019912-graphic-take-five-2026s-last-act"
+    },
+    {
+      "name": "AP via CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/10/trump-says-us-and-china-will-extend-a-trade-truce-set-to-expire-jan-10-as-he-prepares-to-meet-xi/"
+    },
+    {
+      "name": "Finviz",
+      "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+    },
+    {
+      "name": "FXStreet (Reuters poll)",
+      "url": "https://fxstreet.com/news/poll-boe-rates-hold-at-4-favored-by-economists-reuters-202612101604"
+    },
+    {
+      "name": "FXStreet (Reuters poll)",
+      "url": "https://www.fxstreet.com/news/economists-unanimously-expect-ecb-rate-hike-next-week-reuters-poll-202612091403"
+    },
+    {
+      "name": "MUFG Research",
+      "url": "https://www.mufgresearch.com/fx/fx-weekly-11-december-2026"
+    },
+    {
+      "name": "FXStreet (Reuters poll)",
+      "url": "https://www.fxstreet.com/news/boj-to-raise-rates-by-a-quarter-point-in-december-reuters-poll-202612092334"
+    },
+    {
+      "name": "Share Talk",
+      "url": "https://www.share-talk.com/ftse-100-falls-86-points-as-oil-prices-slump-below-85.md"
+    },
+    {
+      "name": "JournalArta",
+      "url": "https://journalarta.com/en/2026/12/11/ftse-100-closes-0-89-lower-as-bank-losses-oil-slide-and-flat-uk-gdp-weigh/"
+    },
+    {
+      "name": "South China Morning Post",
+      "url": "https://scmp.com/business/china-business/article/3377666/hong-kong-stocks-slide-turmoil-us-equities-underscores-ai-financing-jitters"
+    },
+    {
+      "name": "Easybourse",
+      "url": "https://www.easybourse.com/marches/point-tendance/68709/leurope-dans-rouge-paris-limite-casse.html"
+    },
+    {
+      "name": "News1",
+      "url": "https://www.news1.kr/en/economy/1000021307"
+    },
+    {
+      "name": "Reuters via Newsweek Japan",
+      "url": "https://www.newsweekjapan.jp/articles/-/343013"
+    },
+    {
+      "name": "Reuters via Kitco",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-11/dollar-set-seventh-consecutive-weekly-rise-traders-seek-safety"
+    },
+    {
+      "name": "Reuters via Kitco",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-11/gold-rises-softer-oil-and-yields-set-weekly-loss-fed-rate-hike-bets"
+    },
+    {
+      "name": "IBJA",
+      "url": "https://ibjarates.com/index.aspx"
+    },
+    {
+      "name": "Reuters via The Edge Malaysia",
+      "url": "https://theedgemalaysia.com/node/829316"
+    },
+    {
+      "name": "Moneycontrol via TradingView",
+      "url": "https://www.tradingview.com/news/moneycontrol:e7e3a746d094b:0-pi-industries-shares-crash-15-to-hit-52-week-low-as-bofa-downgrades-stock-360-one-flags-axeev-pricing-pressure/"
+    },
+    {
+      "name": "CNBC-TV18 via TradingView",
+      "url": "https://www.tradingview.com/news/cnbctv:bca94d775094b:0/"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/stocks/gail-dividend-2026-board-meeting-on-16-december-for-fy27-interim-payout-stock-gains-16-in-3-months/"
+    },
+    {
+      "name": "Global Affairs Canada",
+      "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/india-inde/cepa-apeg/2026-12-12-joint-statement.aspx?lang=eng"
+    },
+    {
+      "name": "ANI via Asianet Newsable",
+      "url": "https://newsable.asianetnews.com/world/pm-modi-hails-india-canada-future-during-successful-ottawa-visit-articleshow-bxq6mxc"
+    },
+    {
+      "name": "ANI via NewKerala",
+      "url": "https://www.newkerala.com/news/a/indias-forex-reserves-decline-despite-usd-474-billion-692.htm"
+    },
+    {
+      "name": "NewsOnAir",
+      "url": "https://newsonair.gov.in/indias-foreign-exchange-reserves-decline-in-the-first-week-of-december/"
+    },
+    {
+      "name": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/reliance-and-centre-settle-kg-basin-gas-migration-case-for-rs16371-crore-572550-2026-12-11"
+    },
+    {
+      "name": "Reuters via Khaleej Times",
+      "url": "https://www.khaleejtimes.com/asia/reliance-pay-nearly-2-billion-settle-gas-dispute-india"
+    },
+    {
+      "name": "Moneylife",
+      "url": "https://www.moneylife.in/article/spicejet-invokes-indigoair-india-duopoly-in-arguments-against-bse-trading-suspension-sat-reserves-order/82429.html"
+    },
+    {
+      "name": "Deccan Herald",
+      "url": "https://www.deccanherald.com/business/bse-suspends-trading-in-spicejet-shares-airline-challenges-decision-before-sat-4248930"
+    },
+    {
+      "name": "YourStory",
+      "url": "https://yourstory.com/2026/12/oyo-ipo-subscribed-40-on-day-one-of-bidding"
+    },
+    {
+      "name": "Angel One",
+      "url": "https://www.angelone.in/news/ipos/oravel-stays-oyo-ipo-to-open-for-subscription-on-december-11-2026-with-3-350-crore-fresh-issue"
+    },
+    {
+      "name": "JM Financial",
+      "url": "https://www.jmfinancialservices.in/market-news-and-insights/1754247"
+    },
+    {
+      "name": "Angel One",
+      "url": "https://www.angelone.in/ipo/atomberg-technologies-ipo"
+    },
+    {
+      "name": "Angel One",
+      "url": "https://www.angelone.in/news/ipos/incred-holdings-limited-ipo-allotment-status"
+    },
+    {
+      "name": "Business Standard",
+      "url": "https://www.business-standard.com/markets/ipo/advent-backed-svatantra-microfin-sets-104-110-price-band-for-2-115-cr-ipo-126121100108_1.html"
+    },
+    {
+      "name": "YourStory",
+      "url": "https://yourstory.com/2026/12/ananya-birla-led-svatantra-microfins-rs-2115-cr-ipo-to-open-on-dec-16"
+    },
+    {
+      "name": "Business Standard",
+      "url": "https://www.business-standard.com/amp/markets/ipo/sillverton-industries-ltd-ipo-74519"
+    },
+    {
+      "name": "PTI via Business Standard",
+      "url": "https://www.business-standard.com/markets/ipo/eight-ipos-including-carlsberg-svatantra-microfin-to-open-next-week-126121300415_1.html"
+    },
+    {
+      "name": "AMFI monthly note",
+      "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/personal-finance/mutual-funds/amfi-november-2026-data-equity-inflows-fall-79-to-rs-6-929-crore-as-aum-rises-to-rs-88-89-lakh-crore/article-204792/"
+    },
+    {
+      "name": "Cafemutual",
+      "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/personal-finance/mutual-funds/tata-mutual-fund-uti-mf-change-fund-managers-of-23-schemes/article-204929/"
+    },
+    {
+      "name": "Value Research Online",
+      "url": "https://www.valueresearchonline.com/stories/230449/change-in-the-exit-load-structure-of-kotak-crisil-ibx-aaa-financial-services-index-sep-2027-fund/"
+    },
+    {
+      "name": "Cafemutual",
+      "url": "https://cafemutual.com/news/nfo/38428-nfos-open-on-december-7"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/personal-finance/mutual-funds/sebi-s-new-closing-auction-starts-december-7-what-it-means-for-mutual-fund-investors/article-204356/"
+    },
+    {
+      "name": "AMFI, SEBI categorisation of mutual fund schemes",
+      "url": "https://amfiindia.com/investor-corner/knowledge-center/SEBI-categorization-of-mutual-fund-schemes.html"
+    },
+    {
+      "name": "SEBI circular, 6 Nov 2020",
+      "url": "https://www.sebi.gov.in/legal/circulars/nov-2020/circular-on-introduction-of-flexi-cap-fund-as-a-new-category-under-equity-schemes_48108.html"
+    },
+    {
+      "name": "SEBI circular, 25 Nov 2026",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795605346389.pdf"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/regulations/sebi-new-kyc-rules-from-december-24-2026-ease-demat-account-opening-with-six-key-changes/"
+    },
+    {
+      "name": "Ventura Securities",
+      "url": "https://www.venturasecurities.com/blog/fo-expiry-dates-in-december-2026-nse-bse-and-mcx-calendar/"
+    }
+  ],
+  "technicals": {
+    "headline": "The NIFTY 50 closed above its 20-day, 50-day and 200-day averages",
+    "as_of": "close, 11 Dec 2026",
+    "items": [
+      {
+        "index": "NIFTY 50",
+        "open": 25590.35,
+        "high": 25953.9,
+        "low": 25549.9,
+        "close": 25921.8,
+        "prev_close": 25719.45,
+        "change_pct": 0.79,
+        "sma20": 25677.43,
+        "sma50": 24233.48,
+        "sma200": 24003.99,
+        "sessions": 234,
+        "pe": 21.11,
+        "source": {
+          "name": "NSE daily index file",
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv"
+        }
+      },
+      {
+        "index": "Nifty Bank",
+        "open": 63536.35,
+        "high": 64639.85,
+        "low": 63439.95,
+        "close": 64552.9,
+        "prev_close": 63869.55,
+        "change_pct": 1.07,
+        "sma20": 63437.99,
+        "sma50": 58919.7,
+        "sma200": 56989.19,
+        "sessions": 234,
+        "pe": 14.27,
+        "source": {
+          "name": "NSE daily index file",
+          "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv"
+        }
+      }
+    ],
+    "vix": {
+      "close": 14.85,
+      "change_pct": 2.24,
+      "source": {
+        "name": "NSE daily index file",
+        "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv"
+      }
+    },
+    "trend": {
+      "index": "NIFTY 50",
+      "points": [
+        {
+          "date": "2026-11-11",
+          "close": 25255.05
+        },
+        {
+          "date": "2026-11-12",
+          "close": 25299.35
+        },
+        {
+          "date": "2026-11-13",
+          "close": 25144.3
+        },
+        {
+          "date": "2026-11-16",
+          "close": 25291.1
+        },
+        {
+          "date": "2026-11-17",
+          "close": 25387.4
+        },
+        {
+          "date": "2026-11-18",
+          "close": 25227.95
+        },
+        {
+          "date": "2026-11-19",
+          "close": 25514.3
+        },
+        {
+          "date": "2026-11-20",
+          "close": 25800.6
+        },
+        {
+          "date": "2026-11-23",
+          "close": 25349.65
+        },
+        {
+          "date": "2026-11-25",
+          "close": 25819.25
+        },
+        {
+          "date": "2026-11-26",
+          "close": 25884.5
+        },
+        {
+          "date": "2026-11-27",
+          "close": 25607.2
+        },
+        {
+          "date": "2026-11-30",
+          "close": 26150.55
+        },
+        {
+          "date": "2026-12-01",
+          "close": 25893.25
+        },
+        {
+          "date": "2026-12-02",
+          "close": 25670.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 25648.5
+        },
+        {
+          "date": "2026-12-04",
+          "close": 25698.9
+        },
+        {
+          "date": "2026-12-07",
+          "close": 25921.2
+        },
+        {
+          "date": "2026-12-08",
+          "close": 25935.35
+        },
+        {
+          "date": "2026-12-09",
+          "close": 25963.35
+        },
+        {
+          "date": "2026-12-10",
+          "close": 25719.45
+        },
+        {
+          "date": "2026-12-11",
+          "close": 25921.8
+        }
+      ],
+      "source": {
+        "name": "NSE daily index files",
+        "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_11122026.csv"
+      }
+    },
+    "sources_label": "NSE daily index files",
+    "note": "Levels from NSE's daily index files. Averages are simple averages of the last 20, 50 and 200 closes, calculated by Kubeerra. These describe where prices have been; they are not a forecast, a signal or a recommendation."
+  }
+}
