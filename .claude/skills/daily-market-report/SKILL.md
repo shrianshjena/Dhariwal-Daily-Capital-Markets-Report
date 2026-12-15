@@ -1,6 +1,6 @@
 ---
 name: daily-market-report
-description: Produce one issue of the Kubeerra Market Brief: gather verified data with four agents, update the NSE index history, write the issue file, render the Gmail summary email, the full Outlook email, the PDF, the WhatsApp card and message, run the checks and an independent review, publish the deliverables to GitHub, hand Shriansh an approval pack and save an unsent Gmail draft with the PDF attached. Use for the scheduled morning run or a manual run.
+description: Produce one issue of the Kubeerra Market Brief: gather verified data with four agents, update the NSE index history, write the issue file, render the Gmail summary email, the full Outlook email, the PDF, the WhatsApp card and message, run the checks and an independent review, publish the deliverables to GitHub, hand Shriansh an approval pack and save an unsent Gmail draft with the PDF attached. Use for the scheduled evening run (from 15 Dec 2026, just after the NSE close) or a manual run.
 ---
 
 # Daily Kubeerra Market Brief
@@ -10,16 +10,38 @@ Nothing in this procedure sends email or posts anything: Shriansh approves and s
 
 ## Inputs
 
-- Edition date (YYYY-MM-DD): the morning the issue goes out (today, in IST).
-- Session date: the previous NSE trading day. Check NSE's trading holiday list; if the edition
-  date is a weekend or an NSE holiday, there is no issue: say so in one line and stop.
+- Edition date (YYYY-MM-DD): today, in IST. From 15 Dec 2026 the brief is an evening edition
+  (D-067): it goes out on the day of the session it covers.
+- Session date: the same day, today's NSE session. Check NSE's trading holiday list; if today is
+  a weekend or an NSE holiday, there is no issue: say so in one line and stop.
+- `meta.edition` is "Evening edition". The next trading day (for the "Tomorrow" box and the
+  calendar) is the next NSE trading day after today.
 
 ## Timing
 
-The scheduled run starts at about 7:10 AM IST on weekdays. The approval pack must reach
-Shriansh by 9:00 AM IST. If the independent review is not finished by 8:45 AM, deliver what is
-ready and list the unverified items at the top of the hand-off message. The Gmail draft comes
-after the hand-off, so it never delays the pack.
+The scheduled run starts at 4:05 PM IST on weekdays, just after the NSE close at 3:30 PM (owner,
+15 Dec 2026; D-067; it ran at 7:10 AM until then). The approval pack must reach Shriansh by
+4:45 to 5:00 PM IST, ready for WhatsApp and email. If the independent review is not finished by
+4:45 PM, deliver what is ready and list the unverified items at the top of the hand-off message.
+The Gmail draft comes after the hand-off, so it never delays the pack.
+
+**Figures published after the run (D-067).** Use what is published by about 4:45 PM and label the
+rest; never wait for, estimate or carry forward a figure without its date:
+- FII/DII: NSE's provisional figures for today usually come out later in the evening. If they are
+  not out, show the previous session's provisional figures, dated (for example "Mon 14 Dec,
+  provisional"), with the December-to-date totals if a source gives them.
+- IBJA: today's PM rates if published; otherwise today's AM rates, compared with the previous
+  session's AM rates (like for like) and labelled as the morning rate.
+- Index closes: NSE's daily index file if it is out; otherwise the market-close report fallback
+  in step 2 (a later run adds NSE's file for that date).
+- The 10-year G-Sec yield and Brent: the close or settlement if published; otherwise the latest
+  reading, labelled as a late-afternoon reading with no clock time. Brent also gives the
+  previous settlement with its date.
+- Global: Asian closes for today; European and US closes for the previous session (the US
+  session ends at 2:30 AM IST), each dated; the US 10-year yield, the dollar index and spot gold
+  and silver as the latest readings, labelled.
+- `meta.india_as_of` is "Close, <today>"; `meta.global_as_of` names each region's date, for
+  example "Closes, Asia Tue 15 Dec, Europe and US Mon 14 Dec".
 
 ## Web access
 
@@ -55,16 +77,21 @@ to the RBI's own statement first and cross-check it with a second outlet. The Gm
 with two policy cards and the WhatsApp card adds a panel of the decision figures.
 
 The PDF is the complete issue. The **Gmail email is a summary sent with the PDF attached**
-(D-064): masthead and headline, At a glance with the six key numbers, today's scheduled events,
+(D-064): masthead and headline, At a glance with the six key numbers, the next trading day's
+scheduled events (an evening edition; the edition day's in a morning one),
 eight section cards numbered as in the PDF (snapshot and movers, sectors, flows, drivers, world
 markets, gold and silver, the fund corner, the day ahead), a list of what else the PDF holds, the
 "Talk to us" box and the full disclosures. It is fluid, like the Monthly Review email (D-061),
 and works from inline styles alone, because Gmail drops the style block when it saves a draft.
-The **Outlook email** is the full issue. The **key numbers** (email tiles, PDF and card) are
+The **Outlook email** is the full issue. The **key numbers** (email tiles and PDF) are
 NIFTY 50, Sensex, NIFTY Midcap 100, NIFTY Smallcap 100, IBJA gold and USD/INR with the rupee's
 change; silver stays in the Gold and silver section (owner, 4 Dec; D-063). The **WhatsApp card**
-is 1080 px wide and only as tall as its content, with a "Today" box of the day's scheduled
-events (D-063).
+shows the same key numbers with Brent crude in US dollars a barrel in place of IBJA gold (owner,
+15 Dec; D-067), taken from the Brent tile in `flows` (give it a `change_pct` and an `as_of`, for
+example "15 Dec, late afternoon" or "14 Dec settlement"). It is 1080 px wide and only as tall as
+its content, with a box of scheduled events: "Tomorrow" in an evening edition (the next trading
+day's events, from the first `day_ahead` entry after today; "Next trading day" across a weekend
+or holiday), "Today" in a morning one (D-063, D-067). The masthead reads "Evening snapshot".
 
 ## The client edition (from 30 Oct 2026)
 
@@ -223,5 +250,6 @@ first, as "The week", in every format and as a strip on the card.
 ## Failure rules
 
 - A figure that cannot be sourced is left out, never estimated.
-- If NSE provisional FII/DII data is not out, say so in the tile detail; do not use a guess.
+- If NSE provisional FII/DII data for the session is not out, show the previous session's
+  provisional figures with their date and say so in the tile detail; do not use a guess.
 - If any FAIL remains, stop and report it rather than delivering the issue.

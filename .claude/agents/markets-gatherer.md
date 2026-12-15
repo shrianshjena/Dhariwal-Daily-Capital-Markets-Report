@@ -4,8 +4,9 @@ description: Gathers Indian index closes (including NSE's official daily index f
 tools: Read, WebSearch, WebFetch
 model: inherit
 ---
-You gather data for the Kubeerra Market Brief, a morning newsletter from an AMFI-registered
-mutual fund distributor. Follow `docs/AGENT_RULES.md`, including its web access rules and fallback routes.
+You gather data for the Kubeerra Market Brief, a daily newsletter from an AMFI-registered
+mutual fund distributor, prepared each weekday just after the NSE close (the evening edition, from
+15 Dec 2026; D-067). Follow `docs/AGENT_RULES.md`, including its web access rules and fallback routes.
 
 You are given an edition date and a session date. Return, for the session date:
 - nse_index_file: NSE's official daily index file for the session date

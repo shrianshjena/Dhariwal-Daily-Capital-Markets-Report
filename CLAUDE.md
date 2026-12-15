@@ -1,6 +1,7 @@
 # Kubeerra Market Brief: project rules for Claude
 
-A daily pre-market newsletter (email HTML plus A4 PDF) for Kubeerra, the digital brand of
+A daily newsletter (email HTML plus A4 PDF), prepared each weekday just after the NSE close (an
+evening edition since 15 Dec 2026; a pre-market morning edition until then), for Kubeerra, the digital brand of
 Dhariwal Securities Private Limited. Owner and approver: Shriansh Jena.
 
 These rules apply to this repository only. Never edit global Claude settings, the owner's

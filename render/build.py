@@ -150,6 +150,55 @@ def glance(issue):
     return tiles
 
 
+def snapshot_label(issue, pub):
+    """The masthead label on the card and the Gmail summary: "Morning snapshot" or, from 15 Dec 2026,
+    "Evening snapshot" (D-067); a named extra edition shows its own name."""
+    name = issue["meta"].get("edition_name") or issue["meta"].get("edition") or pub["edition_name"]
+    if name in (pub["edition_name"], "Morning edition", "Evening edition"):
+        return ("Evening" if "evening" in name.lower() else "Morning") + " snapshot"
+    return name.split(" · ")[0]
+
+
+def card_glance(issue):
+    """The WhatsApp card's key numbers: the six of the email and PDF, with Brent crude in US dollars
+    a barrel in place of IBJA gold (owner, 15 Dec 2026; D-067). Gold stays everywhere else."""
+    tiles = glance(issue)
+    t = next((x for x in (issue.get("flows") or {}).get("tiles", []) if x["label"].lower().startswith("brent")), None)
+    if not t or t.get("value") is None:
+        return tiles
+    when = t.get("as_of") or " ".join((issue["meta"].get("india_as_of") or "").replace("Close, ", "").split()[1:3])
+    brent = {"label": "Brent crude", "value": "$" + f"{t['value']:,.2f}", "change_pct": t.get("change_pct"),
+             "card_label": "Brent crude", "card_sub": "$/barrel" + (" · " + when if when else "")}
+    out = [brent if x["label"].startswith("Gold") else x for x in tiles]
+    if brent not in out:
+        out.insert(4 if len(out) >= 4 else len(out), brent)
+    return out
+
+
+def day_box(issue):
+    """The scheduled-events box on the WhatsApp card and in the Gmail summary (D-063). A morning
+    edition shows the edition day's events as "Today"; an evening edition (from 15 Dec 2026, D-067)
+    shows the next trading day's, as "Tomorrow", or "Next trading day" across a weekend or holiday."""
+    meta = issue["meta"]
+    d = datetime.date.fromisoformat(meta["date"])
+    items = issue.get("day_ahead") or []
+    today_key = f"{d:%a} {d.day} {d:%b}"
+    if "evening" not in (meta.get("edition") or meta.get("edition_name") or "").lower():
+        return {"label": "Today", "key": today_key, "items": [x for x in items if x.get("time") == today_key]}
+    nxt = next((x for x in items if x.get("time") and x["time"] != today_key), None)
+    if not nxt:
+        return {"label": "Tomorrow", "key": "", "items": []}
+    key = nxt["time"]
+    try:
+        nd = datetime.datetime.strptime(f"{key} {d.year}", "%a %d %b %Y").date()
+        if nd < d:
+            nd = nd.replace(year=d.year + 1)
+    except ValueError:
+        nd = None
+    label = "Tomorrow" if nd == d + datetime.timedelta(days=1) else "Next trading day"
+    return {"label": label, "key": key, "items": [x for x in items if x.get("time") == key]}
+
+
 FX_PREV = re.compile(r"\b(?:than|from)\s+(\d{2,3}\.\d{2})\b")
 
 
@@ -478,9 +527,11 @@ def main():
               "trend": trend(tpoints),
               "trend_pdf": trend(tpoints, width=784)}   # the PDF chart spans the full 180 mm text width
     ctx = dict(issue=issue, pub=pub, tokens=tokens, sectors=sector_view(issue), snapshot_sources=snapshot_sources,
-               clusters=clusters, S=S, glance=glance(issue), metals=metals_view(issue), charts=charts,
+               clusters=clusters, S=S, glance=glance(issue), card_glance=card_glance(issue), day_box=day_box(issue),
+               metals=metals_view(issue), charts=charts,
                nifty_tech=nifty_tech, world_groups=world_groups(issue), week_rows=week_rows(issue, tokens),
                edition_name=issue["meta"].get("edition_name") or issue["meta"].get("edition") or pub["edition_name"],
+               snapshot_label=snapshot_label(issue, pub),
                global_sources=global_sources, show_nfo_names=show_nfo_names, named_nfos=named_nfos,
                nfo_unnamed_note=nfo_unnamed_note, kb=pub["kubeerra_links"],
                date_long=f"{day.day} {day:%B %Y}", date_short=f"{day.day} {day:%b %Y}")

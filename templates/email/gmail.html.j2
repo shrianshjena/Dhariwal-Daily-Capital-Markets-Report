@@ -14,8 +14,6 @@
 {%- set INK = C.text.primary -%}{%- set MUTED = C.text.secondary -%}{%- set LINE = C.border.default -%}
 {%- set UP = C.status.up -%}{%- set DN = C.status.down -%}{%- set CO = C.brand.cobalt -%}{%- set NAVY = C.brand.navy -%}
 {%- set BT = "border-top:1px solid " ~ LINE -%}{%- set TR = '<tr style="border-top:1px solid ' ~ LINE ~ '">' -%}
-{%- set today_key = meta.weekday[:3] ~ " " ~ date_short.split(" ")[0] ~ " " ~ date_short.split(" ")[1] -%}
-{%- set today = (issue.get("day_ahead") or [])|selectattr("time", "equalto", today_key)|list -%}
 {%- macro mono(text, color=MUTED) -%}<div style="font-family:Consolas,monospace;font-size:11px;letter-spacing:1px;color:{{ color }}">{{ text|upper }}</div>{%- endmacro -%}
 {%- macro dcol(v) -%}{{ UP if (v or 0) > 0 else (DN if (v or 0) < 0 else MUTED) }}{%- endmacro -%}
 {%- macro chg(v) -%}<b style="color:{{ dcol(v) }}">{{ v|arrow }}&nbsp;{{ v|pct }}</b>{%- endmacro -%}
@@ -41,7 +39,7 @@
 <tr><td bgcolor="{{ NAVY }}" style="background-color:{{ NAVY }};padding:22px 24px;color:#FFFFFF">
 <table cellpadding="0" cellspacing="0"><tr>
 {% if logo_src %}<td width="48" valign="middle" style="width:48px;"><img src="{{ logo_src }}" width="48" height="48" alt="Kubeerra" style="display:block;width:48px;height:48px;border:0;outline:none;text-decoration:none;font-size:13px;font-weight:700;color:#FFFFFF;"></td>{% elif logo_tile %}<td width="48" height="48" valign="middle" align="center" bgcolor="#0A0A0A" style="width:48px;height:48px;background-color:#0A0A0A;border:2px solid #C9A227;text-align:center;font-family:Georgia,'Times New Roman',serif;font-size:30px;line-height:44px;font-weight:700;color:#D4AF37;">K</td>{% endif %}
-<td style="padding-left:14px">{{ mono(("Morning snapshot" if edition_name == pub.edition_name or edition_name == "Morning edition" else edition_name.split(" · ")[0]) ~ " · " ~ meta.weekday ~ " " ~ date_short, C.text.inverseSoft) }}<div style="font-size:26px;line-height:1.15;font-weight:700;color:#FFFFFF">{{ pub.name }}</div></td>
+<td style="padding-left:14px">{{ mono(snapshot_label ~ " · " ~ meta.weekday ~ " " ~ date_short, C.text.inverseSoft) }}<div style="font-size:26px;line-height:1.15;font-weight:700;color:#FFFFFF">{{ pub.name }}</div></td>
 </tr></table>
 <div style="width:48px;height:3px;background-color:{{ CO }};margin:14px 0 10px"></div>
 <div style="font-size:20px;line-height:1.35;font-weight:600;color:#FFFFFF">{{ issue.snapshot.headline|t }}</div>
@@ -58,8 +56,8 @@
 {% for t in glance %}<div style="display:inline-block;width:33.33%;min-width:160px;vertical-align:top;text-align:left;font-size:14px"><div style="margin:0 10px 10px;{{ BT }};padding-top:8px">{{ mono(t.get("card_label") or t.label) }}{% if t.get("card_sub") %}<div style="font-size:12px;color:{{ MUTED }}">{{ t.card_sub|t }}</div>{% endif %}<div style="font-size:20px;font-weight:700">{{ t.value|t }}</div>{% if t.change_pct is not none %}<b style="font-size:13px;color:{{ dcol(t.change_pct) }}">{{ t.change_pct|arrow }}&nbsp;{{ t.get("change_prefix", "")|nb }}{{ t.change_pct|pct }}</b>{% endif %}</div></div>{% endfor %}
 <div style="font-size:12px;color:{{ MUTED }};text-align:left;padding:0 10px 4px">Index closes for {{ issue.snapshot.as_of|replace("Close, ", "")|replace("close, ", "") }}{% if metals %}; gold is the IBJA {{ metals.session }} rate for {{ metals.date }}{% endif %}{% if glance|selectattr("label", "equalto", "USD/INR")|list %} and USD/INR the rupee's close, with the rupee's change{% endif %}.</div>
 </td></tr>{% endif %}
-{% if today %}<tr><td style="padding:4px 24px 8px"><div style="background-color:{{ C.brand.paleBlue }};border-left:4px solid {{ CO }};padding:12px 16px">{{ mono("Today · " ~ today_key, CO) }}
-{% for d in today %}<div style="font-size:16px;font-weight:600;color:{{ NAVY }};margin-top:4px">{{ d.event|t }} <span style="font-size:12px;font-weight:400;color:{{ MUTED }}">{{ names(d|srcs) }}</span></div>{% endfor %}
+{% if day_box["items"] %}<tr><td style="padding:4px 24px 8px"><div style="background-color:{{ C.brand.paleBlue }};border-left:4px solid {{ CO }};padding:12px 16px">{{ mono(day_box.label ~ " · " ~ day_box.key, CO) }}
+{% for d in day_box["items"] %}<div style="font-size:16px;font-weight:600;color:{{ NAVY }};margin-top:4px">{{ d.event|t }} <span style="font-size:12px;font-weight:400;color:{{ MUTED }}">{{ names(d|srcs) }}</span></div>{% endfor %}
 </div></td></tr>{% endif %}
 <tr><td style="padding:4px 10px 0;font-size:0;text-align:center">
 {%- set P = issue.get("policy") %}
@@ -148,7 +146,7 @@
 {{ cardclose() }}
 {{ cardopen(S.dayahead.num, S.dayahead.title, issue.get("day_ahead_title") or ("On the calendar for " ~ meta.weekday ~ " " ~ date_short)) }}
 {{ tab() }}
-{% for d in issue.day_ahead %}{{ TR|safe }}<td width="92" valign="top" style="padding:6px 8px 6px 0;font-family:Consolas,monospace;font-size:11px;color:{{ CO if d.time == today_key else MUTED }}">{{ d.time|upper }}</td><td style="padding:5px 0">{{ d.event|t }}</td></tr>
+{% for d in issue.day_ahead %}{{ TR|safe }}<td width="92" valign="top" style="padding:6px 8px 6px 0;font-family:Consolas,monospace;font-size:11px;color:{{ CO if d.time == day_box.key else MUTED }}">{{ d.time|upper }}</td><td style="padding:5px 0">{{ d.event|t }}</td></tr>
 {% endfor %}</table>
 {{ src(issue.day_ahead|map("srcs")|sum(start=[])) }}
 {{ cardclose() }}

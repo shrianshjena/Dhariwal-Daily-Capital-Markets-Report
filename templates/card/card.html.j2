@@ -2,7 +2,8 @@
     renders it on a tall page and crops the empty navy below the footer, so there is never an empty
     band (the 20 and 23 Nov cards had one). Six key numbers (NIFTY 50, Sensex, NIFTY Midcap 100 and
     Smallcap 100, IBJA gold, USD/INR in place of silver), the NIFTY 50's day range and recent
-    closes, its top three gainers and losers, and today's scheduled events from the day ahead.
+    closes, its top three gainers and losers, and the scheduled events of the edition day (a morning
+    edition) or the next trading day (an evening edition, D-067). Brent replaces gold in its key numbers.
     FII/DII flows are in the caption. The card carries the registration line and the standard
     warning, because an image is often forwarded without its caption. -#}
 {%- set C = tokens.color -%}
@@ -10,8 +11,6 @@
 {%- set MONO = tokens.font.pdf.mono|safe -%}
 {%- set meta = issue.meta -%}
 {%- macro dcls(v) -%}{{ 'up' if (v or 0) > 0 else ('down' if (v or 0) < 0 else 'flat') }}{%- endmacro -%}
-{%- set today_key = meta.weekday[:3] ~ " " ~ date_short.split(" ")[0] ~ " " ~ date_short.split(" ")[1] -%}
-{%- set today = (issue.get("day_ahead") or [])|selectattr("time", "equalto", today_key)|list -%}
 <!DOCTYPE html>
 <html lang="en-IN"><head><meta charset="utf-8"><title>{{ pub.name }} card · {{ date_short }}</title>
 <style>
@@ -64,13 +63,13 @@ p { margin: 0; }
 .foot .mono { margin-top: 10px; font-size: 18px; }
 </style></head>
 <body><div class="wrap">
-<div class="top"><img src="{{ pub.assets.logo_pdf_local }}" alt="Kubeerra logo"><div class="t"><p class="mono">{{ "Morning snapshot" if edition_name == pub.edition_name or edition_name == "Morning edition" else edition_name.split(" · ")[0] }} · {{ meta.weekday }} {{ date_short }}</p><h1>{{ pub.name }}</h1></div></div>
+<div class="top"><img src="{{ pub.assets.logo_pdf_local }}" alt="Kubeerra logo"><div class="t"><p class="mono">{{ snapshot_label }} · {{ meta.weekday }} {{ date_short }}</p><h1>{{ pub.name }}</h1></div></div>
 <div class="rule"></div>
 <p class="mono">India: {{ meta.india_as_of }}</p>
 <p class="headline">{{ issue.snapshot.headline }}</p>
-{%- set ncol = 2 if glance|length in (2, 4) else 3 %}{# four key numbers sit two by two, not three and one #}
+{%- set ncol = 2 if card_glance|length in (2, 4) else 3 %}{# four key numbers sit two by two, not three and one #}
 <table class="grid{{ ' two' if ncol == 2 else '' }}">
-{% for row in glance|batch(ncol) %}
+{% for row in card_glance|batch(ncol) %}
 <tr>{% for t in row %}<td><div><p class="lab">{{ t.get("card_label") or t.label }}</p><p class="sub">{{ t.get("card_sub") or "" }}</p><p class="v">{{ t.value }}</p>{% if t.change_pct is not none %}<p class="c {{ dcls(t.change_pct) }}">{{ t.change_pct|arrow }} {{ t.get("change_prefix", "") }}{{ t.change_pct|pct }}</p>{% endif %}</div></td>{% endfor %}{% for _ in range(ncol - row|length) %}<td></td>{% endfor %}</tr>
 {% endfor %}
 </table>
@@ -119,8 +118,8 @@ p { margin: 0; }
 {% endfor %}</table>
 </div>
 {% endif %}
-{% if today %}
-<div class="today"><p class="mono">Today · {{ today_key }}</p>{% for d in today %}<p class="t">{{ d.event|t }}</p>{% endfor %}<p class="s">Scheduled events, as reported by the sources named in the brief</p></div>
+{% if day_box["items"] %}
+<div class="today"><p class="mono">{{ day_box.label }} · {{ day_box.key }}</p>{% for d in day_box["items"] %}<p class="t">{{ d.event|t }}</p>{% endfor %}<p class="s">Scheduled events, as reported by the sources named in the brief</p></div>
 {% endif %}
 <div class="foot">
 <p class="reg">{{ pub.publisher }}<br>{{ pub.registration.tagline }} · {{ pub.registration.arn }}</p>

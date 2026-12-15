@@ -6,7 +6,7 @@
 {%- set meta = issue.meta -%}
 {%- macro idx(r) -%}{{ r.close|level }} {{ r.change_pct|arrow }} {{ r.change_pct|pct }}{%- endmacro -%}
 *{{ pub.publisher }} · {{ pub.registration.tagline }} · {{ pub.registration.arn }}*
-*{{ pub.name }}*{% if edition_name != pub.edition_name and edition_name != 'Morning edition' %} · {{ edition_name }}{% endif %} · {{ meta.weekday }} {{ date_short }}
+*{{ pub.name }}*{% if edition_name not in (pub.edition_name, 'Morning edition', 'Evening edition') %} · {{ edition_name }}{% endif %} · {{ meta.weekday }} {{ date_short }}
 
 *At a glance*
 {% for item in issue.brief %}
