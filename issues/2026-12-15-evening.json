@@ -13,7 +13,7 @@
     "subject": "Kubeerra Market Brief · Tue 15 Dec: NIFTY 50 down 0.12% as trade-deal gains fade; pharma up"
   },
   "brief": [
-    "The NIFTY 50 fell 0.12% to 25,900.60 and the Sensex 0.17% to 84,459.91 as early gains on the India and US interim trade agreement faded; pharma shares rose and oil and gas fell (Business Standard; Angel One).",
+    "The NIFTY 50 fell 0.12% to 25,900.60 and the Sensex 0.17% to 84,459.91 as early gains on the India and US interim trade agreement faded; the Nifty Bank fell 0.48%, the NIFTY Midcap 100 was little changed (+0.01%) and the Smallcap 100 slipped 0.05%, while pharma shares rose and oil and gas fell (Business Standard; Angel One; Yahoo Finance; Upstox News).",
     "India and the US substantially concluded talks on an interim trade deal under which eligible Indian goods would face a 17% US tariff; government officials cited by Business Standard said signing and entry into force may take three to four months (Business Standard; Kotak Neo).",
     "Foreign institutions bought a net ₹1,742 crore on Mon 14 Dec (provisional; Tuesday's figures were not yet out), and the 10-year G-Sec yield was about 7.19% at midday on Tuesday, below Monday's close of 7.205% (Kotak Neo; Trading Economics; SquawkNews).",
     "IBJA's morning rates put gold at ₹1,25,956 per 10 g, 0.18% below Monday morning's, and silver at ₹1,48,001 per kg, 1.33% lower; Brent settled at $84.78 a barrel on Monday (IBJA; The Nation).",
@@ -41,6 +41,36 @@
         "source": {
           "name": "Business Standard",
           "url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
+        }
+      },
+      {
+        "name": "Nifty Bank",
+        "close": 64081.75,
+        "change": -309.9,
+        "change_pct": -0.48,
+        "source": {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/%5ENSEBANK/"
+        }
+      },
+      {
+        "name": "NIFTY Midcap 100",
+        "close": 62353.2,
+        "change": 6.45,
+        "change_pct": 0.01,
+        "source": {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS/"
+        }
+      },
+      {
+        "name": "NIFTY Smallcap 100",
+        "close": 19825.35,
+        "change": -9.2,
+        "change_pct": -0.05,
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-15-power-grid-infosys-fall-2-sbi-lic-sun-pharma-shares-jump-2/article-205082/"
         }
       }
     ],
@@ -220,8 +250,16 @@
         "change_pct": 1.22
       },
       {
-        "name": "Nifty Healthcare",
+        "name": "Nifty Healthcare Index",
         "change_pct": 1.01
+      },
+      {
+        "name": "NIFTY500 Healthcare",
+        "change_pct": 0.86
+      },
+      {
+        "name": "Nifty Midsmall Financial Services",
+        "change_pct": -1.01
       },
       {
         "name": "Nifty Media",
@@ -255,6 +293,34 @@
         ]
       },
       {
+        "title": "Inflation and rates",
+        "text": "November's retail inflation, released on Monday, was 6.17%, above the RBI's 6% upper limit for a second month (Business Standard). Before the release, Reuters reported that swap markets were pricing in about 60 basis points of further RBI rate rises over the next 12 months. Rate expectations reach bond yields, loan and deposit rates and debt fund valuations.",
+        "source": {
+          "name": "Reuters via Business Recorder",
+          "url": "https://www.brecorder.com/news/40453551/indian-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar"
+        },
+        "also": [
+          {
+            "name": "Business Standard",
+            "url": "https://www.business-standard.com/amp/economy/news/india-retail-inflation-november-2026-cpi-food-inflation-onion-prices-126121400775_1.html"
+          }
+        ]
+      },
+      {
+        "title": "Record trade deficit",
+        "text": "The merchandise trade deficit of $49.6 billion in November was the widest on record, with imports up 45% from a year earlier (Business Standard). A wider gap adds to demand for dollars, which reaches the rupee and imported inflation.",
+        "source": {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/economy/news/india-s-trade-deficit-balloons-to-record-49-6-billion-as-imports-surge-126121401381_1.html"
+        },
+        "also": [
+          {
+            "name": "The Statesman",
+            "url": "https://www.thestatesman.com/business/indias-trade-deficit-widens-to-49-6-billion-in-november-1503674373.html"
+          }
+        ]
+      },
+      {
         "title": "Crude eased in the afternoon",
         "text": "Brent was little changed near $85 a barrel in early afternoon trade, India time, after touching its lowest level since early August last week (Reuters), then traded lower in the late afternoon (Trading Economics). Reuters cited an OPEC report that Saudi output fell more than 10% in November and an IEA forecast of a smaller 2027 surplus, while attacks on tankers around the Strait of Hormuz continued. Crude reaches India through the import bill, the rupee and fuel inflation.",
         "source": {
@@ -278,6 +344,20 @@
       }
     ],
     "global_cues": [
+      {
+        "title": "US stocks fell on Monday",
+        "text": "The S&P 500 fell 1.15% and the Nasdaq Composite 1.18% after an early gain faded, with bank shares among the heaviest weights on worries that higher rates could slow the economy (AP). US moves reach India through overnight risk appetite and foreign fund flows.",
+        "source": {
+          "name": "AP via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+        },
+        "also": [
+          {
+            "name": "AP via WBBB",
+            "url": "https://www.961bbb.com/2026/12/14/the-closing-bell-us-stocks-sink-after-an-early-gain-quickly-evaporates/"
+          }
+        ]
+      },
       {
         "title": "Asian shares fell on Tuesday",
         "text": "DPA said concerns about heavy AI spending and higher borrowing costs weighed on Asian shares; in Seoul, foreign investors sold a net 2.8 trillion won of shares (DPA; Korea JoongAng Daily). Regional moves reach India through shared foreign fund allocations to emerging Asia.",
@@ -585,6 +665,24 @@
         ]
       },
       {
+        "title": "Central bank week",
+        "text": "The ECB and the Bank of England announce decisions on Thursday 17 Dec and the Bank of Japan on Friday 18 Dec (Reuters; Newsquawk). Global rates feed the dollar, bond yields and foreign flows to India.",
+        "source": {
+          "name": "Reuters via Devdiscourse",
+          "url": "https://www.devdiscourse.com/article/international/4019912-graphic-take-five-2026s-last-act"
+        },
+        "also": [
+          {
+            "name": "Newsquawk",
+            "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+          },
+          {
+            "name": "Reuters via Business Recorder",
+            "url": "https://www.brecorder.com/news/40453593/european-shares-edge-lower-as-miners-defence-stocks-drag"
+          }
+        ]
+      },
+      {
         "title": "Oil supply and the Strait of Hormuz",
         "text": "Iran's navy said five tankers caught fire in the Strait of Hormuz on 14 Dec and blamed naval mines; OPEC data showed Saudi output fell more than 10% in November, and the IEA cut its estimate of the 2027 supply surplus by more than a third while still expecting a surplus (Reuters; The Nation). Crude reaches India through the import bill, the rupee and fuel inflation.",
         "source": {
@@ -692,7 +790,48 @@
     ]
   },
   "results": [],
-  "big_movers": [],
+  "big_movers": [
+    {
+      "company": "Petronet LNG",
+      "change_pct": -4.9,
+      "close": 330.9,
+      "reason": "Petronet said in an exchange filing on 14 Dec that QatarEnergy had cut its contracted LNG supply for 2027 to about 5 million tonnes a year from 7.5 million tonnes after damage to its production facilities, citing the Middle East conflict and the blockade of the Strait of Hormuz (Kotak Neo). Imported LNG is fuel and feedstock for city gas, fertiliser and power companies.",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/PETRONET.NS/"
+      },
+      "also": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/stocks/gail-and-petronet-lng-share-prices-fall-up-to-7-percent-intraday-whats-behind-the-sharp-decline"
+        },
+        {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/petronet-lng-shares-fall-5-as-qatar-energy-cuts-2027-lng-supply-by-one-third/article-205048/"
+        }
+      ]
+    },
+    {
+      "company": "GAIL (India)",
+      "change_pct": -7.08,
+      "close": 186.65,
+      "reason": "Fell alongside Petronet LNG after QatarEnergy's cut to Petronet's 2027 supply, and JPMorgan said lower crude prices could hurt margins in GAIL's gas trading business (Kotak Neo; Upstox News). It closed at the day's low (Yahoo Finance).",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GAIL.NS/"
+      },
+      "also": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/stocks/gail-and-petronet-lng-share-prices-fall-up-to-7-percent-intraday-whats-behind-the-sharp-decline"
+        },
+        {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/gail-shares-decline-7-as-analysts-flag-margin-concerns-here-s-what-investors-need-to-know/article-205053/"
+        }
+      ]
+    }
+  ],
   "corporate_actions": {
     "window": "Wed 16 Dec to Wed 23 Dec",
     "headline": "GAIL's board meets on 16 Dec to consider an interim dividend, and Bosch's record date for its split and bonus is 23 Dec",
@@ -766,29 +905,8 @@
     {
       "topic": "Corporate",
       "relevance": "Sector",
-      "headline": "GAIL and Petronet LNG shares fell after QatarEnergy cut Petronet's contracted LNG supply for 2027 by a third",
-      "what": "In an exchange filing on 14 Dec, Petronet said QatarEnergy had cut its contracted supply for 2027 to about 5 million tonnes a year from 7.5 million tonnes after damage to its production facilities, citing the Middle East conflict and the blockade of the Strait of Hormuz (Kotak Neo). In midday trade on 15 Dec, GAIL was 5.66% lower and Petronet 3.05% lower (Kotak Neo).",
-      "why": "Imported LNG is fuel and feedstock for city gas, fertiliser and power companies, so lower contracted volumes reach their costs and India's energy import bill.",
-      "source": {
-        "name": "Kotak Neo",
-        "url": "https://www.kotakneo.com/news/stocks/gail-and-petronet-lng-share-prices-fall-up-to-7-percent-intraday-whats-behind-the-sharp-decline"
-      },
-      "also": [
-        {
-          "name": "Upstox News",
-          "url": "https://upstox.com/news/market-news/stocks/yatra-ixigo-ultra-tech-cement-l-and-t-among-buzzing-stocks-as-sensex-drops-200-pts-nifty-below-25-900/article-205057/"
-        },
-        {
-          "name": "Kotak Neo",
-          "url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-15-l-and-t-ultratech-cement-tata-steel-m-and-m-petronet-lng-apollo-hospitals-gmr-airports-and-more/"
-        }
-      ]
-    },
-    {
-      "topic": "Corporate",
-      "relevance": "Sector",
-      "headline": "Vodafone Idea shares rose after SBI issued a loan sanction letter for its ₹35,000 crore funding plan",
-      "what": "Vodafone Idea is seeking ₹35,000 crore (₹25,000 crore funded and ₹10,000 crore non-funded) from an SBI-led group of lenders to support ₹45,000 crore of capital spending over three years; sanction letters from the other lenders are still awaited (Kotak Neo; Business Standard). The shares rose as much as 4.85% to ₹11.89 in intraday trade on 15 Dec (Business Standard).",
+      "headline": "Vodafone Idea shares closed higher after SBI issued a loan sanction letter for its ₹35,000 crore funding plan",
+      "what": "Vodafone Idea is seeking ₹35,000 crore (₹25,000 crore funded and ₹10,000 crore non-funded) from an SBI-led group of lenders to support ₹45,000 crore of capital spending over three years; sanction letters from the other lenders are still awaited (Kotak Neo; Business Standard). The shares closed 1.41% higher at ₹11.50 on 15 Dec, after rising as much as 4.85% to ₹11.89 during the session (Yahoo Finance; Business Standard).",
       "why": "The loans add to public sector banks' exposure to telecom, and network spending reaches orders for equipment suppliers.",
       "source": {
         "name": "Kotak Neo",
@@ -798,6 +916,10 @@
         {
           "name": "Business Standard",
           "url": "https://www.business-standard.com/markets/news/vodafone-idea-share-price-snaps-5-day-losing-run-jumps-5-what-s-driving-the-stock-126121500506_1.html"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/IDEA.NS/"
         }
       ]
     },
@@ -1150,10 +1272,38 @@
         }
       },
       {
+        "text": "Large and mid cap funds took a net ₹1,264 crore against ₹8,484 crore in October; small cap (₹5,258 crore) and mid cap (₹3,801 crore) funds took the most among equity categories, while large cap funds had net outflows of ₹3,521 crore (Cafemutual).",
+        "source": {
+          "name": "Cafemutual",
+          "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+        }
+      },
+      {
         "text": "Hybrid funds took a net ₹2,783 crore, with arbitrage funds taking ₹5,845 crore, while balanced advantage and dynamic asset allocation funds had net outflows of ₹1,837 crore and equity savings funds of ₹817 crore (Cafemutual).",
         "source": {
           "name": "Cafemutual",
           "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+        }
+      },
+      {
+        "text": "Gold ETFs took a net ₹9,076.77 crore and silver ETFs ₹9,278.28 crore in November, against ₹3,474.03 crore and ₹3,092.22 crore in October, while equity ETFs had net outflows of ₹824.53 crore and index funds of ₹1,801.11 crore (Upstox News).",
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/personal-finance/mutual-funds/amfi-november-2026-data-equity-inflows-fall-79-to-rs-6-929-crore-as-aum-rises-to-rs-88-89-lakh-crore/article-204792/"
+        }
+      },
+      {
+        "text": "New SIP registrations (49.62 lakh) were fewer than SIP accounts discontinued or matured (50.87 lakh) in November (Cafemutual).",
+        "source": {
+          "name": "Cafemutual",
+          "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+        }
+      },
+      {
+        "text": "Folios rose by 17.87 lakh to 28.96 crore in November, and AMFI's note says passive funds added the most, 7.51 lakh (AMFI).",
+        "source": {
+          "name": "AMFI monthly note",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
         }
       },
       {
@@ -1474,6 +1624,18 @@
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
     },
     {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5ENSEBANK/"
+    },
+    {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS/"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-15-power-grid-infosys-fall-2-sbi-lic-sun-pharma-shares-jump-2/article-205082/"
+    },
+    {
       "name": "Angel One",
       "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-15-2026-sun-pharma-and-sbi-life-gain-while-infosys-drops-over-2"
     },
@@ -1534,8 +1696,32 @@
       "url": "https://www.brecorder.com/news/40453690/us-india-trade-deal-to-lift-indian-rupee-ballooning-trade-deficit-dollar-pose-risks"
     },
     {
+      "name": "Reuters via Business Recorder",
+      "url": "https://www.brecorder.com/news/40453551/indian-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar"
+    },
+    {
+      "name": "Business Standard",
+      "url": "https://www.business-standard.com/amp/economy/news/india-retail-inflation-november-2026-cpi-food-inflation-onion-prices-126121400775_1.html"
+    },
+    {
+      "name": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/india-s-trade-deficit-balloons-to-record-49-6-billion-as-imports-surge-126121401381_1.html"
+    },
+    {
+      "name": "The Statesman",
+      "url": "https://www.thestatesman.com/business/indias-trade-deficit-widens-to-49-6-billion-in-november-1503674373.html"
+    },
+    {
       "name": "Reuters via The Star",
       "url": "https://www.thestar.com.my/business/business-news/2026/12/15/oil-little-changed-on-surplus-concerns-even-as-saudi-arabia-cuts-output"
+    },
+    {
+      "name": "AP via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+    },
+    {
+      "name": "AP via WBBB",
+      "url": "https://www.961bbb.com/2026/12/14/the-closing-bell-us-stocks-sink-after-an-early-gain-quickly-evaporates/"
     },
     {
       "name": "DPA via Yahoo Finance",
@@ -1556,10 +1742,6 @@
     {
       "name": "Business Standard",
       "url": "https://www.business-standard.com/economy/news/inflation-data-india-eu-trade-deal-fta-pmi-forex-reserves-modi-visit-cpi-126121400204_1.html"
-    },
-    {
-      "name": "AP via Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
     },
     {
       "name": "Ad-hoc News",
@@ -1598,10 +1780,6 @@
       "url": "https://www.thestandard.com.hk/finance/article/351427/Hang-Seng-Index-narrows-losses-in-afternoon-on-Tuesday-MiniMax-down-12-percent"
     },
     {
-      "name": "AP via WBBB",
-      "url": "https://www.961bbb.com/2026/12/14/the-closing-bell-us-stocks-sink-after-an-early-gain-quickly-evaporates/"
-    },
-    {
       "name": "Trading Economics",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
@@ -1616,6 +1794,10 @@
     {
       "name": "Reuters via Business Recorder",
       "url": "https://www.brecorder.com/news/40453726/gold-prices-climb-with-us-inflation-data-in-focus"
+    },
+    {
+      "name": "Reuters via Devdiscourse",
+      "url": "https://www.devdiscourse.com/article/international/4019912-graphic-take-five-2026s-last-act"
     },
     {
       "name": "Reuters via Euronext",
@@ -1642,8 +1824,24 @@
       "url": "https://patnapress.com/gold-silver-prices-today-december-15-2026/"
     },
     {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/PETRONET.NS/"
+    },
+    {
       "name": "Kotak Neo",
       "url": "https://www.kotakneo.com/news/stocks/gail-and-petronet-lng-share-prices-fall-up-to-7-percent-intraday-whats-behind-the-sharp-decline"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/stocks/petronet-lng-shares-fall-5-as-qatar-energy-cuts-2027-lng-supply-by-one-third/article-205048/"
+    },
+    {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/GAIL.NS/"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/stocks/gail-shares-decline-7-as-analysts-flag-margin-concerns-here-s-what-investors-need-to-know/article-205053/"
     },
     {
       "name": "PSU Connect",
@@ -1675,15 +1873,19 @@
     },
     {
       "name": "Kotak Neo",
-      "url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-15-l-and-t-ultratech-cement-tata-steel-m-and-m-petronet-lng-apollo-hospitals-gmr-airports-and-more/"
-    },
-    {
-      "name": "Kotak Neo",
       "url": "https://www.kotakneo.com/news/stocks/vodafone-idea-share-price-rises-over-3-percent-in-early-trade-after-sbi-issues-loan-sanction-letter-for-rs-35000-crore-funding-package"
     },
     {
       "name": "Business Standard",
       "url": "https://www.business-standard.com/markets/news/vodafone-idea-share-price-snaps-5-day-losing-run-jumps-5-what-s-driving-the-stock-126121500506_1.html"
+    },
+    {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IDEA.NS/"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-15-l-and-t-ultratech-cement-tata-steel-m-and-m-petronet-lng-apollo-hospitals-gmr-airports-and-more/"
     },
     {
       "name": "PTI via ThePrint",
@@ -1808,6 +2010,10 @@
     {
       "name": "Ventura Securities",
       "url": "https://www.venturasecurities.com/blog/fo-expiry-dates-in-december-2026-nse-bse-and-mcx-calendar/"
+    },
+    {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5ENSEI/"
     }
   ],
   "technicals": {
@@ -1816,9 +2022,9 @@
     "items": [
       {
         "index": "NIFTY 50",
-        "open": null,
-        "high": null,
-        "low": null,
+        "open": 26017.2,
+        "high": 26050.2,
+        "low": 25815.25,
         "close": 25900.6,
         "prev_close": 25931.5,
         "change_pct": -0.12,
@@ -1828,8 +2034,26 @@
         "sessions": 236,
         "pe": null,
         "source": {
-          "name": "Market-close report",
-          "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-15-2026-sun-pharma-and-sbi-life-gain-while-infosys-drops-over-2"
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/%5ENSEI/"
+        }
+      },
+      {
+        "index": "Nifty Bank",
+        "open": 64519.7,
+        "high": 64843.45,
+        "low": 63950.05,
+        "close": 64081.75,
+        "prev_close": 64391.65,
+        "change_pct": -0.48,
+        "sma20": 63731.16,
+        "sma50": 59307.49,
+        "sma200": 57022.0,
+        "sessions": 236,
+        "pe": null,
+        "source": {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/%5ENSEBANK/"
         }
       }
     ],
@@ -1927,11 +2151,11 @@
         }
       ],
       "source": {
-        "name": "NSE daily index files",
-        "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-15-2026-sun-pharma-and-sbi-life-gain-while-infosys-drops-over-2"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI/"
       }
     },
-    "sources_label": "NSE daily index files; Angel One's market-close report for 15 Dec",
-    "note": "Levels from NSE's daily index files; the 15 Dec level is from Angel One's market-close report, until NSE publishes its file. Averages are simple averages of the last 20, 50 and 200 closes, calculated by Kubeerra. These describe where prices have been; they are not a forecast, a signal or a recommendation."
+    "sources_label": "NSE daily index files; Yahoo Finance's closing quotes for 15 Dec",
+    "note": "Levels from NSE's daily index files; the 15 Dec levels are Yahoo Finance's closing quotes (the NIFTY 50's close also from Business Standard and Angel One), until NSE publishes its file. Averages are simple averages of the last 20, 50 and 200 closes, calculated by Kubeerra. These describe where prices have been; they are not a forecast, a signal or a recommendation."
   }
 }

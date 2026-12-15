@@ -17,12 +17,14 @@ times, not data stamps). Gmail summary about 43 KB; PDF 14 pages, disclosures on
   time). The 14 Dec history rows now come from NSE's 14 Dec file, replacing the earlier outlet
   rows; the 15 Dec NIFTY 50 row comes from Angel One's market-close report (`--outlet`), and it
   passed the previous-close check. A later run should add NSE's 15 Dec file to replace it.
-- **Nifty Bank, NIFTY Midcap 100, NIFTY Smallcap 100 and India VIX:** no 15 Dec close that could
-  be sourced and cross-checked, so they are left out of the snapshot, the key numbers and the
-  technical snapshot. The key numbers show four tiles, not six (email and PDF: NIFTY 50, Sensex,
-  IBJA gold, USD/INR; card: NIFTY 50, Sensex, Brent, USD/INR).
-- **Sectors:** Angel One's four reported sector moves only (pharma, healthcare, media, oil and
-  gas); no full NSE sector scoreboard.
+- **Nifty Bank, NIFTY Midcap 100 and NIFTY Smallcap 100** (restored after the owner's review, see
+  below): Yahoo Finance's closing quotes ("At close", about 3:41 PM), each matching the stored
+  14 Dec close plus its points change; the Midcap 100 change matches Upstox News and Business
+  Standard (+0.01%), the Smallcap 100 close matches Upstox News, and Nifty Bank also matched
+  5paisa's page (not cited: the site links to grey market premium content). The NIFTY 50's open,
+  high and low also come from Yahoo Finance. India VIX is not shown, as in the morning edition.
+- **Sectors:** Angel One's NSE sectoral indices table (three up, three down), as in the morning
+  edition; no full NSE scoreboard until NSE's file is out.
 - **USD/INR:** Monday's close of 92.17 (PTI), dated "14 Dec" in every format; Tuesday's close was
   not yet published. The rupee's opening (91.95) and early trade (92.02) are in the detail line.
 - **FII and DII:** Monday 14 Dec, provisional, dated as such.
@@ -116,9 +118,50 @@ scheme-performance, disclosure or link breaches.
     EUIN is in the full disclosures. The Gmail logo is a hosted image, not a link (D-039 is not
     affected); a saved Gmail draft attaches the logo instead (D-064).
 
+## Owner's review at 4:52 PM and the completeness pass (D-068)
+
+The owner compared the morning and evening WhatsApp cards: the evening card had lost the NIFTY
+Midcap 100 and Smallcap 100. Index and stock closes must always reflect the latest session, other
+figures may be the previous day's where appropriate, and completeness matters more than an
+earlier delivery. A section-by-section comparison with the morning edition (client edition 028)
+found, and this pass fixed:
+
+- Snapshot and key numbers: Nifty Bank, Midcap 100 and Smallcap 100 added (five indices, six key
+  numbers, the card with Midcap and Smallcap and Brent in place of gold); Nifty Bank added to the
+  technical snapshot; the At a glance bullet names the broader indices.
+- Sectors: six instead of four (Angel One's table).
+- Market drivers: "Inflation and rates" and "Record trade deficit" restored from the morning
+  edition (still current); global cue "US stocks fell on Monday" and global event "Central bank
+  week" restored, the event dated Thursday 17 and Friday 18 Dec.
+- Big movers: Petronet LNG (−4.90%, ₹330.90) and GAIL (−7.08%, ₹186.65), at Yahoo Finance's
+  closes, with the QatarEnergy supply cut as the reason (Kotak Neo; Upstox News); the GAIL and
+  Petronet story, which gave midday prices, was folded into them.
+- Vodafone Idea: the story now gives its close (+1.41% at ₹11.50) as well as the intraday high.
+- Fund corner: the morning edition's four highlights (gold and silver ETFs, SIP registrations,
+  large and mid cap flows, folios) added to the evening's three.
+- Not restored: the morning edition named sixteen new fund offers without a riskometer level,
+  which D-042 does not allow; the evening edition names the seven with riskometers from their fund
+  houses and counts the rest. `checks/check_issue.py` now fails an issue that names an offer
+  without one, or whose snapshot or technical snapshot lacks a required index.
+- Stock closes: Angel One's movers table and Yahoo Finance agree (Infosys −2.11% at ₹1,164.10,
+  Power Grid −1.77% at ₹263.50); Upstox's later "Top gainers and losers" article gave other
+  percentages for the same stocks and is not used for stock closes.
+
+A fresh fact-checker verified every restored figure against its source (Yahoo Finance's closing
+quotes, Angel One's sectoral table, Kotak Neo, Upstox News, Business Standard, AP, Newsquawk, AMFI,
+Cafemutual): all numbers and dates confirmed. Two sentences were corrected: GAIL's reason now adds
+JPMorgan's comment that lower crude prices could hurt margins in its gas trading business (Kotak
+Neo; Upstox News), with "closed at the day's low" credited to Yahoo Finance only; and "Inflation
+and rates" now says Reuters reported the swap-market pricing before the CPI release. Notes: Yahoo's
+"Previous close" field on the NIFTY 50 and Nifty Bank pages was one session stale (its change
+figures were right); Upstox's article misprints the Midcap 100 close as 62,399; Nifty Bank's
+15 Dec figures rest on Yahoo Finance alone (5paisa agreed, uncited), so the technical note says so.
+
 ## Pages that could not be opened
 
-- nsearchives.nseindia.com (`ind_close_all_15122026.csv`): client error, and shell timeouts.
+- nsearchives.nseindia.com (`ind_close_all_15122026.csv` and `sec_bhavdata_full_15122026.csv`): client error up to about 5:10 PM (not yet published), and shell timeouts.
+- Yahoo Finance's Smallcap 100 quote page (^CNXSC): the fetch service's rate limit, twice; Upstox News and Business Standard were used instead.
+- The built-in browser could not be added to this conversation.
 - niftyindices.com: shell timeouts.
 - Moneycontrol, Mint and CNBC-TV18 refuse automated access; they were not used and not worked
   around.

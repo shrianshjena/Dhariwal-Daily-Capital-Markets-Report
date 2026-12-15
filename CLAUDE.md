@@ -46,6 +46,9 @@ It is NOT a SEBI-registered Investment Adviser, Research Analyst or PMS provider
 - Every figure comes from a page fetched that day, with its date and time recorded in the
   issue file. Never write a number from memory. Cross-check headline numbers with a
   second source. Label provisional data (FII/DII) as provisional.
+- Index and stock closes always come from the session just ended and are never left out
+  (D-068); other figures not yet published may be the previous session's, labelled with their
+  date.
 - Summarise news in our own words and name the source; never copy article text or images.
 - Links in what readers receive go only to kubeerra.com blog posts and service or disclosure
   pages, plus the firm's email address (D-039). Outside sources are named, never linked; their

@@ -411,6 +411,25 @@ def main():
         if not mt:
             warns.append("no gold and silver section: use IBJA's rates from ibjarates.com, a reputable outlet "
                           "quoting IBJA, or data/ibja-rates.csv labelled with their date")
+        # Completeness (owner, 15 Dec 2026; D-068): index closes from the session just ended are never
+        # left out, and a new fund offer is named only with its riskometer (D-042).
+        have = {r["name"].lower() for r in issue["snapshot"]["indices"]}
+        missing = [n for n in ("NIFTY 50", "BSE Sensex", "Nifty Bank", "NIFTY Midcap 100", "NIFTY Smallcap 100")
+                   if n.lower() not in have]
+        if missing:
+            fails.append("snapshot is missing " + ", ".join(missing) + ": index closes are never left out "
+                         "(D-068); take them from official closing data (docs/AGENT_RULES.md), add them with "
+                         "render/technicals.py add --outlet, then run render/technicals.py compute")
+        tech = {t["index"].lower() for t in (tc or {}).get("items", [])}
+        missing = [n for n in ("NIFTY 50", "Nifty Bank") if n.lower() not in tech]
+        if missing:
+            fails.append("technical snapshot is missing " + ", ".join(missing) + " (D-068)")
+        if len((issue.get("sectors") or {}).get("items") or []) < 6:
+            warns.append("fewer than six sector indices; take them from NSE's file or Angel One's sectoral table")
+        unrated = [n["scheme"] for n in (issue["mf"].get("nfos") or []) if not n.get("riskometer")]
+        if unrated:
+            fails.append("new fund offers named without a riskometer level (D-042): " + ", ".join(unrated)
+                         + "; count them in nfo_summary instead")
 
     lines = [f"Suggested subject: {subject}", "", f"# Checks for {stem}", ""]
     lines += [f"- FAIL: {f}" for f in fails] + [f"- WARN: {w}" for w in warns]

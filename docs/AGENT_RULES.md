@@ -16,8 +16,20 @@
     `technicals.py add --outlet`. In the evening run (D-067) the file is usually not out yet:
     use market-close reports posted from about 3:40 PM, because reports posted right after the
     3:30 PM close can carry pre-close levels (on 15 Dec 2026 Upstox's wrap showed the NIFTY 50 at
-    25,939.65 against a settled close of 25,900.60). Nifty Bank, Midcap 100 and Smallcap 100
-    closes are often missing from early reports: leave an index out rather than estimate it.
+    25,939.65 against a settled close of 25,900.60). Index closes are never left out (D-068):
+    when NSE's file is not out, take each index's close, points change, percent change, open,
+    high and low from its Yahoo Finance quote page ("At close", about 3:40 PM: ^NSEI, ^NSEBANK,
+    NIFTY_MIDCAP_100.NS, ^CNXSC) and confirm the close with a second outlet: Upstox's "Top
+    gainers and losers" article gives the Midcap 100 and Smallcap 100 closes, Angel One's gives
+    the NSE sectoral indices table, Business Standard's live blog the percent changes. The fetch
+    tool can return a stored copy of a quote page from an earlier day: check the quote's date and,
+    if it is old, fetch the same address with a query string such as ?d=YYYYMMDD. Yahoo limits
+    rapid fetches, so open one Yahoo page at a time. 5paisa's market pages carry the same closing
+    data, but the site links to grey market premium content, so it is not cited.
+  - Stock closes: use official closing prices. On 15 Dec 2026 Angel One's movers table and Yahoo
+    Finance agreed (Infosys −2.11% at ₹1,164.10), while Upstox's later "Top gainers and losers"
+    article gave different percentages for the same stocks, so check movers' closes on Yahoo
+    Finance ("At close") and never use a midday or intraday price where a close exists.
   - IBJA gold and silver: ibjarates.com (or search "ibjarates.com IBJA gold silver rates" and
     open it from the results). The page's two history tables are AM then PM; IBJA's linked
     30-day PDF labels them. Units: gold per 10 g, silver per kg, without GST and making charges.

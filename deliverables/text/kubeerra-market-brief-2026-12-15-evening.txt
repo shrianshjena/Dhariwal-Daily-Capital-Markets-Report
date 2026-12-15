@@ -5,9 +5,11 @@ India: Close, Tue 15 Dec 2026 · Global: Closes, Asia Tue 15 Dec, Europe and US 
 AT A GLANCE
 NIFTY 50                   25,900.60  ▼ −0.12%
 Sensex                     84,459.91  ▼ −0.17%
+NIFTY Midcap 100           62,353.20  ▲ +0.01%
+NIFTY Smallcap 100         19,825.35  ▼ −0.05%
 Gold 24K · ₹/10 g · IBJA AM, 15 Dec     ₹1,25,956  ▼ −0.18%
 USD/INR · 14 Dec               92.17  ▲ Rupee +0.37%
-- The NIFTY 50 fell 0.12% to 25,900.60 and the Sensex 0.17% to 84,459.91 as early gains on the India and US interim trade agreement faded; pharma shares rose and oil and gas fell (Business Standard; Angel One).
+- The NIFTY 50 fell 0.12% to 25,900.60 and the Sensex 0.17% to 84,459.91 as early gains on the India and US interim trade agreement faded; the Nifty Bank fell 0.48%, the NIFTY Midcap 100 was little changed (+0.01%) and the Smallcap 100 slipped 0.05%, while pharma shares rose and oil and gas fell (Business Standard; Angel One; Yahoo Finance; Upstox News).
 - India and the US substantially concluded talks on an interim trade deal under which eligible Indian goods would face a 17% US tariff; government officials cited by Business Standard said signing and entry into force may take three to four months (Business Standard; Kotak Neo).
 - Foreign institutions bought a net ₹1,742 crore on Mon 14 Dec (provisional; Tuesday's figures were not yet out), and the 10-year G-Sec yield was about 7.19% at midday on Tuesday, below Monday's close of 7.205% (Kotak Neo; Trading Economics; SquawkNews).
 - IBJA's morning rates put gold at ₹1,25,956 per 10 g, 0.18% below Monday morning's, and silver at ₹1,48,001 per kg, 1.33% lower; Brent settled at $84.78 a barrel on Monday (IBJA; The Nation).
@@ -18,7 +20,7 @@ IN THIS ISSUE
 2. Market drivers: What is driving markets, How global markets reach India, Events and data ahead
 3. Global markets: The US session, World markets, Global events
 4. Gold and silver: Gold and silver prices
-5. Companies: Corporate actions, IPO desk, More news
+5. Companies: Big movers, Corporate actions, IPO desk, More news
 6. Mutual funds: Mutual fund corner, Talk to us, Learn
 7. Calendar: Day ahead
 Important disclosures (at the end)
@@ -32,8 +34,11 @@ Indian indices, the day's biggest movers, levels, sectors, flows and the rupee
 The NIFTY 50 ended 0.12% lower at 25,900.60 as early gains on the India and US trade agreement faded; pharma rose and oil and gas fell
 NIFTY 50               25,900.60     −30.90   −0.12%
 BSE Sensex             84,459.91    −142.64   −0.17%
+Nifty Bank             64,081.75    −309.90   −0.48%
+NIFTY Midcap 100       62,353.20      +6.45   +0.01%
+NIFTY Smallcap 100     19,825.35      −9.20   −0.05%
 Breadth on the NSE: 1,736 advanced, 1,883 declined.
-Data as of Close, Tue 15 Dec 2026. Sources: Business Standard
+Data as of Close, Tue 15 Dec 2026. Sources: Business Standard, Yahoo Finance, Upstox News
 
 1.2 · TOP GAINERS AND LOSERS
 NIFTY 50, Close, Tue 15 Dec 2026. Ranked by change on the day; not a recommendation.
@@ -49,15 +54,17 @@ Sources: Angel One, ChiniMandi, Upstox News
 
 1.3 · TECHNICAL SNAPSHOT
 The NIFTY 50 closed above its 20-day, 50-day and 200-day averages
+NIFTY 50 on 15 Dec 2026: opened 26,017.20, low 25,815.25, high 26,050.20, closed 25,900.60.
 NIFTY 50: close 25,900.60; 20-day average 25,747.26 (close +0.60%); 50-day average 24,369.27 (close +6.28%); 200-day average 24,008.02 (close +7.88%).
+Nifty Bank: close 64,081.75; 20-day average 63,731.16 (close +0.55%); 50-day average 59,307.49 (close +8.05%); 200-day average 57,022.00 (close +12.38%).
 NIFTY 50 over the last 22 closes (13 Nov to 15 Dec): lowest 25,144.30, highest 26,150.55, latest 25,900.60.
-Levels from NSE's daily index files; the 15 Dec level is from Angel One's market-close report, until NSE publishes its file. Averages are simple averages of the last 20, 50 and 200 closes, calculated by Kubeerra. These describe where prices have been; they are not a forecast, a signal or a recommendation.
-Source: NSE daily index files; Angel One's market-close report for 15 Dec
+Levels from NSE's daily index files; the 15 Dec levels are Yahoo Finance's closing quotes (the NIFTY 50's close also from Business Standard and Angel One), until NSE publishes its file. Averages are simple averages of the last 20, 50 and 200 closes, calculated by Kubeerra. These describe where prices have been; they are not a forecast, a signal or a recommendation.
+Source: NSE daily index files; Yahoo Finance's closing quotes for 15 Dec
 
 1.4 · SECTOR SCOREBOARD
 Pharma (+1.22%) and healthcare (+1.01%) rose, while oil and gas (−1.26%) and media (−1.17%) fell
-Strongest: Nifty Pharma +1.22%; Nifty Healthcare +1.01%
-Weakest: Nifty Oil & Gas −1.26%; Nifty Media −1.17%
+Strongest: Nifty Pharma +1.22%; Nifty Healthcare Index +1.01%; NIFTY500 Healthcare +0.86%
+Weakest: Nifty Oil & Gas −1.26%; Nifty Media −1.17%; Nifty Midsmall Financial Services −1.01%
 Change on the day, Close, Tue 15 Dec 2026. Source: Angel One
 
 1.5 · FLOWS, RUPEE AND BONDS
@@ -76,10 +83,13 @@ Crude and other local factors, how global markets reach India, and the events an
 2.1 · WHAT IS DRIVING MARKETS
 The rupee opened stronger after the trade deal, while Asian shares fell and the dollar held near a one-year high
 - The rupee near 92: The rupee opened stronger, near 92 a dollar, on Tuesday after the trade agreement (Business Standard; PTI). Reuters quoted MUFG's Lloyd Chan as saying the deal gives the rupee another boost, on top of equity inflows and lower oil. A firmer rupee lowers the rupee cost of imports such as crude and gold. (Business Standard, Reuters via Business Recorder)
+- Inflation and rates: November's retail inflation, released on Monday, was 6.17%, above the RBI's 6% upper limit for a second month (Business Standard). Before the release, Reuters reported that swap markets were pricing in about 60 basis points of further RBI rate rises over the next 12 months. Rate expectations reach bond yields, loan and deposit rates and debt fund valuations. (Reuters via Business Recorder, Business Standard)
+- Record trade deficit: The merchandise trade deficit of $49.6 billion in November was the widest on record, with imports up 45% from a year earlier (Business Standard). A wider gap adds to demand for dollars, which reaches the rupee and imported inflation. (Business Standard, The Statesman)
 - Crude eased in the afternoon: Brent was little changed near $85 a barrel in early afternoon trade, India time, after touching its lowest level since early August last week (Reuters), then traded lower in the late afternoon (Trading Economics). Reuters cited an OPEC report that Saudi output fell more than 10% in November and an IEA forecast of a smaller 2027 surplus, while attacks on tankers around the Strait of Hormuz continued. Crude reaches India through the import bill, the rupee and fuel inflation. (Reuters via The Star, Trading Economics)
 - Foreign flows: Kotak Neo's Anindya Banerjee told Business Standard the trade deal's benefits could show up in capital flows before they show in trade data. Foreign flows affect demand for large-cap shares and the supply of dollars for the rupee. (Business Standard)
 
 2.2 · HOW GLOBAL MARKETS REACH INDIA
+- US stocks fell on Monday: The S&P 500 fell 1.15% and the Nasdaq Composite 1.18% after an early gain faded, with bank shares among the heaviest weights on worries that higher rates could slow the economy (AP). US moves reach India through overnight risk appetite and foreign fund flows. (AP via Yahoo Finance, AP via WBBB)
 - Asian shares fell on Tuesday: DPA said concerns about heavy AI spending and higher borrowing costs weighed on Asian shares; in Seoul, foreign investors sold a net 2.8 trillion won of shares (DPA; Korea JoongAng Daily). Regional moves reach India through shared foreign fund allocations to emerging Asia. (DPA via Yahoo Finance, Korea JoongAng Daily)
 - The dollar near a one-year high: The dollar held near a one-year high after St. Louis Fed President Alberto Musalem said further rate rises were needed (DPA); Reuters put the dollar index just below 106, up 1.5% this month. The dollar reaches India through the rupee and foreign portfolio flows. (DPA via Yahoo Finance, Reuters via Business Recorder)
 
@@ -119,6 +129,7 @@ Sources: AP via Yahoo Finance, Ad-hoc News, AP via KSAT, Longbridge, Korea Joong
 
 3.3 · GLOBAL EVENTS
 - The Fed and its next steps: The Fed raised its target range by a quarter point to 4.00% to 4.25% on 9 Dec by a 12-0 vote (Federal Reserve), and St. Louis Fed President Alberto Musalem said further rises were needed through the spring (Reuters). US rates reach India through Treasury yields, the dollar and foreign flows. (Federal Reserve, Reuters via Business Recorder)
+- Central bank week: The ECB and the Bank of England announce decisions on Thursday 17 Dec and the Bank of Japan on Friday 18 Dec (Reuters; Newsquawk). Global rates feed the dollar, bond yields and foreign flows to India. (Reuters via Devdiscourse, Newsquawk, Reuters via Business Recorder)
 - Oil supply and the Strait of Hormuz: Iran's navy said five tankers caught fire in the Strait of Hormuz on 14 Dec and blamed naval mines; OPEC data showed Saudi output fell more than 10% in November, and the IEA cut its estimate of the 2027 supply surplus by more than a third while still expecting a surplus (Reuters; The Nation). Crude reaches India through the import bill, the rupee and fuel inflation. (Reuters via Euronext, The Nation (Thailand))
 
 ============================================================
@@ -142,14 +153,19 @@ PART 5 OF 7 · COMPANIES
 Results, big single-day moves, corporate actions, IPOs and other news
 ============================================================
 
-5.1 · CORPORATE ACTIONS
+5.1 · BIG MOVERS
+- Petronet LNG: −4.90%. Petronet said in an exchange filing on 14 Dec that QatarEnergy had cut its contracted LNG supply for 2027 to about 5 million tonnes a year from 7.5 million tonnes after damage to its production facilities, citing the Middle East conflict and the blockade of the Strait of Hormuz (Kotak Neo). Imported LNG is fuel and feedstock for city gas, fertiliser and power companies. (Yahoo Finance, Kotak Neo, Upstox News)
+- GAIL (India): −7.08%. Fell alongside Petronet LNG after QatarEnergy's cut to Petronet's 2027 supply, and JPMorgan said lower crude prices could hurt margins in GAIL's gas trading business (Kotak Neo; Upstox News). It closed at the day's low (Yahoo Finance). (Yahoo Finance, Kotak Neo, Upstox News)
+Reported moves and reasons; not a recommendation.
+
+5.2 · CORPORATE ACTIONS
 GAIL's board meets on 16 Dec to consider an interim dividend, and Bosch's record date for its split and bonus is 23 Dec
 - Wed 16 Dec (board meeting); Tue 22 Dec (record date, if approved): GAIL (India), Board meeting to consider an interim dividend for FY27; no amount has been announced; the record date applies only if the board approves the dividend. Source: Kotak Neo, PSU Connect
 - Wed 16 Dec (board meeting): Patanjali Foods, Board meeting to consider a share buyback. Source: Kotak Neo
 - Wed 23 Dec (record date): Bosch, Stock split 1:5 (one ₹10 share into five ₹2 shares) and bonus issue 3:1; 44,24,41,500 bonus shares, with deemed allotment on 24 Dec. Source: Angel One, Kotak Neo
 Reported dates only; not a recommendation.
 
-5.2 · IPO DESK
+5.3 · IPO DESK
 Atomberg was subscribed 111.20 times and OYO 1.60 times by mid-afternoon on the final day; Mehta Hitech and Milestone Gears listed above their issue prices
 
 Atomberg Technologies (Closed)
@@ -224,22 +240,17 @@ Opens Thu 17 Dec, closes Mon 21 Dec; price band ₹774 to ₹819 a share; ₹306
 Source: Angel One
 Facts only. Kubeerra does not give views on IPO applications.
 
-5.3 · MORE NEWS
+5.4 · MORE NEWS
 
 [Policy · Market-wide] India and the US substantially concluded talks on an interim trade deal that sets a 17% US tariff on eligible Indian goods
 The two governments announced the substantial conclusion of the agreement at the G20 summit in Florida on Monday, US time. Once it takes effect, eligible Indian goods face a 17% US tariff and about $16 billion of exports in more than 1,850 product categories are exempt from additional tariffs (Kotak Neo; The Tribune). According to the US Trade Representative, India will remove or reduce tariffs on all US industrial goods and a wide range of US food and farm products; India's Commerce Department said dairy, meat, poultry, maize and fuel ethanol remain protected. Government officials cited by Business Standard said signing and entry into force may take three to four months.
 Why it matters: US tariff levels reach the earnings of export sectors such as textiles, gems and jewellery and marine products. Export receipts and foreign inflows reach the rupee.
 Source: Business Standard, Kotak Neo, The Tribune
 
-[Corporate · Sector] GAIL and Petronet LNG shares fell after QatarEnergy cut Petronet's contracted LNG supply for 2027 by a third
-In an exchange filing on 14 Dec, Petronet said QatarEnergy had cut its contracted supply for 2027 to about 5 million tonnes a year from 7.5 million tonnes after damage to its production facilities, citing the Middle East conflict and the blockade of the Strait of Hormuz (Kotak Neo). In midday trade on 15 Dec, GAIL was 5.66% lower and Petronet 3.05% lower (Kotak Neo).
-Why it matters: Imported LNG is fuel and feedstock for city gas, fertiliser and power companies, so lower contracted volumes reach their costs and India's energy import bill.
-Source: Kotak Neo, Upstox News
-
-[Corporate · Sector] Vodafone Idea shares rose after SBI issued a loan sanction letter for its ₹35,000 crore funding plan
-Vodafone Idea is seeking ₹35,000 crore (₹25,000 crore funded and ₹10,000 crore non-funded) from an SBI-led group of lenders to support ₹45,000 crore of capital spending over three years; sanction letters from the other lenders are still awaited (Kotak Neo; Business Standard). The shares rose as much as 4.85% to ₹11.89 in intraday trade on 15 Dec (Business Standard).
+[Corporate · Sector] Vodafone Idea shares closed higher after SBI issued a loan sanction letter for its ₹35,000 crore funding plan
+Vodafone Idea is seeking ₹35,000 crore (₹25,000 crore funded and ₹10,000 crore non-funded) from an SBI-led group of lenders to support ₹45,000 crore of capital spending over three years; sanction letters from the other lenders are still awaited (Kotak Neo; Business Standard). The shares closed 1.41% higher at ₹11.50 on 15 Dec, after rising as much as 4.85% to ₹11.89 during the session (Yahoo Finance; Business Standard).
 Why it matters: The loans add to public sector banks' exposure to telecom, and network spending reaches orders for equipment suppliers.
-Source: Kotak Neo, Business Standard
+Source: Kotak Neo, Business Standard, Yahoo Finance
 
 [Corporate · Sector] UltraTech Cement's board approved ₹13,779 crore to add 30 million tonnes a year of cement capacity
 The plan, announced on 14 Dec, covers 12.6 million tonnes a year of new plants at four locations and 17.4 million tonnes of expansion at nine existing sites, to be commissioned in phases between FY29 and FY31 (Kotak Neo).
@@ -267,7 +278,11 @@ Source: AMFI monthly note, Cafemutual, Upstox News
 
 Category trends:
 - Flexi cap (₹3,122 crore), multi cap (₹1,719 crore) and focused (₹363 crore) funds took net inflows in November, while thematic (₹2,245 crore), ELSS (₹1,283 crore), value (₹502 crore), contra (₹458 crore) and sectoral (₹415 crore) funds had net outflows (AMFI). (AMFI monthly note)
+- Large and mid cap funds took a net ₹1,264 crore against ₹8,484 crore in October; small cap (₹5,258 crore) and mid cap (₹3,801 crore) funds took the most among equity categories, while large cap funds had net outflows of ₹3,521 crore (Cafemutual). (Cafemutual)
 - Hybrid funds took a net ₹2,783 crore, with arbitrage funds taking ₹5,845 crore, while balanced advantage and dynamic asset allocation funds had net outflows of ₹1,837 crore and equity savings funds of ₹817 crore (Cafemutual). (Cafemutual)
+- Gold ETFs took a net ₹9,076.77 crore and silver ETFs ₹9,278.28 crore in November, against ₹3,474.03 crore and ₹3,092.22 crore in October, while equity ETFs had net outflows of ₹824.53 crore and index funds of ₹1,801.11 crore (Upstox News). (Upstox News)
+- New SIP registrations (49.62 lakh) were fewer than SIP accounts discontinued or matured (50.87 lakh) in November (Cafemutual). (Cafemutual)
+- Folios rose by 17.87 lakh to 28.96 crore in November, and AMFI's note says passive funds added the most, 7.51 lakh (AMFI). (AMFI monthly note)
 - Equity fund assets rose 10.3% to ₹40.95 lakh crore, which AMFI attributed primarily to mark-to-market gains (higher market prices of holdings), while passive fund assets rose 7.8% to ₹15.95 lakh crore, backed by net inflows and mark-to-market gains (AMFI). (AMFI monthly note)
 
 Know your categories, Large & Mid Cap Fund: Under SEBI's categorisation circular of 26 Feb 2026, a large and mid cap fund is an open-ended equity scheme that must invest at least 35% of its assets in large cap companies and at least 35% in mid cap companies (SEBI; AMFI). SEBI's 2017 categorisation circular defined large cap companies as the 1st to 100th listed companies by full market capitalisation and mid cap companies as the 101st to 250th. Because at least 35% always sits in mid cap companies, whose prices can move more and trade less readily than those of the largest companies, the scheme carries the risks of both sizes; each scheme's riskometer level is in its fund house's documents. (SEBI circular, 26 Feb 2026, AMFI, SEBI categorisation of mutual fund schemes, SEBI circular, 6 Oct 2017)

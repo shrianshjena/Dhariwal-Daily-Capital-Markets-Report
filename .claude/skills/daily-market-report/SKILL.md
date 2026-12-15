@@ -20,20 +20,31 @@ Nothing in this procedure sends email or posts anything: Shriansh approves and s
 ## Timing
 
 The scheduled run starts at 4:05 PM IST on weekdays, just after the NSE close at 3:30 PM (owner,
-15 Dec 2026; D-067; it ran at 7:10 AM until then). The approval pack must reach Shriansh by
-4:45 to 5:00 PM IST, ready for WhatsApp and email. If the independent review is not finished by
-4:45 PM, deliver what is ready and list the unverified items at the top of the hand-off message.
+15 Dec 2026; D-067; it ran at 7:10 AM until then). The approval pack should reach Shriansh by about
+5:00 PM IST, ready for WhatsApp and email, but completeness and accuracy come first (owner, 15 Dec
+2026; D-068): never hand off an issue with an index, key number or section missing that a morning
+edition carried. If gathering or the independent review is still running at 5:00 PM, send
+Shriansh one line saying what is left and when the pack will follow, then finish it.
 The Gmail draft comes after the hand-off, so it never delays the pack.
 
-**Figures published after the run (D-067).** Use what is published by about 4:45 PM and label the
-rest; never wait for, estimate or carry forward a figure without its date:
+**Figures published after the run (D-067, D-068).** Index and stock closes always come from the
+session just ended and are never left out (owner, 15 Dec 2026). For other figures, use what is
+published by about 4:45 PM; a figure not yet out may be the previous session's, labelled with its
+date. Never estimate a figure:
 - FII/DII: NSE's provisional figures for today usually come out later in the evening. If they are
   not out, show the previous session's provisional figures, dated (for example "Mon 14 Dec,
   provisional"), with the December-to-date totals if a source gives them.
 - IBJA: today's PM rates if published; otherwise today's AM rates, compared with the previous
   session's AM rates (like for like) and labelled as the morning rate.
-- Index closes: NSE's daily index file if it is out; otherwise the market-close report fallback
-  in step 2 (a later run adds NSE's file for that date).
+- Index closes: NSE's daily index file if it is out; otherwise official closing data for each of
+  the five snapshot indices (Yahoo Finance's quote pages, "At close" at about 3:40 PM, each close
+  checked against a second outlet; `docs/AGENT_RULES.md` lists the pages), added with
+  `technicals.py add --outlet`, which checks every row against the previous close; a later run
+  adds NSE's file for that date. Sectors: at least six, from Angel One's NSE sectoral indices
+  table when NSE's file is not out.
+- Stock closes (gainers and losers, big movers, prices in stories): official closing prices, never
+  midday or intraday prices. A price labelled LTP in a report posted before about 3:40 PM can be
+  a last trade rather than the close, so check it on the stock's Yahoo Finance quote page.
 - The 10-year G-Sec yield and Brent: the close or settlement if published; otherwise the latest
   reading, labelled as a late-afternoon reading with no clock time. Brent also gives the
   previous settlement with its date.
@@ -188,7 +199,12 @@ first, as "The week", in every format and as a strip on the card.
    `out/<date>/preview/` for the layout check. It makes no email previews: the owner does not
    need them (4 Dec 2026). It stops if the card's content reaches the bottom of its page.
 5. **Check.** `python3 checks/check_issue.py issues/<date>.json`. Fix every FAIL (it fails on
-   any link outside kubeerra.com and on text over a dark background in the Outlook file). Read
+   any link outside kubeerra.com, on text over a dark background in the Outlook file, on a
+   snapshot without the five indices or a technical snapshot without the NIFTY 50 and Nifty Bank,
+   and on a new fund offer named without a riskometer; D-042, D-068). Compare each section's
+   count with the previous issue (indices, key numbers, sectors, drivers, global cues and events,
+   big movers, stories, fund corner parts) and fill any thinner section, or explain it in the
+   hand-off. Read
    every review word in context and rewrite any that read as advice or alarm. Look at
    the PDF pages in `out/<date>/preview/` and at the WhatsApp card: the PDF should run seven to
    fourteen pages, the last one the full disclosures, with no half-empty page, and no figure
