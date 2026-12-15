@@ -57,7 +57,7 @@ def sector_view(issue):
     biggest = max(abs(s["change_pct"]) for s in top + bottom) or 1
     def bar(s):
         return dict(s, bar=max(2, round(abs(s["change_pct"]) / biggest * 100)))
-    return {"top": [bar(s) for s in top], "bottom": [bar(s) for s in bottom], "max": biggest}
+    return {"top": [bar(s) for s in top], "bottom": [bar(s) for s in bottom], "max": biggest, "count": len(items)}
 
 
 # The issue's clusters and sections (D-046). Sections without data drop out, and the numbering
@@ -136,17 +136,21 @@ def glance(issue):
     m = metals_view(issue)
     if m:
         # IBJA rates older than the India session carry their own date (compliance review, 5 Nov).
+        d2 = " ".join((m["date"] or "").split()[:2])
         tag = ""
-        if m["date"] and m["date"] not in (issue["meta"].get("india_as_of") or ""):
-            tag = " · IBJA " + " ".join(m["date"].split()[:2])
+        if m["session"] == "AM":
+            # IBJA's morning rate, used in the evening edition until the afternoon rate is out (D-067)
+            tag = " · IBJA AM" + (", " + d2 if d2 else "")
+        elif m["date"] and m["date"] not in (issue["meta"].get("india_as_of") or ""):
+            tag = " · IBJA " + d2
         tiles.append({"label": "Gold 24K · ₹/10 g" + tag, "value": "₹" + fmt.group_indian(m["gold"], 0), "change_pct": m["gold_pct"],
                       "card_label": "Gold 24K · IBJA", "card_sub": "₹/10 g · " + " ".join(m["date"].split()[:2]) + " " + m["session"]})
     fx = fx_view(issue)
     if fx:
         # USD/INR in place of silver (owner, 4 Dec 2026): the change shown is the rupee's, so a
         # weaker rupee reads red, as on the Monthly Review card
-        tiles.append({"label": "USD/INR", "value": fx["value_s"], "change_pct": fx["rupee_pct"], "change_prefix": "Rupee ",
-                      "card_label": "USD/INR", "card_sub": fx["card_sub"]})
+        tiles.append({"label": "USD/INR" + fx["tag"], "value": fx["value_s"], "change_pct": fx["rupee_pct"], "change_prefix": "Rupee ",
+                      "card_label": "USD/INR", "card_sub": fx["card_sub"], "close_on": fx["own_when"]})
     return tiles
 
 
@@ -217,8 +221,13 @@ def fx_view(issue):
         rupee_pct = None
     when = (issue["meta"].get("india_as_of") or "").replace("Close, ", "").replace("close, ", "")
     when = " ".join(when.split()[1:3]) if when[:3].isalpha() else " ".join(when.split()[:2])
+    # A close older than the India session (the evening edition before PTI's close is out, D-067)
+    # carries its own date: the tile's as_of, for example "Close · 14 Dec".
+    own = t.get("as_of")
     return {"value": t["value"], "value_s": f"{t['value']:.2f}", "prev": prev, "rupee_pct": rupee_pct,
-            "card_sub": ("Close · " + when) if when else "Close"}
+            "card_sub": own or (("Close · " + when) if when else "Close"),
+            "tag": (" · " + own.replace("Close · ", "")) if own else "",
+            "own_when": own.replace("Close · ", "") if own else ""}
 
 
 def metals_view(issue):

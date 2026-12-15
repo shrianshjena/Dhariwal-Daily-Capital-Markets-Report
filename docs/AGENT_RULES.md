@@ -13,7 +13,11 @@
     whose "Daily Snapshot (csv)" link carries the same rows. If neither opens, return each
     index's close, points change and percent change from a reputable market-close report, with
     a second outlet's close, as `outlet_index_rows` (D-060); the run adds them with
-    `technicals.py add --outlet`.
+    `technicals.py add --outlet`. In the evening run (D-067) the file is usually not out yet:
+    use market-close reports posted from about 3:40 PM, because reports posted right after the
+    3:30 PM close can carry pre-close levels (on 15 Dec 2026 Upstox's wrap showed the NIFTY 50 at
+    25,939.65 against a settled close of 25,900.60). Nifty Bank, Midcap 100 and Smallcap 100
+    closes are often missing from early reports: leave an index out rather than estimate it.
   - IBJA gold and silver: ibjarates.com (or search "ibjarates.com IBJA gold silver rates" and
     open it from the results). The page's two history tables are AM then PM; IBJA's linked
     30-day PDF labels them. Units: gold per 10 g, silver per kg, without GST and making charges.

@@ -56,3 +56,6 @@ date,session,gold_999_10g,silver_999_kg,source_url,note
 2026-12-10,PM,129157,157405,https://ibjarates.com/index.aspx,"PM history table, read 14 Dec 2026; replaces the LetsInvest figures (129160 / 156600) stored on 11 Dec"
 2026-12-11,AM,125145,148788,https://ibjarates.com/index.aspx,"AM history table, read 14 Dec 2026"
 2026-12-11,PM,127241,152967,https://ibjarates.com/index.aspx,"PM history table, read 14 Dec 2026; matches the 999 per-gram display (12724)"
+2026-12-14,AM,126178,149999,https://ibjarates.com/,"read 15 Dec 2026 from ibjarates.com (15 Dec AM: the current table; 14 Dec: the history table)"
+2026-12-14,PM,125780,148282,https://ibjarates.com/,"read 15 Dec 2026 from ibjarates.com (15 Dec AM: the current table; 14 Dec: the history table)"
+2026-12-15,AM,125956,148001,https://ibjarates.com/,"read 15 Dec 2026 from ibjarates.com (15 Dec AM: the current table; 14 Dec: the history table)"
