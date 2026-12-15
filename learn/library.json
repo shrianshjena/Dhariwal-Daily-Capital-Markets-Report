@@ -27,5 +27,6 @@
   {"id": "L-026", "date": "2026-12-09", "title": "What a large cap fund must hold, and what that does not change", "issue": "issues/2026-12-09.json", "topics": ["large cap fund", "SEBI categories", "market risk", "riskometer"]},
   {"id": "L-027", "date": "2026-12-10", "title": "Why a fund category's assets can fall in a month when money flows in", "issue": "issues/2026-12-10.json", "topics": ["assets under management", "net flows", "mark-to-market", "factsheet"]},
   {"id": "L-028", "date": "2026-12-11", "title": "What the SIP stoppage ratio counts", "issue": "issues/2026-12-11.json", "topics": ["SIP", "stoppage ratio", "AMFI data", "SIP registrations"]},
-  {"id": "L-029", "date": "2026-12-14", "title": "What changes in KYC from 24 December", "issue": "issues/2026-12-14.json", "topics": ["KYC", "KYC registration agencies", "SEBI circular", "account opening"]}
+  {"id": "L-029", "date": "2026-12-14", "title": "What changes in KYC from 24 December", "issue": "issues/2026-12-14.json", "topics": ["KYC", "KYC registration agencies", "SEBI circular", "account opening"]},
+  {"id": "L-030", "date": "2026-12-15", "title": "Why wholesale and retail inflation can tell different stories", "issue": "issues/2026-12-15.json", "topics": ["CPI", "WPI", "inflation", "interest rates"]}
 ]
