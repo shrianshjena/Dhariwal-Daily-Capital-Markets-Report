@@ -59,3 +59,5 @@ date,session,gold_999_10g,silver_999_kg,source_url,note
 2026-12-14,AM,126178,149999,https://ibjarates.com/,"read 15 Dec 2026 from ibjarates.com (15 Dec AM: the current table; 14 Dec: the history table)"
 2026-12-14,PM,125780,148282,https://ibjarates.com/,"read 15 Dec 2026 from ibjarates.com (15 Dec AM: the current table; 14 Dec: the history table)"
 2026-12-15,AM,125956,148001,https://ibjarates.com/,"read 15 Dec 2026 from ibjarates.com (15 Dec AM: the current table; 14 Dec: the history table)"
+2026-12-15,PM,125691,148246,https://ibjarates.com/index.aspx,"read 16 Dec 2026 from ibjarates.com (the second history table, PM)"
+2026-12-16,AM,125211,146767,https://ibjarates.com/index.aspx,"read 16 Dec 2026 from ibjarates.com (the current table, AM column; PM not yet published)"
