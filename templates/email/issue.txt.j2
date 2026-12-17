@@ -97,7 +97,7 @@ For investor education only; not a recommendation.
 {{ head("snapshot") }}
 {{ issue.snapshot.headline }}
 {% for r in issue.snapshot.indices %}
-{{ "%-20s"|format(r.name) }}{{ "%12s"|format(r.close|level) }}{{ "%11s"|format(r.change|points) }}{{ "%9s"|format(r.change_pct|pct) }}
+{{ "%-20s"|format(r.name) }}{{ "%12s"|format(r.close|level) }}{{ "%11s"|format(r.change|points) }}{{ "%9s"|format(r.change_pct|pct) }}{% if r.get('basis') %}  ({{ r.basis }}){% endif +%}
 {% endfor %}
 {% if issue.snapshot.breadth %}
 Breadth on the NSE: {{ issue.snapshot.breadth.advances|group }} advanced, {{ issue.snapshot.breadth.declines|group }} declined.
@@ -125,7 +125,7 @@ Sources: {{ names(mv|srcs) }}
 {% if nifty_tech and charts.range %}NIFTY 50 on {{ tc.as_of|replace("close, ", "") }}: opened {{ nifty_tech.open|level }}, low {{ nifty_tech.low|level }}, high {{ nifty_tech.high|level }}, closed {{ nifty_tech.close|level }}.
 {% endif %}
 {% for t in tc["items"] %}
-{{ t.index }}: close {{ t.close|level }}{% for k, n in (("sma20", "20"), ("sma50", "50"), ("sma200", "200")) %}{% if t[k] %}; {{ n }}-day average {{ t[k]|level }} (close {{ (((t.close - t[k]) / t[k]) * 100)|pct }}){% endif %}{% endfor %}.
+{{ t.index }}{% if t.get('basis') %} ({{ t.basis }}): {% else %}: close {% endif %}{{ t.close|level }}{% for k, n in (("sma20", "20"), ("sma50", "50"), ("sma200", "200")) %}{% if t[k] %}; {{ n }}-day average {{ t[k]|level }} ({{ "reading" if t.get('basis') else "close" }} {{ (((t.close - t[k]) / t[k]) * 100)|pct }}){% endif %}{% endfor %}.
 {% endfor %}
 {% if tc.vix %}India VIX closed at {{ tc.vix.close|level }}{% if tc.vix.change_pct is not none %} ({{ tc.vix.change_pct|pct }}){% endif %}.
 {% endif %}

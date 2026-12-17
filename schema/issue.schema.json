@@ -328,6 +328,10 @@
               "change_pct": {
                 "type": "number"
               },
+              "basis": {
+                "type": "string",
+                "description": "Set when the level is not the confirmed close, for example \"session reading, not the close\"; shown beside the index name (D-069)"
+              },
               "neutral": {
                 "type": "boolean",
                 "description": "Colour neutrally, for measures such as India VIX where up is not good or bad"
@@ -1169,6 +1173,10 @@
                   "number",
                   "null"
                 ]
+              },
+              "basis": {
+                "type": "string",
+                "description": "Set when the level is not the confirmed close, for example \"session reading, not the close\"; shown beside the index name (D-069)"
               },
               "sessions": {
                 "type": [

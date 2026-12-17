@@ -231,7 +231,7 @@ a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!important
 {% for r in issue.snapshot.indices %}
 {% set col = r.change|dircolor(r.neutral|default(false)) %}
 <tr>
-<td style="padding:9px 8px 9px 0;{{ B }}{{ SANS }}font-size:15px;line-height:20px;font-weight:600;{{ PC }}{{ LH }}">{{ r.name }}</td>
+<td style="padding:9px 8px 9px 0;{{ B }}{{ SANS }}font-size:15px;line-height:20px;font-weight:600;{{ PC }}{{ LH }}">{{ r.name }}{% if r.get('basis') %}<br><span style="font-size:12px;font-weight:400;color:{{ C.text.secondary }};">{{ r.basis|t }}</span>{% endif %}</td>
 <td align="right" style="padding:9px 0 9px 8px;{{ B }}{{ SANS }}font-size:15px;line-height:20px;{{ PC }}white-space:nowrap;{{ LH }}">{{ r.close|level }}</td>
 <td align="right" style="padding:9px 0 9px 8px;{{ B }}{{ SANS }}font-size:14px;line-height:20px;color:{{ col }};white-space:nowrap;{{ LH }}">{{ r.change|points }}</td>
 <td align="right" style="padding:9px 0 9px 8px;{{ B }}{{ SANS }}font-size:14px;line-height:20px;font-weight:700;color:{{ col }};white-space:nowrap;{{ LH }}">{{ r.change_pct|arrow }}&nbsp;{{ r.change_pct|pct }}</td>
@@ -278,9 +278,9 @@ a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!important
 <table{{ RP }} width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;margin-top:16px;">
 {{ thr() }}{{ th("Index") }}{{ th("Close", "right") }}{{ th("20-day avg", "right") }}{{ th("50-day avg", "right") }}{{ th("200-day avg", "right") }}</tr>
 {% for t in tc["items"] %}
-<tr><td valign="top" style="padding:9px 6px 9px 0;{{ B }}{{ SANS }}font-size:14px;line-height:19px;font-weight:600;{{ PC }}{{ LH }}">{{ t.index }}</td>
+<tr><td valign="top" style="padding:9px 6px 9px 0;{{ B }}{{ SANS }}font-size:14px;line-height:19px;font-weight:600;{{ PC }}{{ LH }}">{{ t.index }}{% if t.get('basis') %}<br><span style="font-size:12px;font-weight:400;color:{{ C.text.secondary }};">{{ t.basis|t }}</span>{% endif %}</td>
 <td align="right" valign="top" style="padding:9px 0 9px 6px;{{ B }}{{ SANS }}font-size:14px;line-height:19px;font-weight:700;{{ PC }}white-space:nowrap;{{ LH }}">{{ t.close|level }}</td>
-{% for k in ("sma20", "sma50", "sma200") %}<td align="right" valign="top" style="padding:9px 0 9px 6px;{{ B }}{{ SANS }}font-size:14px;line-height:19px;{{ PC }}white-space:nowrap;{{ LH }}">{% if t[k] %}{{ t[k]|level }}<br><span style="font-size:12px;{% if OL %}line-height:16px;{% endif %}color:{{ C.text.secondary }};">close {{ (((t.close - t[k]) / t[k]) * 100)|pct }}</span>{% else %}<span style="color:{{ C.text.secondary }};">n/a</span>{% endif %}</td>{% endfor %}
+{% for k in ("sma20", "sma50", "sma200") %}<td align="right" valign="top" style="padding:9px 0 9px 6px;{{ B }}{{ SANS }}font-size:14px;line-height:19px;{{ PC }}white-space:nowrap;{{ LH }}">{% if t[k] %}{{ t[k]|level }}<br><span style="font-size:12px;{% if OL %}line-height:16px;{% endif %}color:{{ C.text.secondary }};">{{ "reading" if t.get('basis') else "close" }} {{ (((t.close - t[k]) / t[k]) * 100)|pct }}</span>{% else %}<span style="color:{{ C.text.secondary }};">n/a</span>{% endif %}</td>{% endfor %}
 </tr>
 {% endfor %}
 </table>

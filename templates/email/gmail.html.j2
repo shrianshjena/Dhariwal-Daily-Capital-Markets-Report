@@ -82,7 +82,7 @@
 {%- set SN = issue.snapshot %}
 {{ cardopen(S.snapshot.num, S.snapshot.title, "Index closes, " ~ SN.as_of|replace("Close, ", "")|replace("close, ", "")) }}
 {{ tab() }}
-{% for r in SN.indices %}{{ row(r.name, r.close|level, chg(r.change_pct)) }}
+{% for r in SN.indices %}{{ row(r.name ~ ((" (" ~ r.basis ~ ")") if r.get('basis') else ""), r.close|level, chg(r.change_pct)) }}
 {% endfor %}</table>
 {% if SN.get("breadth") %}{{ note("NSE breadth: " ~ (SN.breadth.advances|group) ~ " advanced, " ~ (SN.breadth.declines|group) ~ " declined") }}{% endif %}
 {% if issue.get("movers") %}{%- set MV = issue.movers -%}

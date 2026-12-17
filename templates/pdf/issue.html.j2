@@ -295,7 +295,7 @@ table.agenda td.t.accent { color: {{ C.brand.cobalt }}; }
 <tbody>
 {% for r in issue.snapshot.indices %}
 {% set cls = "neutral" if r.neutral|default(false) else dcls(r.change) %}
-<tr><td class="name">{{ r.name }}</td><td class="r num">{{ r.close|level }}</td><td class="r num {{ cls }}">{{ r.change|points }}</td><td class="r num strong {{ cls }}">{{ r.change_pct|arrow }} {{ r.change_pct|pct }}</td></tr>
+<tr><td class="name">{{ r.name }}{% if r.get('basis') %}<span class="sub">{{ r.basis|t }}</span>{% endif %}</td><td class="r num">{{ r.close|level }}</td><td class="r num {{ cls }}">{{ r.change|points }}</td><td class="r num strong {{ cls }}">{{ r.change_pct|arrow }} {{ r.change_pct|pct }}</td></tr>
 {% endfor %}
 </tbody>
 </table>
@@ -334,7 +334,7 @@ table.agenda td.t.accent { color: {{ C.brand.cobalt }}; }
 {% endif %}
 <table class="data">
 <thead><tr><th>Index</th><th class="r">Close</th><th class="r">20-day average</th><th class="r">50-day average</th><th class="r">200-day average</th></tr></thead>
-<tbody>{% for t in tc["items"] %}<tr><td class="name">{{ t.index }}</td><td class="r num strong">{{ t.close|level }}</td>{% for k in ("sma20", "sma50", "sma200") %}<td class="r num">{% if t[k] %}{{ t[k]|level }}<span class="sub">close {{ (((t.close - t[k]) / t[k]) * 100)|pct }}</span>{% else %}<span class="quiet">n/a</span>{% endif %}</td>{% endfor %}</tr>{% endfor %}</tbody>
+<tbody>{% for t in tc["items"] %}<tr><td class="name">{{ t.index }}{% if t.get('basis') %}<span class="sub">{{ t.basis|t }}</span>{% endif %}</td><td class="r num strong">{{ t.close|level }}</td>{% for k in ("sma20", "sma50", "sma200") %}<td class="r num">{% if t[k] %}{{ t[k]|level }}<span class="sub">{{ "reading" if t.get('basis') else "close" }} {{ (((t.close - t[k]) / t[k]) * 100)|pct }}</span>{% else %}<span class="quiet">n/a</span>{% endif %}</td>{% endfor %}</tr>{% endfor %}</tbody>
 </table>
 {% if tc.vix %}<p class="note">India VIX, a measure of expected volatility derived from NIFTY options, closed at {{ tc.vix.close|level }}{% if tc.vix.change_pct is not none %} ({{ tc.vix.change_pct|pct }} on the day){% endif %}.</p>{% endif %}
 {% if charts.trend_pdf %}{% set tr = charts.trend_pdf %}

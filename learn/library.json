@@ -30,5 +30,6 @@
   {"id": "L-029", "date": "2026-12-14", "title": "What changes in KYC from 24 December", "issue": "issues/2026-12-14.json", "topics": ["KYC", "KYC registration agencies", "SEBI circular", "account opening"]},
   {"id": "L-030", "date": "2026-12-15", "title": "Why wholesale and retail inflation can tell different stories", "issue": "issues/2026-12-15.json", "topics": ["CPI", "WPI", "inflation", "interest rates"]},
   {"id": "L-031", "date": "2026-12-15", "title": "How a life cycle fund shifts its mix as its target year nears", "issue": "issues/2026-12-15-evening.json", "topics": ["life cycle fund", "glide path", "asset allocation", "SEBI categories"]},
-  {"id": "L-032", "date": "2026-12-16", "title": "What portfolio overlap between two funds means", "issue": "issues/2026-12-16.json", "topics": ["portfolio overlap", "SEBI categories", "factsheet", "diversification"]}
+  {"id": "L-032", "date": "2026-12-16", "title": "What portfolio overlap between two funds means", "issue": "issues/2026-12-16.json", "topics": ["portfolio overlap", "SEBI categories", "factsheet", "diversification"]},
+  {"id": "L-033", "date": "2026-12-17", "title": "Month-end assets and average assets: two ways to size the fund industry", "issue": "issues/2026-12-17.json", "topics": ["AUM", "average assets", "AMFI monthly data"]}
 ]

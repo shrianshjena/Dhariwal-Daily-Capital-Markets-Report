@@ -39,7 +39,7 @@ Also announced (RBI): {% for d in P.measures[:3] %}{{ d.title[:1]|lower }}{{ d.t
 {% endif %}
 *Indian markets* ({{ issue.snapshot.as_of }})
 {% for r in issue.snapshot.indices %}
-• {{ r.name }}: {{ idx(r) }}
+• {{ r.name }}{% if r.get('basis') %} ({{ r.basis }}){% endif %}: {{ idx(r) }}
 {% endfor %}
 {% if issue.snapshot.breadth %}
 • NSE breadth: {{ issue.snapshot.breadth.advances|group }} advanced, {{ issue.snapshot.breadth.declines|group }} declined
