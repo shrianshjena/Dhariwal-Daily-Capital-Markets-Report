@@ -1,0 +1,1860 @@
+{
+  "meta": {
+    "date": "2026-12-18",
+    "weekday": "Friday",
+    "edition": "Evening edition",
+    "issue_number": 32,
+    "label": "Client edition 032",
+    "audience": "client",
+    "india_as_of": "Close, Fri 18 Dec 2026",
+    "global_as_of": "Closes, Asia Fri 18 Dec, Europe and US Thu 17 Dec",
+    "preheader": "The NIFTY 50 rose 0.27% to 25,728.55, ending a three-session fall, as PSU bank and pharma shares gained; small caps rose 0.83%.",
+    "subject": "Kubeerra Market Brief · Fri 18 Dec: NIFTY 50 ends three-session fall as PSU banks and pharma rise"
+  },
+  "brief": [
+    "The NIFTY 50 rose 0.27% to 25,728.55 and the Sensex 0.08% to 83,654.40, ending the NIFTY's three-session fall. The Nifty Bank rose 0.52% to 63,909.60, the NIFTY Midcap 100 0.57% and the Smallcap 100 0.83% (Yahoo Finance; Business Standard; ANI).",
+    "Nifty PSU Bank rose 3.13% after a CNBC-TV18 report that the government is weighing a higher foreign investment limit for state-run banks, and Nifty Pharma rose 1.48%. BSE (+9.21%), Sun Pharma (+4.62%) and Cipla (+4.54%) led the NIFTY 50's gainers; realty fell 1.83%.",
+    "Foreign institutions bought a net ₹1,472.66 crore on Thu 17 Dec and domestic institutions ₹1,350.49 crore (provisional; Friday's figures were not yet out). The rupee ended Thursday at 92.27 a dollar (PTI).",
+    "Brent settled 4.04% higher at $89.66 a barrel on Thursday after attacks on tankers and was near $89.08 on Friday afternoon. IBJA's morning gold rate was ₹1,25,615 per 10 g, 0.10% above Thursday morning's, and silver ₹1,48,065 per kg, 0.55% lower.",
+    "In November, equity funds took a net ₹6,929 crore, 79% less than in October, while silver ETFs took ₹9,278 crore and gold ETFs ₹9,077 crore (AMFI)."
+  ],
+  "snapshot": {
+    "headline": "The NIFTY 50 rose 0.27% to 25,728.55, ending a three-session fall, as PSU bank and pharma shares gained and small caps rose 0.83%",
+    "as_of": "Close, Fri 18 Dec 2026",
+    "indices": [
+      {
+        "name": "NIFTY 50",
+        "close": 25728.55,
+        "change": 68.3,
+        "change_pct": 0.27,
+        "source": {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/%5ENSEI/"
+        }
+      },
+      {
+        "name": "BSE Sensex",
+        "close": 83654.4,
+        "change": 67.85,
+        "change_pct": 0.08,
+        "source": {
+          "name": "ANI via The Tribune",
+          "url": "https://www.tribuneindia.com/news/business/sensex-nifty-end-marginally-higher-psu-bank-pharma-stocks-lead-sectoral-gains"
+        }
+      },
+      {
+        "name": "Nifty Bank",
+        "close": 63909.6,
+        "change": 329.85,
+        "change_pct": 0.52,
+        "source": {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/%5ENSEBANK/"
+        }
+      },
+      {
+        "name": "NIFTY Midcap 100",
+        "close": 62459.7,
+        "change": 352.95,
+        "change_pct": 0.57,
+        "source": {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS/"
+        }
+      },
+      {
+        "name": "NIFTY Smallcap 100",
+        "close": 20004.2,
+        "change": 165.05,
+        "change_pct": 0.83,
+        "source": {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/%5ECNXSC/"
+        }
+      }
+    ],
+    "breadth": null
+  },
+  "movers": {
+    "universe": "NIFTY 50",
+    "as_of": "Close, Fri 18 Dec 2026",
+    "gainers": [
+      {
+        "name": "BSE",
+        "change_pct": 9.21,
+        "close": 4317.1,
+        "note": "Revised derivatives order-message charges reported (DSIJ)"
+      },
+      {
+        "name": "Sun Pharmaceutical",
+        "change_pct": 4.62,
+        "close": 2170.8,
+        "note": "Pharma shares rose as a group"
+      },
+      {
+        "name": "Cipla",
+        "change_pct": 4.54,
+        "close": 1589.5,
+        "note": "Pharma shares rose as a group"
+      }
+    ],
+    "losers": [
+      {
+        "name": "InterGlobe Aviation (IndiGo)",
+        "change_pct": -2.24,
+        "close": 5582.0
+      },
+      {
+        "name": "Bharti Airtel",
+        "change_pct": -1.75,
+        "close": 2002.4
+      },
+      {
+        "name": "Axis Bank",
+        "change_pct": -1.7,
+        "close": 1405.4
+      }
+    ],
+    "source": {
+      "name": "Yahoo Finance quote pages",
+      "url": "https://finance.yahoo.com/quote/BSE.NS/"
+    },
+    "also": [
+      {
+        "name": "ANI via The Tribune",
+        "url": "https://www.tribuneindia.com/news/business/sensex-nifty-end-marginally-higher-psu-bank-pharma-stocks-lead-sectoral-gains"
+      },
+      {
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+      },
+      {
+        "name": "DSIJ",
+        "url": "https://insights.dsij.in/dsijarticledetail/sensex-gains-142-points-nifty-50-rises-69-points-as-markets-swing-between-gains-and-losses-61078"
+      }
+    ]
+  },
+  "flows": {
+    "headline": "Foreign institutions were provisional net buyers of ₹1,473 crore on Thu 17 Dec and domestic institutions of ₹1,350 crore; Friday's provisional figures were not yet published",
+    "as_of": "FII/DII: Thu 17 Dec; rupee: close Thu 17 Dec; bond yield: close Thu 17 Dec; Brent: Fri 18 Dec afternoon reading",
+    "tiles": [
+      {
+        "label": "FII net",
+        "value": 1472.66,
+        "format": "crore_signed",
+        "provisional": true,
+        "as_of": "Thu 17 Dec",
+        "detail": "Net buyers in the cash market on Thu 17 Dec (provisional exchange data), after net buying of ₹1,984.41 crore on Wed 16 Dec. Friday's provisional figures were not yet published",
+        "source": {
+          "name": "Upstox",
+          "url": "https://upstox.com/fii-dii-data/"
+        },
+        "also": [
+          {
+            "name": "PTI via Business Standard",
+            "url": "https://www.business-standard.com/amp/finance/news/rupee-rises-12-paise-to-92-15-against-us-dollar-during-early-trade-126121800149_1.html"
+          }
+        ]
+      },
+      {
+        "label": "DII net",
+        "value": 1350.49,
+        "format": "crore_signed",
+        "provisional": true,
+        "as_of": "Thu 17 Dec",
+        "detail": "Net buyers on Thu 17 Dec (provisional), after net selling of ₹426.36 crore on Wed 16 Dec. Friday's provisional figures were not yet published",
+        "source": {
+          "name": "Upstox",
+          "url": "https://upstox.com/fii-dii-data/"
+        }
+      },
+      {
+        "label": "USD/INR",
+        "value": 92.27,
+        "format": "fx",
+        "prev": 92.13,
+        "as_of": "Thu 17 Dec",
+        "detail": "Thursday's close, 14 paise weaker than Wednesday's 92.13 (PTI; Reuters gives Thursday's close as 92.29). Friday's close was not yet published: the rupee opened at 92.23 and was near 92.27 in the morning (PTI; Reuters)",
+        "source": {
+          "name": "PTI via Business Standard",
+          "url": "https://www.business-standard.com/amp/finance/news/rupee-rises-12-paise-to-92-15-against-us-dollar-during-early-trade-126121800149_1.html"
+        },
+        "also": [
+          {
+            "name": "Reuters via Business Recorder",
+            "url": "https://www.brecorder.com/news/40454241/indian-rupees-recovery-stalls-as-oil-gains-year-end-caution-keep-traders-on-sidelines"
+          }
+        ]
+      },
+      {
+        "label": "10-year G-Sec yield",
+        "value": 7.24,
+        "format": "pct_level",
+        "change_bp": 2.7,
+        "as_of": "Close, 17 Dec",
+        "detail": "7.2385% at Thursday's close, against 7.2115% on Wednesday (SquawkNews). It was 7.2356% in early trade on Friday; Friday's close was not yet published",
+        "source": {
+          "name": "SquawkNews",
+          "url": "https://squawknews.com/news/1081801-india-10-yr-benchmark-govt-bond-yield-ends-at-7-2385-previous-close-7-2115"
+        },
+        "also": [
+          {
+            "name": "SquawkNews",
+            "url": "https://squawknews.com/news/1095673-india-10-yr-benchmark-govt-bond-yield-at-7-2356-previous-close-7-2385"
+          }
+        ]
+      },
+      {
+        "label": "Brent crude",
+        "value": 89.08,
+        "format": "usd_bbl",
+        "change_pct": -0.65,
+        "as_of": "18 Dec, afternoon reading",
+        "detail": "Friday afternoon reading, 0.65% below Thursday's settlement of $89.66, which was up 4.04% after attacks on tankers (The National; Reuters). Friday's settlement comes after this brief",
+        "source": {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+        },
+        "also": [
+          {
+            "name": "Reuters via Euronext",
+            "url": "https://live.euronext.com/en/financial-news/oil-prices-settle-4-middle-east-tanker-attacks-fan-supply-concerns"
+          }
+        ]
+      }
+    ]
+  },
+  "sectors": {
+    "headline": "Nifty PSU Bank rose 3.13% and pharma 1.48%, while realty fell 1.83% and media 0.46%",
+    "as_of": "Close, Fri 18 Dec 2026",
+    "items": [
+      {
+        "name": "Nifty PSU Bank",
+        "change_pct": 3.13
+      },
+      {
+        "name": "Nifty Pharma",
+        "change_pct": 1.48
+      },
+      {
+        "name": "Nifty IT",
+        "change_pct": 1.35
+      },
+      {
+        "name": "Nifty Financial Services",
+        "change_pct": 0.54
+      },
+      {
+        "name": "Nifty Bank",
+        "change_pct": 0.52
+      },
+      {
+        "name": "Nifty FMCG",
+        "change_pct": 0.45
+      },
+      {
+        "name": "Nifty Metal",
+        "change_pct": 0.41
+      },
+      {
+        "name": "Nifty Energy",
+        "change_pct": 0.31
+      },
+      {
+        "name": "Nifty Auto",
+        "change_pct": -0.14
+      },
+      {
+        "name": "Nifty Infrastructure",
+        "change_pct": -0.14
+      },
+      {
+        "name": "Nifty Media",
+        "change_pct": -0.46
+      },
+      {
+        "name": "Nifty Realty",
+        "change_pct": -1.83
+      }
+    ],
+    "source": {
+      "name": "Yahoo Finance index quote pages",
+      "url": "https://finance.yahoo.com/quote/%5ECNXPSUBANK/"
+    }
+  },
+  "outlook": {
+    "headline": "Geojit linked the gains to PSU banks and healthcare, which offset concern over crude; a report on foreign ownership of state-run banks lifted lenders",
+    "drivers": [
+      {
+        "title": "PSU banks rose on a report about foreign investment limits",
+        "text": "CNBC-TV18 reported that the government is considering raising the foreign investment limit in public sector banks to 49% from 20% through the Banking Corporate Governance Reforms Bill, 2026; Upstox, citing the report, said voting rights would likely stay capped at 10%. It is a proposal, not a decision. Nifty PSU Bank rose 3.13%, and SBI was among the NIFTY 50's gainers (ANI).",
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/sbi-union-bank-shares-jump-as-report-on-higher-foreign-investment-limit-lifts-psu-bank-stocks/article-205273/"
+        },
+        "also": [
+          {
+            "name": "CNBC-TV18 via TradingView",
+            "url": "https://www.tradingview.com/news/cnbctv:daa624e59094b:0/"
+          },
+          {
+            "name": "ANI via The Tribune",
+            "url": "https://www.tribuneindia.com/news/business/sensex-nifty-end-marginally-higher-psu-bank-pharma-stocks-lead-sectoral-gains"
+          }
+        ]
+      },
+      {
+        "title": "Pharma and healthcare led, crude weighed",
+        "text": "Geojit's Vinod Nair said gains in PSU banks and healthcare offset concern over the rebound in crude prices (Business Standard). Nifty Pharma rose 1.48%. Moves in large NIFTY 50 constituents such as SBI and Sun Pharma reach index funds that track the index.",
+        "source": {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+        },
+        "also": [
+          {
+            "name": "ANI via The Tribune",
+            "url": "https://www.tribuneindia.com/news/business/sensex-nifty-end-marginally-higher-psu-bank-pharma-stocks-lead-sectoral-gains"
+          }
+        ]
+      },
+      {
+        "title": "Crude near $89 after tanker attacks",
+        "text": "Brent settled 4.04% higher at $89.66 on Thursday after Iran hit at least eight tankers in 24 hours (Reuters), and was at $89.08 on Friday afternoon, heading for a weekly gain of about 5.5% (The National). Crude reaches India through the import bill, the rupee and fuel inflation.",
+        "source": {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+        },
+        "also": [
+          {
+            "name": "Reuters via Euronext",
+            "url": "https://live.euronext.com/en/financial-news/oil-prices-settle-4-middle-east-tanker-attacks-fan-supply-concerns"
+          }
+        ]
+      },
+      {
+        "title": "The rupee held near 92.3",
+        "text": "Reuters said the rupee's recovery stalled on Friday on company dollar demand, higher oil and year-end caution. CR Forex's Amit Pabari expected USD/INR to stay in a range, with high crude and a firm dollar as pressures (PTI). The rupee sets the local cost of imports such as crude and gold.",
+        "source": {
+          "name": "Reuters via Business Recorder",
+          "url": "https://www.brecorder.com/news/40454241/indian-rupees-recovery-stalls-as-oil-gains-year-end-caution-keep-traders-on-sidelines"
+        },
+        "also": [
+          {
+            "name": "PTI via Deccan Herald",
+            "url": "https://www.deccanherald.com/business/markets/rupee-rises-12-paise-to-9215-against-us-dollar-in-early-trade-4258903"
+          }
+        ]
+      },
+      {
+        "title": "Rooftop solar portal pause hit module makers",
+        "text": "The PM Surya Ghar portal stopped taking new applications from 10 Dec; Energética India reported applications nearing the scheme's target of one crore households. Waaree Energies fell 8.28% and Premier Energies 7.22% (Upstox). Scheme demand reaches the order books of domestic solar makers.",
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/waaree-energies-premier-energies-decline-after-pm-surya-ghar-muft-bijli-yojana-scheme-halts-fresh-applications/article-205265/"
+        },
+        "also": [
+          {
+            "name": "Energética India",
+            "url": "https://www.energetica-india.net/news/pm-surya-ghar-portal-stops-accepting-new-applications"
+          }
+        ]
+      }
+    ],
+    "global_cues": [
+      {
+        "title": "US shares rose on Thursday",
+        "text": "On Thursday the S&P 500 gained 3.2% and the Nasdaq Composite 4.1%, led by chipmakers; AP called it the S&P 500's second-best day of the year. US technology moves reach Indian IT shares and global risk appetite; Nifty IT rose 1.35% on Friday.",
+        "source": {
+          "name": "AP via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
+        },
+        "also": [
+          {
+            "name": "New York Post via AOL",
+            "url": "https://www.aol.com/articles/dow-soars-1-000-points-223629000.html"
+          }
+        ]
+      },
+      {
+        "title": "Fed officials pointed to more rises",
+        "text": "Cleveland Fed's Beth Hammack and New York Fed's John Williams made hawkish comments, and CME FedWatch showed an 85% chance of a January rise (Reuters). The US 10-year yield rose to about 4.99% on Thursday (Babypips). US rates reach India through the dollar, the rupee and foreign flows.",
+        "source": {
+          "name": "Reuters via Business Recorder",
+          "url": "https://www.brecorder.com/news/40454236/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom"
+        },
+        "also": [
+          {
+            "name": "Babypips",
+            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17"
+          }
+        ]
+      },
+      {
+        "title": "The Bank of Japan raised rates",
+        "text": "The BoJ raised its policy rate to 1.5%, the highest since 1995, on a 7 to 2 vote on Friday; the Nikkei 225 still rose 1.20% (Reuters; dpa). Japanese rates reach global funding costs and flows into Asian markets, including India.",
+        "source": {
+          "name": "Reuters via The Star",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/18/bank-of-japan-raises-rates-to-31-year-high-signals-more-hikes"
+        },
+        "also": [
+          {
+            "name": "dpa via Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-wall-street-higher-101841358.html"
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "when": "Tue 22 Dec",
+        "title": "SEBI board meeting",
+        "text": "On the agenda, according to Informist as reported by Business Today: governance of market infrastructure institutions, additional disclosures by foreign portfolio investors, SME IPOs and the use of issue proceeds.",
+        "source": {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/trending-stocks/story/sebi-board-to-meet-on-december-22-fpi-disclosures-sme-ipo-rules-among-key-proposals-573268-2026-12-15"
+        }
+      },
+      {
+        "when": "Wed 23 Dec",
+        "title": "US GDP and PCE inflation",
+        "text": "The US third-quarter GDP (third estimate) and November PCE inflation are scheduled for Wednesday evening, India time. US data reach India through US yields, the dollar and foreign flows.",
+        "source": {
+          "name": "Finance Calendar",
+          "url": "https://www.financecalendar.com/?p=1312"
+        },
+        "also": [
+          {
+            "name": "Fedratecalc",
+            "url": "https://fedratecalc.com/us-economic-calendar/december-2026/"
+          }
+        ]
+      },
+      {
+        "when": "Fri 25 Dec",
+        "title": "Markets closed for Christmas",
+        "text": "NSE and BSE are closed; trading resumes on Monday 28 Dec.",
+        "source": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/stock-market-holiday-2026-nse-bse-closed-on-december-25-for-christmas-december-trading-schedule/"
+        }
+      },
+      {
+        "when": "26 to 27 Jan",
+        "title": "Next Federal Reserve meeting",
+        "text": "The Fed raised its target range to 4.00% to 4.25% on 9 Dec, and its median projection implies two more quarter-point rises in 2027 (Advisor Perspectives).",
+        "source": {
+          "name": "Advisor Perspectives",
+          "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026?topic=inflation"
+        }
+      }
+    ]
+  },
+  "global": {
+    "headline": "US shares rose on Thursday, the S&P 500 by 3.2% and the Nasdaq by 4.1%; on Friday the Nikkei rose 1.20% after the Bank of Japan raised rates",
+    "items": [
+      {
+        "region": "US",
+        "name": "Dow Jones",
+        "close": 48973.79,
+        "change_pct": 2.2,
+        "as_of": "Close, 17 Dec",
+        "source": {
+          "name": "AP via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
+        }
+      },
+      {
+        "region": "US",
+        "name": "S&P 500",
+        "close": 7196.6,
+        "change_pct": 3.2,
+        "as_of": "Close, 17 Dec",
+        "source": {
+          "name": "AP via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
+        }
+      },
+      {
+        "region": "US",
+        "name": "Nasdaq Composite",
+        "close": 24420.18,
+        "change_pct": 4.1,
+        "as_of": "Close, 17 Dec",
+        "source": {
+          "name": "AP via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
+        }
+      },
+      {
+        "region": "Europe",
+        "name": "FTSE 100",
+        "close": 10596.25,
+        "change_pct": 0.95,
+        "as_of": "Close, 17 Dec",
+        "source": {
+          "name": "Yahoo Finance UK",
+          "url": "https://uk.finance.yahoo.com/news/markets-live-london-set-extend-070900637.html"
+        }
+      },
+      {
+        "region": "Europe",
+        "name": "DAX",
+        "close": 25175.51,
+        "change_pct": 1.42,
+        "as_of": "Close, 17 Dec",
+        "source": {
+          "name": "dpa-AFX via ARIVA.DE",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-weiter-erholt-nach-12245388"
+        }
+      },
+      {
+        "region": "Europe",
+        "name": "CAC 40",
+        "close": 8074.45,
+        "change_pct": 0.77,
+        "as_of": "Close, 17 Dec",
+        "source": {
+          "name": "AFP via Boursorama",
+          "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-finit-en-hausse-entre-ia-et-bce-7b59269c9ee0fe7a47c1c1afa2fb6e22"
+        }
+      },
+      {
+        "region": "Asia",
+        "name": "Nikkei 225",
+        "close": 60482.35,
+        "change_pct": 1.2,
+        "as_of": "Close, 18 Dec",
+        "source": {
+          "name": "dpa via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-wall-street-higher-101841358.html"
+        }
+      },
+      {
+        "region": "Asia",
+        "name": "Hang Seng",
+        "close": 22006.64,
+        "change_pct": 0.61,
+        "as_of": "Close, 18 Dec",
+        "source": {
+          "name": "dpa via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-wall-street-higher-101841358.html"
+        }
+      },
+      {
+        "region": "Asia",
+        "name": "Shanghai Composite",
+        "close": 3619.74,
+        "change_pct": 0.1,
+        "as_of": "Close, 18 Dec",
+        "source": {
+          "name": "dpa via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-wall-street-higher-101841358.html"
+        }
+      },
+      {
+        "region": "Asia",
+        "name": "Kospi",
+        "close": 5150.48,
+        "change_pct": -0.06,
+        "as_of": "Close, 18 Dec",
+        "source": {
+          "name": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/market/2026/12/18/kospi-closes-down-318-points-at-515048"
+        }
+      }
+    ],
+    "note": "Asian closes are for Fri 18 Dec; European and US closes for Thu 17 Dec. The FTSE 100's percentage is worked out from its reported points change. The US 10-year yield and the dollar index are Thursday readings.",
+    "note_sources": [
+      {
+        "name": "AP via Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
+      },
+      {
+        "name": "dpa via Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-wall-street-higher-101841358.html"
+      },
+      {
+        "name": "Babypips",
+        "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17"
+      }
+    ],
+    "us": [
+      {
+        "title": "The session",
+        "text": "On Thursday the Dow rose 2.2% to 48,973.79, the S&P 500 3.2% to 7,196.60 and the Nasdaq Composite 4.1% to 24,420.18. AP called it the S&P 500's second-best day of the year.",
+        "source": {
+          "name": "AP via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
+        },
+        "also": [
+          {
+            "name": "AP via WSVN",
+            "url": "https://wsvn.com/news/us-world/wall-street-ai-boom-rally/"
+          }
+        ]
+      },
+      {
+        "title": "Chipmakers led",
+        "text": "Nvidia rose 11.8% and AMD 11.6% after Commerce Secretary Howard Lutnick defended Nvidia's chief executive before a Senate committee and Treasury Secretary Scott Bessent said chip exports to China could eventually be allowed (New York Post).",
+        "source": {
+          "name": "New York Post via AOL",
+          "url": "https://www.aol.com/articles/dow-soars-1-000-points-223629000.html"
+        }
+      },
+      {
+        "title": "Company news",
+        "text": "Oracle rose 7.4% after its quarterly results, Moderna 13.5% on cancer vaccine trial data and CarMax 13.7% after its results, while Lennar fell 4.8% (AP).",
+        "source": {
+          "name": "AP via WSVN",
+          "url": "https://wsvn.com/news/us-world/wall-street-ai-boom-rally/"
+        }
+      },
+      {
+        "title": "Yields and the dollar",
+        "text": "The 10-year Treasury yield rose to about 4.99% from 4.90% (Babypips; AP put it at 4.98%), and the dollar index fell 0.51% to 106.04 from Wednesday's 21-month high (Babypips).",
+        "source": {
+          "name": "Babypips",
+          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17"
+        },
+        "also": [
+          {
+            "name": "AP via WSVN",
+            "url": "https://wsvn.com/news/us-world/wall-street-ai-boom-rally/"
+          }
+        ]
+      }
+    ],
+    "extras": [
+      {
+        "label": "US 10-year yield",
+        "value": 4.99,
+        "format": "pct_level",
+        "as_of": "17 Dec",
+        "detail": "About 4.99% on Thursday, up from 4.90% (Babypips; AP put it at 4.98%)",
+        "source": {
+          "name": "Babypips",
+          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17"
+        },
+        "also": [
+          {
+            "name": "AP via WSVN",
+            "url": "https://wsvn.com/news/us-world/wall-street-ai-boom-rally/"
+          }
+        ]
+      },
+      {
+        "label": "Dollar index",
+        "value": 106.04,
+        "format": "level",
+        "as_of": "Close, 17 Dec",
+        "detail": "106.04, down 0.51% on Thursday from a 21-month high on Wednesday (Babypips); 105.95 on Friday morning (PTI)",
+        "source": {
+          "name": "Babypips",
+          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17"
+        },
+        "also": [
+          {
+            "name": "PTI via Business Standard",
+            "url": "https://www.business-standard.com/amp/finance/news/rupee-rises-12-paise-to-92-15-against-us-dollar-during-early-trade-126121800149_1.html"
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "title": "Bank of Japan raised its rate to 1.5%",
+        "text": "On Fri 18 Dec the BoJ raised its policy rate by a quarter point to 1.5%, the highest since 1995, on a 7 to 2 vote. Oxford Economics' Shigeto Nagai expects another rise in April (Al Jazeera). Yen funding costs reach global risk appetite and flows into India.",
+        "source": {
+          "name": "Reuters via The Star",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/18/bank-of-japan-raises-rates-to-31-year-high-signals-more-hikes"
+        },
+        "also": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995"
+          }
+        ]
+      },
+      {
+        "title": "ECB raised, Bank of England held",
+        "text": "On 17 Dec the ECB raised its deposit rate by a quarter point to 2.75%, and the Bank of England kept Bank Rate at 4% on a 5 to 4 vote (Investing.com; Babypips). Global rates reach India through the dollar, bond yields and foreign flows.",
+        "source": {
+          "name": "Investing.com",
+          "url": "https://ca.investing.com/news/stock-market-news/european-shares-jump-to-snap-5day-slide-as-countdown-begins-to-ecb-boe-hikes-5018231"
+        },
+        "also": [
+          {
+            "name": "Babypips",
+            "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17"
+          }
+        ]
+      },
+      {
+        "title": "Tanker attacks in the Gulf",
+        "text": "Iran hit at least eight tankers in 24 hours on 17 Dec, the most in a day since the war began in February, and Brent settled 4% higher (Reuters). Crude reaches India through the import bill, the rupee and inflation.",
+        "source": {
+          "name": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/oil-prices-settle-4-middle-east-tanker-attacks-fan-supply-concerns"
+        }
+      }
+    ]
+  },
+  "metals": {
+    "headline": "IBJA's morning gold rate was 0.10% above Thursday morning's and silver 0.55% lower; Reuters said spot gold was on track for a second weekly fall",
+    "ibja": {
+      "date": "18 Dec 2026",
+      "session": "AM",
+      "gold_999_10g": 125615.0,
+      "gold_prev": 125494.0,
+      "silver_999_kg": 148065.0,
+      "silver_prev": 148890.0,
+      "prev_date": "17 Dec 2026 AM",
+      "source": {
+        "name": "IBJA",
+        "url": "https://www.ibjarates.com/"
+      }
+    },
+    "international": [
+      {
+        "label": "Spot gold, 18 Dec",
+        "value": 3672.29,
+        "format": "usd_oz",
+        "change_pct": -0.6,
+        "detail": "$3,672.29 an ounce during Asian trading on Fri 18 Dec, down 0.6% (Reuters)",
+        "source": {
+          "name": "Reuters via Business Recorder",
+          "url": "https://www.brecorder.com/news/40454236/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom"
+        },
+        "also": [
+          {
+            "name": "dpa via Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-wall-street-higher-101841358.html"
+          }
+        ]
+      },
+      {
+        "label": "Spot silver, 18 Dec",
+        "value": 42.73,
+        "format": "usd_oz",
+        "change_pct": -1.6,
+        "detail": "$42.73 an ounce during Asian trading on Fri 18 Dec, down 1.6% (Reuters)",
+        "source": {
+          "name": "Reuters via Business Recorder",
+          "url": "https://www.brecorder.com/news/40454236/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom"
+        }
+      }
+    ],
+    "commentary": [
+      {
+        "text": "IBJA's morning rates on Fri 18 Dec were ₹1,25,615 per 10 g for gold 999 and ₹1,48,065 per kg for silver 999, ₹121 higher and ₹825 lower than Thursday morning's; the afternoon rates were not yet published. Thursday's afternoon rates were ₹1,25,548 and ₹1,49,272. IBJA's rates exclude GST and making charges.",
+        "source": {
+          "name": "IBJA",
+          "url": "https://www.ibjarates.com/"
+        }
+      },
+      {
+        "text": "Reuters said spot gold was on track for a second weekly fall, as hawkish comments from Fed officials strengthened expectations of more US rate rises; CME FedWatch showed an 85% chance of a January rise. Silver was also heading for a second weekly fall.",
+        "source": {
+          "name": "Reuters via Business Recorder",
+          "url": "https://www.brecorder.com/news/40454236/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom"
+        }
+      },
+      {
+        "text": "Swiss gold exports rose 16% from October in November, and shipments to India reached a 13-month high, Reuters reported. Gold pays no interest, so its price is often compared with the dollar and bond yields.",
+        "source": {
+          "name": "Reuters via Business Recorder",
+          "url": "https://www.brecorder.com/news/40454236/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom"
+        }
+      }
+    ]
+  },
+  "results": [],
+  "big_movers": [
+    {
+      "company": "Waaree Energies",
+      "change_pct": -8.28,
+      "close": 2119.0,
+      "reason": "The PM Surya Ghar rooftop solar portal stopped taking new applications (Upstox)",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/WAAREEENER.NS/"
+      },
+      "also": [
+        {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/waaree-energies-premier-energies-decline-after-pm-surya-ghar-muft-bijli-yojana-scheme-halts-fresh-applications/article-205265/"
+        }
+      ]
+    },
+    {
+      "company": "National Fertilizers",
+      "change_pct": 7.44,
+      "close": 65.72,
+      "reason": "Its board approved a ₹10,382 crore urea plant at Nangal (Upstox)",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NFL.NS/"
+      },
+      "also": [
+        {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/national-fertilizers-shares-rally-13-on-10-382-crore-urea-manufactuing-plant-push-stock-falls-26-ytd/article-205268/"
+        }
+      ]
+    },
+    {
+      "company": "Black Box",
+      "change_pct": 7.42,
+      "close": 1101.55,
+      "reason": "An additional order of about USD 140 million from a US-based customer was reported (Trade Brains)",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BBOX.NS/"
+      },
+      "also": [
+        {
+          "name": "Trade Brains",
+          "url": "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-18-december-gift-nifty-signals-positive-opening-oil-india-reliance-and-tata-motors-in-focus-12920255"
+        }
+      ]
+    },
+    {
+      "company": "Premier Energies",
+      "change_pct": -7.22,
+      "close": 730.0,
+      "reason": "The same PM Surya Ghar portal pause (Upstox)",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/PREMIERENE.NS/"
+      },
+      "also": [
+        {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/waaree-energies-premier-energies-decline-after-pm-surya-ghar-muft-bijli-yojana-scheme-halts-fresh-applications/article-205265/"
+        }
+      ]
+    }
+  ],
+  "corporate_actions": {
+    "window": "Fri 18 Dec to Mon 28 Dec",
+    "headline": "GAIL's dividend record date is 22 Dec, Vedanta Aluminium's board considers a buyback on 22 Dec, and Bosch's split and bonus record date is 23 Dec",
+    "note": "Reported dates only; not a recommendation.",
+    "items": [
+      {
+        "company": "GAIL (India)",
+        "action": "Interim dividend of ₹5 a share for FY27",
+        "date": "Tue 22 Dec (record date)",
+        "details": "approved by the board on 16 Dec",
+        "source": {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/stocks/gail-india-approves-interim-dividend-of-5-per-share-for-fy27-record-date-set-on-december-22-2026"
+        },
+        "also": [
+          {
+            "name": "DSIJ",
+            "url": "https://insights.dsij.in/dsijarticledetail/gail-approves-rs-5-interim-dividend-sets-december-22-record-date"
+          }
+        ]
+      },
+      {
+        "company": "Vedanta Aluminium Metal",
+        "action": "Board to consider a share buyback proposal; size, price and method not yet announced",
+        "date": "Tue 22 Dec (board meeting)",
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/vedanta-aluminium-buyback-board-to-consider-share-repurchase-proposal-on-december-22-key-details-to-know/article-205245/"
+        }
+      },
+      {
+        "company": "Bosch",
+        "action": "Stock split 1:5 (one ₹10 share into five ₹2 shares) and bonus issue 3:1, so one existing share becomes 20",
+        "date": "Wed 23 Dec (record date)",
+        "details": "approved by shareholders by postal ballot (result 17 Dec); bonus allotment 24 Dec, with the bonus shares expected to trade from 28 Dec",
+        "source": {
+          "name": "DSIJ",
+          "url": "https://insights.dsij.in/dsijarticledetail/bosch-bonus-issue-1-share-to-become-20-record-date-december-23-61067"
+        },
+        "also": [
+          {
+            "name": "Angel One",
+            "url": "https://www.angelone.in/news/stocks/bosch-share-price-in-focus-as-it-sets-december-23-2026-as-record-date-for-stock-split-and-bonus-issue"
+          }
+        ]
+      }
+    ]
+  },
+  "stories": [
+    {
+      "topic": "Corporate",
+      "relevance": "Sector",
+      "headline": "Accenture's revenue for the quarter to November rose 4% in dollars to $19.44 billion",
+      "what": "New bookings were $21.45 billion, up 2% in dollars. Accenture kept its FY27 outlook of 3% to 6% revenue growth in local currency and lowered its earnings-per-share range to $14.11 to $14.53 because of currency effects (Accenture filing).",
+      "why": "Indian IT services firms compete for the same global clients, so Accenture's bookings are read as a sign of demand. Nifty IT rose 1.35% on Friday.",
+      "source": {
+        "name": "Accenture filing (SEC Form 8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000056/q1fy27earnings8-kexhibit.htm"
+      },
+      "also": [
+        {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/infosys-tcs-hcl-tech-it-stocks-in-spotlight-after-accenture-q1-earnings-what-you-need-to-know/article-205257/"
+        }
+      ]
+    },
+    {
+      "topic": "Corporate",
+      "relevance": "Sector",
+      "headline": "National Fertilizers' board approved a ₹10,382 crore urea plant at Nangal",
+      "what": "The gas-based brownfield plant would make 12.7 lakh tonnes a year, take about 36 months to build and replace the existing 5 lakh tonne plant there (Upstox, citing the exchange filing).",
+      "why": "Higher domestic urea output reaches India's fertiliser imports and the subsidy bill.",
+      "source": {
+        "name": "Upstox News",
+        "url": "https://upstox.com/news/market-news/stocks/national-fertilizers-shares-rally-13-on-10-382-crore-urea-manufactuing-plant-push-stock-falls-26-ytd/article-205268/"
+      }
+    },
+    {
+      "topic": "Policy",
+      "relevance": "Sector",
+      "headline": "The PM Surya Ghar rooftop solar portal stopped taking new applications",
+      "what": "New registrations stopped from the night of 10 Dec; submitted applications are still processed. Energética India reported applications nearing the scheme's target of one crore households.",
+      "why": "Scheme demand supports orders for domestic solar module and cell makers.",
+      "source": {
+        "name": "Energética India",
+        "url": "https://www.energetica-india.net/news/pm-surya-ghar-portal-stops-accepting-new-applications"
+      },
+      "also": [
+        {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/waaree-energies-premier-energies-decline-after-pm-surya-ghar-muft-bijli-yojana-scheme-halts-fresh-applications/article-205265/"
+        }
+      ]
+    },
+    {
+      "topic": "Mutual funds",
+      "relevance": "On the radar",
+      "headline": "Union Mutual Fund named Pratik Dharmshi its Head of Equity",
+      "what": "Dharmshi, an equity fund manager at Union AMC since December 2024, will report to chief investment officer Harshad Patwardhan. He succeeds Sanjay Bembalkar, who is leaving (Cafemutual, 16 Dec). No effective date was given.",
+      "why": "A change in who leads a fund house's equity team is part of what investors can track in its scheme documents and announcements.",
+      "source": {
+        "name": "Cafemutual",
+        "url": "https://cafemutual.com/news/industry/39574-union-amc-elevates-pratik-dharmshi-as-head-equity"
+      }
+    }
+  ],
+  "ipos": {
+    "headline": "Atomberg Technologies listed 30.71% above its issue price on NSE and PRISM (OYO's parent) 3.85% above; Svatantra Microfin and Sillverton Industries closed, and Anjali Labtech opened",
+    "items": [
+      {
+        "company": "Atomberg Technologies",
+        "status": "Listed",
+        "facts": [
+          "Listed on 18 Dec at ₹166 on NSE, 30.71% above the issue price of ₹127, and at ₹164.90 on BSE, 29.84% above",
+          "Subscribed 132.55 times overall: non-institutional investors 146.41 times, qualified institutions 143.61 times, retail 82.16 times",
+          "₹1,329.26 crore (fresh issue ₹424.69 crore and an offer for sale of ₹904.57 crore)"
+        ],
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/ipo/atomberg-technologies-shares-list-at-31-premium-on-nse-here-s-how-much-investors-made-per-lot/article-205251/"
+        },
+        "also": [
+          {
+            "name": "Inc42",
+            "url": "https://inc42.com/buzz/atomberg-ipo-subscribed-126-80x-on-day-3-niis-lead-demand/"
+          }
+        ]
+      },
+      {
+        "company": "PRISM (OYO's parent)",
+        "status": "Listed",
+        "facts": [
+          "Listed on 18 Dec at ₹13.50 on NSE and BSE, 3.85% above the issue price of ₹13",
+          "Subscribed 1.74 times overall: retail 2.64 times, qualified institutions 1.58 times, non-institutional investors 1.46 times",
+          "₹3,350 crore, all a fresh issue"
+        ],
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/ipo/oyo-shares-list-at-nearly-4-premium-on-nse-bse-here-s-how-much-investors-made-per-lot/article-205258/"
+        },
+        "also": [
+          {
+            "name": "Inc42",
+            "url": "https://inc42.com/buzz/oyo-parent-prism-makes-stock-market-debut-at-3-85-premium-to-ipo-price/"
+          }
+        ]
+      },
+      {
+        "company": "Svatantra Microfin",
+        "status": "Closed",
+        "facts": [
+          "Bidding closed on 18 Dec; allotment Mon 21 Dec; listing expected Wed 23 Dec on NSE and BSE",
+          "Subscribed 1.92 times overall near the end of bidding (NSE data): qualified institutions 4.44 times, non-institutional investors 1.46 times, retail 0.68 times",
+          "Price band ₹104 to ₹110 a share; ₹2,115 crore (fresh issue ₹1,365 crore and an offer for sale of ₹750 crore)"
+        ],
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/ipo/svatantra-microfin-ipo-day-3-check-subscription-status-allotment-date-and-steps/article-205240/"
+        }
+      },
+      {
+        "company": "Sillverton Industries",
+        "status": "Closed",
+        "facts": [
+          "Bidding closed on 18 Dec; allotment Mon 21 Dec; listing expected Wed 23 Dec",
+          "Subscribed 6.70 times overall near the end of bidding (NSE data): non-institutional investors 15.57 times, retail 5.26 times, qualified institutions 2.43 times",
+          "Price band ₹68 to ₹72 a share; ₹425 crore (fresh issue ₹255.80 crore and an offer for sale of ₹169.20 crore)"
+        ],
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/ipo/sillverton-industries-ipo-day-3-check-subscription-status-allotment-date-and-steps/article-205249/"
+        }
+      },
+      {
+        "company": "Anjali Labtech",
+        "status": "Open",
+        "facts": [
+          "Open 18 to 22 Dec; proposed listing 28 Dec",
+          "Subscribed 2.44 times overall near the end of the first day (NSE data): non-institutional investors 5.31 times, retail 2.60 times, qualified institutions 0.01 times",
+          "Price band ₹512 to ₹539 a share; ₹1,100 crore (fresh issue ₹925 crore and an offer for sale of ₹175 crore); minimum bid 27 shares"
+        ],
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/ipo/anjali-labtech-ipo-fully-subscribed-on-day-1-check-price-band-and-lot-size/article-205283/"
+        }
+      },
+      {
+        "company": "Carlsberg India",
+        "status": "Open",
+        "facts": [
+          "Open 17 to 21 Dec; allotment 22 Dec; listing expected 24 Dec",
+          "Subscribed about 1.56 times overall by early afternoon on the second day, 18 Dec (exchange data); retail 1.61 times, qualified institutions 0.23 times",
+          "Price band ₹404 to ₹425 a share; ₹3,672.80 crore, all an offer for sale; minimum bid 35 shares"
+        ],
+        "source": {
+          "name": "Reuters via MarketScreener",
+          "url": "https://www.marketscreener.com/news/carlsberg-india-ipo-fully-subscribed-as-investors-back-premium-beer-push-ce7850ddde88f222"
+        },
+        "also": [
+          {
+            "name": "Upstox News",
+            "url": "https://upstox.com/news/market-news/ipo/carlsberg-india-ipo-opens-dec-17-sets-price-band-at-404-425-pr-share-check-lot-size-and-key-dates/article-204981/"
+          }
+        ]
+      },
+      {
+        "company": "Hotel Polo Towers, Ujin Pharma and Appl Containers",
+        "status": "Open",
+        "facts": [
+          "Open 17 to 21 Dec; allotment 22 Dec; listing expected 24 Dec",
+          "Price bands: Hotel Polo Towers ₹255 to ₹268, Ujin Pharma ₹145 to ₹153, Appl Containers ₹774 to ₹819 a share"
+        ],
+        "source": {
+          "name": "Upstox News (Hindi)",
+          "url": "https://upstox.com/hindi/news/market-news/latest-updates/ujin-pharma-hotel-polo-appl-containers-carlsberg-india-ipo-opens-for-subscription-price-band-lot-size-business/article-205186/"
+        },
+        "also": [
+          {
+            "name": "Outlook Money",
+            "url": "https://www.outlookmoney.com/invest/upcoming-ipos-this-week-eight-mainboard-four-sme-ipos-to-open"
+          }
+        ]
+      }
+    ],
+    "note": "Facts only. Kubeerra does not give views on IPO applications."
+  },
+  "mf": {
+    "headline": "In November, equity funds took a net ₹6,929 crore, 79% less than in October, while silver ETFs took ₹9,278 crore and gold ETFs ₹9,077 crore",
+    "period": "November 2026 (AMFI data released 10 Dec)",
+    "stats": [
+      {
+        "label": "SIP contributions",
+        "value": 31965,
+        "format": "crore",
+        "change_pct": -0.61,
+        "detail": "Down 0.6% from ₹32,160 crore in October, from about 9.99 crore contributing accounts; SIP assets stood at ₹19.47 lakh crore, about 21.9% of industry assets (Cafemutual)",
+        "source": {
+          "name": "Cafemutual",
+          "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+        }
+      },
+      {
+        "label": "Debt fund net flows",
+        "value": -28667.24,
+        "format": "crore_signed",
+        "flow": true,
+        "detail": "Net outflows in November, after net inflows in October: overnight funds had net outflows of ₹30,599 crore and money market funds of ₹17,234 crore, while liquid funds took ₹23,945 crore (Cafemutual; Upstox News)",
+        "source": {
+          "name": "Cafemutual",
+          "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+        },
+        "also": [
+          {
+            "name": "Upstox News",
+            "url": "https://upstox.com/news/personal-finance/mutual-funds/amfi-november-2026-data-equity-inflows-fall-79-to-rs-6-929-crore-as-aum-rises-to-rs-88-89-lakh-crore/article-204792/"
+          }
+        ]
+      },
+      {
+        "label": "Equity fund net inflows",
+        "value": 6929.26,
+        "format": "crore",
+        "flow": true,
+        "change_pct": -79.0,
+        "detail": "Down from ₹32,994 crore in October; equity redemptions rose 50.8% to ₹49,156 crore (Cafemutual; Upstox News)",
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/personal-finance/mutual-funds/amfi-november-2026-data-equity-inflows-fall-79-to-rs-6-929-crore-as-aum-rises-to-rs-88-89-lakh-crore/article-204792/"
+        },
+        "also": [
+          {
+            "name": "Cafemutual",
+            "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+          }
+        ]
+      },
+      {
+        "label": "Industry assets",
+        "value": 88.89,
+        "format": "lakh_crore",
+        "change_pct": 6.6,
+        "detail": "Net assets at 30 Nov, up from ₹83.39 lakh crore at the end of October, while all funds together had net outflows of ₹4,179 crore (Cafemutual; Upstox News)",
+        "source": {
+          "name": "Cafemutual",
+          "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+        },
+        "also": [
+          {
+            "name": "Upstox News",
+            "url": "https://upstox.com/news/personal-finance/mutual-funds/amfi-november-2026-data-equity-inflows-fall-79-to-rs-6-929-crore-as-aum-rises-to-rs-88-89-lakh-crore/article-204792/"
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Small cap funds took a net ₹5,258 crore in November, mid cap ₹3,801 crore, flexi cap ₹3,122 crore, multi cap ₹1,719 crore and large and mid cap ₹1,264 crore (AMFI).",
+        "source": {
+          "name": "AMFI Monthly Note, November 2026",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        }
+      },
+      {
+        "text": "Large cap funds had net outflows of ₹3,521 crore, thematic funds of ₹2,245 crore, ELSS funds of ₹1,283 crore and sectoral funds of ₹415 crore (AMFI).",
+        "source": {
+          "name": "AMFI Monthly Note, November 2026",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        }
+      },
+      {
+        "text": "AMFI attributed the 6.6% rise in industry assets to mark-to-market gains, as all funds together had net outflows of ₹4,179 crore (AMFI).",
+        "source": {
+          "name": "AMFI Monthly Note, November 2026",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        }
+      },
+      {
+        "text": "Debt funds had net outflows of ₹28,667 crore: overnight funds had net outflows of ₹30,599 crore and money market funds of ₹17,234 crore, while liquid funds took ₹23,945 crore (AMFI).",
+        "source": {
+          "name": "AMFI Monthly Note, November 2026",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        }
+      },
+      {
+        "text": "Silver ETFs took a net ₹9,278 crore and gold ETFs ₹9,077 crore, against ₹3,092 crore and ₹3,474 crore in October; index funds had net outflows of ₹1,801 crore and equity ETFs of ₹825 crore (AMFI; Upstox News).",
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/personal-finance/mutual-funds/amfi-november-2026-data-equity-inflows-fall-79-to-rs-6-929-crore-as-aum-rises-to-rs-88-89-lakh-crore/article-204792/"
+        }
+      },
+      {
+        "text": "Hybrid funds took a net ₹2,783 crore, with arbitrage funds at ₹5,845 crore (Cafemutual).",
+        "source": {
+          "name": "Cafemutual",
+          "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+        }
+      },
+      {
+        "text": "Folios rose by 17.87 lakh to 28.96 crore, and new SIP registrations (49.62 lakh) were fewer than SIP accounts discontinued or matured (50.87 lakh) (AMFI; Cafemutual).",
+        "source": {
+          "name": "Cafemutual",
+          "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+        }
+      }
+    ],
+    "nfos": [
+      {
+        "scheme": "SBI MSCI India ETF",
+        "fund_house": "SBI Mutual Fund",
+        "category": "ETF tracking the MSCI India Index",
+        "dates": "15 to 18 Dec (closed 18 Dec)",
+        "min_investment": "₹5,000",
+        "riskometer": "Very High",
+        "source": {
+          "name": "SBI Mutual Fund NFO presentation",
+          "url": "https://www.sbimf.com/docs/default-source/mailers_doc/nfo-ppt-sbi-msci-india-etf.pdf"
+        }
+      },
+      {
+        "scheme": "Tata Nifty Metal Index Fund",
+        "fund_house": "Tata Mutual Fund",
+        "category": "Index fund tracking the Nifty Metal Index",
+        "dates": "10 to 24 Dec",
+        "min_investment": "₹5,000",
+        "riskometer": "Very High",
+        "source": {
+          "name": "Tata Mutual Fund scheme page",
+          "url": "https://www.tatamutualfund.com/mutual-funds/tata-nifty-metal-index-fund-direct-growth"
+        }
+      },
+      {
+        "scheme": "Tata Nifty Energy Index Fund",
+        "fund_house": "Tata Mutual Fund",
+        "category": "Index fund tracking the Nifty Energy Index",
+        "dates": "10 to 24 Dec",
+        "min_investment": "₹5,000",
+        "riskometer": "Very High",
+        "source": {
+          "name": "Tata Mutual Fund scheme page",
+          "url": "https://www.tatamutualfund.com/mutual-funds/tata-nifty-energy-index-fund-direct-growth"
+        }
+      },
+      {
+        "scheme": "Axis Nifty MidSmallcap 400 Index Fund",
+        "fund_house": "Axis Mutual Fund",
+        "category": "Index fund tracking the Nifty MidSmallcap 400 Index",
+        "dates": "14 to 28 Dec",
+        "min_investment": null,
+        "riskometer": "Very High",
+        "source": {
+          "name": "Axis Mutual Fund NFO page",
+          "url": "https://www.axismf.com/nfo/n4-dg"
+        }
+      }
+    ],
+    "nfo_summary": {
+      "text": "Cafemutual's list dated 15 Dec shows 14 new fund offers open on 18 Dec, and Cafemutual reported on 17 Dec that one more, an ETF, opened on 18 Dec. Four are named above, with the riskometer levels and, where shown, minimum investments read in their fund houses' own documents or pages on 18 Dec. The other eleven, closing from 18 to 28 Dec, are not named because no fund house document giving their riskometer level was read on 18 Dec; they include ETFs, index funds, life cycle funds, a fund of funds, a dynamic asset allocation fund, a large and mid cap fund and a contra fund (Cafemutual). Each scheme's category, riskometer level and terms are in its scheme information document. This list is reported for information only and is not a recommendation.",
+      "source": {
+        "name": "Cafemutual",
+        "url": "https://cafemutual.com/news/nfo/38428-nfos-open-on-december-15"
+      }
+    },
+    "regulatory": [
+      {
+        "body": "SEBI",
+        "date": "Circular of 15 Dec 2026; in effect the same day",
+        "text": "Fund houses will publish staff pay in consolidated form, without names: combined pay for the CEO, CIO and COO, combined pay for the ten highest-paid employees, the number paid ₹1.02 crore or more a year, and the CEO's pay as a multiple of the median employee's. On request, unitholders can get the consolidated pay of the managers of schemes they hold (SEBI).",
+        "source": {
+          "name": "SEBI circular, 15 Dec 2026",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797335074571.pdf"
+        }
+      },
+      {
+        "body": "SEBI",
+        "date": "Circular of 25 Nov 2026; from 24 Dec 2026",
+        "text": "From 24 Dec, if a KYC registration agency already holds an investor's mobile number as verified and seeded with Aadhaar, verifying it again is optional for the intermediary. For mutual funds, the fund house or its registrar must tell the agency within five working days once an investor's account has had a zero balance across all folios for six months (SEBI).",
+        "source": {
+          "name": "SEBI circular, 25 Nov 2026",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795605346389.pdf"
+        }
+      }
+    ],
+    "link": {
+      "name": "Kubeerra guide: How to read a mutual fund factsheet",
+      "url": "https://www.kubeerra.com/blogs/how-to-read-a-mutual-fund-factsheet"
+    },
+    "category_explainer": {
+      "category": "Liquid Fund",
+      "text": "Under SEBI's categorisation circular of 26 Feb 2026, a liquid fund is an open-ended liquid scheme that may invest only in debt and money market securities with a maturity of up to 91 days (SEBI). Because its holdings mature within weeks, its value usually moves less with interest rates than that of longer-term debt funds, but it still carries risk: a downgrade or default by an issuer it holds can reduce its value. Each scheme's riskometer level is in its fund house's documents.",
+      "source": {
+        "name": "SEBI circular, 26 Feb 2026",
+        "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1772079826878.pdf"
+      }
+    }
+  },
+  "learn": {
+    "id": "L-034",
+    "title": "How fund assets can grow without new money",
+    "paragraphs": [
+      "A fund's assets change for two reasons: money that investors add or take out (net flows), and changes in the prices of what the fund already holds, called mark-to-market gains or losses.",
+      "November shows the difference. All funds together had net outflows of ₹4,179 crore, yet industry assets rose 6.6% to ₹88.89 lakh crore, and AMFI attributed the rise to mark-to-market gains (AMFI). So when you read that assets grew, check the flow figures too: growth in assets does not by itself mean more money came in, and prices can move the other way."
+    ],
+    "illustration": null,
+    "link": {
+      "name": "Kubeerra guide: How to read a mutual fund factsheet",
+      "url": "https://www.kubeerra.com/blogs/how-to-read-a-mutual-fund-factsheet"
+    },
+    "sources": [
+      {
+        "name": "AMFI Monthly Note, November 2026",
+        "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+      },
+      {
+        "name": "Upstox News",
+        "url": "https://upstox.com/news/personal-finance/mutual-funds/amfi-november-2026-data-equity-inflows-fall-79-to-rs-6-929-crore-as-aum-rises-to-rs-88-89-lakh-crore/article-204792/"
+      }
+    ]
+  },
+  "day_ahead_title": "Coming up: Monday 21 Dec to Tuesday 29 Dec",
+  "day_ahead": [
+    {
+      "time": "Mon 21 Dec",
+      "event": "Carlsberg India, Hotel Polo Towers, Ujin Pharma and Appl Containers IPOs close; Svatantra Microfin and Sillverton Industries allotments; Anjali Labtech IPO's second day.",
+      "source": {
+        "name": "Upstox News (Hindi)",
+        "url": "https://upstox.com/hindi/news/market-news/latest-updates/ujin-pharma-hotel-polo-appl-containers-carlsberg-india-ipo-opens-for-subscription-price-band-lot-size-business/article-205186/"
+      },
+      "also": [
+        {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/ipo/svatantra-microfin-ipo-day-3-check-subscription-status-allotment-date-and-steps/article-205240/"
+        },
+        {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/ipo/sillverton-industries-ipo-day-3-check-subscription-status-allotment-date-and-steps/article-205249/"
+        }
+      ]
+    },
+    {
+      "time": "Tue 22 Dec",
+      "event": "SEBI board meeting; NIFTY weekly options expiry; GAIL's dividend record date; Vedanta Aluminium Metal's board considers a buyback; Anjali Labtech IPO closes; Carlsberg India allotment.",
+      "source": {
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/markets/trending-stocks/story/sebi-board-to-meet-on-december-22-fpi-disclosures-sme-ipo-rules-among-key-proposals-573268-2026-12-15"
+      },
+      "also": [
+        {
+          "name": "Ventura Securities",
+          "url": "https://www.venturasecurities.com/blog/fo-expiry-dates-in-december-2026-nse-bse-and-mcx-calendar/"
+        },
+        {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/vedanta-aluminium-buyback-board-to-consider-share-repurchase-proposal-on-december-22-key-details-to-know/article-205245/"
+        }
+      ]
+    },
+    {
+      "time": "Wed 23 Dec",
+      "event": "Bosch's record date for its split and bonus; Svatantra Microfin and Sillverton Industries expected to list; US third-quarter GDP and November PCE inflation (7:00 PM IST).",
+      "source": {
+        "name": "DSIJ",
+        "url": "https://insights.dsij.in/dsijarticledetail/bosch-bonus-issue-1-share-to-become-20-record-date-december-23-61067"
+      },
+      "also": [
+        {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/ipo/svatantra-microfin-ipo-day-3-check-subscription-status-allotment-date-and-steps/article-205240/"
+        },
+        {
+          "name": "Finance Calendar",
+          "url": "https://www.financecalendar.com/?p=1312"
+        }
+      ]
+    },
+    {
+      "time": "Thu 24 Dec",
+      "event": "Carlsberg India, Hotel Polo Towers, Ujin Pharma and Appl Containers expected to list; Sensex weekly options expiry; SEBI's KYC changes take effect.",
+      "source": {
+        "name": "Upstox News",
+        "url": "https://upstox.com/news/market-news/ipo/carlsberg-india-ipo-opens-dec-17-sets-price-band-at-404-425-pr-share-check-lot-size-and-key-dates/article-204981/"
+      },
+      "also": [
+        {
+          "name": "Ventura Securities",
+          "url": "https://www.venturasecurities.com/blog/fo-expiry-dates-in-december-2026-nse-bse-and-mcx-calendar/"
+        }
+      ]
+    },
+    {
+      "time": "Fri 25 Dec",
+      "event": "Markets closed for Christmas.",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/stock-market-holiday-2026-nse-bse-closed-on-december-25-for-christmas-december-trading-schedule/"
+      }
+    },
+    {
+      "time": "Mon 28 Dec",
+      "event": "Anjali Labtech's proposed listing; Bosch's bonus shares expected to start trading.",
+      "source": {
+        "name": "Upstox News",
+        "url": "https://upstox.com/news/market-news/ipo/anjali-labtech-ipo-fully-subscribed-on-day-1-check-price-band-and-lot-size/article-205283/"
+      },
+      "also": [
+        {
+          "name": "DSIJ",
+          "url": "https://insights.dsij.in/dsijarticledetail/bosch-bonus-issue-1-share-to-become-20-record-date-december-23-61067"
+        }
+      ]
+    },
+    {
+      "time": "Tue 29 Dec",
+      "event": "NSE monthly equity derivatives expiry.",
+      "source": {
+        "name": "Ventura Securities",
+        "url": "https://www.venturasecurities.com/blog/fo-expiry-dates-in-december-2026-nse-bse-and-mcx-calendar/"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5ENSEI/"
+    },
+    {
+      "name": "ANI via The Tribune",
+      "url": "https://www.tribuneindia.com/news/business/sensex-nifty-end-marginally-higher-psu-bank-pharma-stocks-lead-sectoral-gains"
+    },
+    {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5ENSEBANK/"
+    },
+    {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS/"
+    },
+    {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5ECNXSC/"
+    },
+    {
+      "name": "Yahoo Finance quote pages",
+      "url": "https://finance.yahoo.com/quote/BSE.NS/"
+    },
+    {
+      "name": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+    },
+    {
+      "name": "DSIJ",
+      "url": "https://insights.dsij.in/dsijarticledetail/sensex-gains-142-points-nifty-50-rises-69-points-as-markets-swing-between-gains-and-losses-61078"
+    },
+    {
+      "name": "Upstox",
+      "url": "https://upstox.com/fii-dii-data/"
+    },
+    {
+      "name": "PTI via Business Standard",
+      "url": "https://www.business-standard.com/amp/finance/news/rupee-rises-12-paise-to-92-15-against-us-dollar-during-early-trade-126121800149_1.html"
+    },
+    {
+      "name": "Reuters via Business Recorder",
+      "url": "https://www.brecorder.com/news/40454241/indian-rupees-recovery-stalls-as-oil-gains-year-end-caution-keep-traders-on-sidelines"
+    },
+    {
+      "name": "SquawkNews",
+      "url": "https://squawknews.com/news/1081801-india-10-yr-benchmark-govt-bond-yield-ends-at-7-2385-previous-close-7-2115"
+    },
+    {
+      "name": "SquawkNews",
+      "url": "https://squawknews.com/news/1095673-india-10-yr-benchmark-govt-bond-yield-at-7-2356-previous-close-7-2385"
+    },
+    {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+    },
+    {
+      "name": "Reuters via Euronext",
+      "url": "https://live.euronext.com/en/financial-news/oil-prices-settle-4-middle-east-tanker-attacks-fan-supply-concerns"
+    },
+    {
+      "name": "Yahoo Finance index quote pages",
+      "url": "https://finance.yahoo.com/quote/%5ECNXPSUBANK/"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/stocks/sbi-union-bank-shares-jump-as-report-on-higher-foreign-investment-limit-lifts-psu-bank-stocks/article-205273/"
+    },
+    {
+      "name": "CNBC-TV18 via TradingView",
+      "url": "https://www.tradingview.com/news/cnbctv:daa624e59094b:0/"
+    },
+    {
+      "name": "PTI via Deccan Herald",
+      "url": "https://www.deccanherald.com/business/markets/rupee-rises-12-paise-to-9215-against-us-dollar-in-early-trade-4258903"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/stocks/waaree-energies-premier-energies-decline-after-pm-surya-ghar-muft-bijli-yojana-scheme-halts-fresh-applications/article-205265/"
+    },
+    {
+      "name": "Energética India",
+      "url": "https://www.energetica-india.net/news/pm-surya-ghar-portal-stops-accepting-new-applications"
+    },
+    {
+      "name": "AP via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
+    },
+    {
+      "name": "New York Post via AOL",
+      "url": "https://www.aol.com/articles/dow-soars-1-000-points-223629000.html"
+    },
+    {
+      "name": "Reuters via Business Recorder",
+      "url": "https://www.brecorder.com/news/40454236/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom"
+    },
+    {
+      "name": "Babypips",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17"
+    },
+    {
+      "name": "Reuters via The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/18/bank-of-japan-raises-rates-to-31-year-high-signals-more-hikes"
+    },
+    {
+      "name": "dpa via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-wall-street-higher-101841358.html"
+    },
+    {
+      "name": "Business Today",
+      "url": "https://www.businesstoday.in/markets/trending-stocks/story/sebi-board-to-meet-on-december-22-fpi-disclosures-sme-ipo-rules-among-key-proposals-573268-2026-12-15"
+    },
+    {
+      "name": "Finance Calendar",
+      "url": "https://www.financecalendar.com/?p=1312"
+    },
+    {
+      "name": "Fedratecalc",
+      "url": "https://fedratecalc.com/us-economic-calendar/december-2026/"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-holiday-2026-nse-bse-closed-on-december-25-for-christmas-december-trading-schedule/"
+    },
+    {
+      "name": "Advisor Perspectives",
+      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026?topic=inflation"
+    },
+    {
+      "name": "Yahoo Finance UK",
+      "url": "https://uk.finance.yahoo.com/news/markets-live-london-set-extend-070900637.html"
+    },
+    {
+      "name": "dpa-AFX via ARIVA.DE",
+      "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-weiter-erholt-nach-12245388"
+    },
+    {
+      "name": "AFP via Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-finit-en-hausse-entre-ia-et-bce-7b59269c9ee0fe7a47c1c1afa2fb6e22"
+    },
+    {
+      "name": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/market/2026/12/18/kospi-closes-down-318-points-at-515048"
+    },
+    {
+      "name": "AP via WSVN",
+      "url": "https://wsvn.com/news/us-world/wall-street-ai-boom-rally/"
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995"
+    },
+    {
+      "name": "Investing.com",
+      "url": "https://ca.investing.com/news/stock-market-news/european-shares-jump-to-snap-5day-slide-as-countdown-begins-to-ecb-boe-hikes-5018231"
+    },
+    {
+      "name": "IBJA",
+      "url": "https://www.ibjarates.com/"
+    },
+    {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WAAREEENER.NS/"
+    },
+    {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/NFL.NS/"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/stocks/national-fertilizers-shares-rally-13-on-10-382-crore-urea-manufactuing-plant-push-stock-falls-26-ytd/article-205268/"
+    },
+    {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BBOX.NS/"
+    },
+    {
+      "name": "Trade Brains",
+      "url": "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-18-december-gift-nifty-signals-positive-opening-oil-india-reliance-and-tata-motors-in-focus-12920255"
+    },
+    {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/PREMIERENE.NS/"
+    },
+    {
+      "name": "Angel One",
+      "url": "https://www.angelone.in/news/stocks/gail-india-approves-interim-dividend-of-5-per-share-for-fy27-record-date-set-on-december-22-2026"
+    },
+    {
+      "name": "DSIJ",
+      "url": "https://insights.dsij.in/dsijarticledetail/gail-approves-rs-5-interim-dividend-sets-december-22-record-date"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/stocks/vedanta-aluminium-buyback-board-to-consider-share-repurchase-proposal-on-december-22-key-details-to-know/article-205245/"
+    },
+    {
+      "name": "DSIJ",
+      "url": "https://insights.dsij.in/dsijarticledetail/bosch-bonus-issue-1-share-to-become-20-record-date-december-23-61067"
+    },
+    {
+      "name": "Angel One",
+      "url": "https://www.angelone.in/news/stocks/bosch-share-price-in-focus-as-it-sets-december-23-2026-as-record-date-for-stock-split-and-bonus-issue"
+    },
+    {
+      "name": "Accenture filing (SEC Form 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000056/q1fy27earnings8-kexhibit.htm"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/stocks/infosys-tcs-hcl-tech-it-stocks-in-spotlight-after-accenture-q1-earnings-what-you-need-to-know/article-205257/"
+    },
+    {
+      "name": "Cafemutual",
+      "url": "https://cafemutual.com/news/industry/39574-union-amc-elevates-pratik-dharmshi-as-head-equity"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/ipo/atomberg-technologies-shares-list-at-31-premium-on-nse-here-s-how-much-investors-made-per-lot/article-205251/"
+    },
+    {
+      "name": "Inc42",
+      "url": "https://inc42.com/buzz/atomberg-ipo-subscribed-126-80x-on-day-3-niis-lead-demand/"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/ipo/oyo-shares-list-at-nearly-4-premium-on-nse-bse-here-s-how-much-investors-made-per-lot/article-205258/"
+    },
+    {
+      "name": "Inc42",
+      "url": "https://inc42.com/buzz/oyo-parent-prism-makes-stock-market-debut-at-3-85-premium-to-ipo-price/"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/ipo/svatantra-microfin-ipo-day-3-check-subscription-status-allotment-date-and-steps/article-205240/"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/ipo/sillverton-industries-ipo-day-3-check-subscription-status-allotment-date-and-steps/article-205249/"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/ipo/anjali-labtech-ipo-fully-subscribed-on-day-1-check-price-band-and-lot-size/article-205283/"
+    },
+    {
+      "name": "Reuters via MarketScreener",
+      "url": "https://www.marketscreener.com/news/carlsberg-india-ipo-fully-subscribed-as-investors-back-premium-beer-push-ce7850ddde88f222"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/ipo/carlsberg-india-ipo-opens-dec-17-sets-price-band-at-404-425-pr-share-check-lot-size-and-key-dates/article-204981/"
+    },
+    {
+      "name": "Upstox News (Hindi)",
+      "url": "https://upstox.com/hindi/news/market-news/latest-updates/ujin-pharma-hotel-polo-appl-containers-carlsberg-india-ipo-opens-for-subscription-price-band-lot-size-business/article-205186/"
+    },
+    {
+      "name": "Outlook Money",
+      "url": "https://www.outlookmoney.com/invest/upcoming-ipos-this-week-eight-mainboard-four-sme-ipos-to-open"
+    },
+    {
+      "name": "Cafemutual",
+      "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/personal-finance/mutual-funds/amfi-november-2026-data-equity-inflows-fall-79-to-rs-6-929-crore-as-aum-rises-to-rs-88-89-lakh-crore/article-204792/"
+    },
+    {
+      "name": "AMFI Monthly Note, November 2026",
+      "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+    },
+    {
+      "name": "SBI Mutual Fund NFO presentation",
+      "url": "https://www.sbimf.com/docs/default-source/mailers_doc/nfo-ppt-sbi-msci-india-etf.pdf"
+    },
+    {
+      "name": "Tata Mutual Fund scheme page",
+      "url": "https://www.tatamutualfund.com/mutual-funds/tata-nifty-metal-index-fund-direct-growth"
+    },
+    {
+      "name": "Tata Mutual Fund scheme page",
+      "url": "https://www.tatamutualfund.com/mutual-funds/tata-nifty-energy-index-fund-direct-growth"
+    },
+    {
+      "name": "Axis Mutual Fund NFO page",
+      "url": "https://www.axismf.com/nfo/n4-dg"
+    },
+    {
+      "name": "Cafemutual",
+      "url": "https://cafemutual.com/news/nfo/38428-nfos-open-on-december-15"
+    },
+    {
+      "name": "SEBI circular, 15 Dec 2026",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797335074571.pdf"
+    },
+    {
+      "name": "SEBI circular, 25 Nov 2026",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795605346389.pdf"
+    },
+    {
+      "name": "SEBI circular, 26 Feb 2026",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1772079826878.pdf"
+    },
+    {
+      "name": "Ventura Securities",
+      "url": "https://www.venturasecurities.com/blog/fo-expiry-dates-in-december-2026-nse-bse-and-mcx-calendar/"
+    },
+    {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EINDIAVIX/"
+    }
+  ],
+  "technicals": {
+    "headline": "The NIFTY 50 closed above its 50-day and 200-day averages and below its 20-day average",
+    "as_of": "close, 18 Dec 2026",
+    "items": [
+      {
+        "index": "NIFTY 50",
+        "open": 25709.6,
+        "high": 25819.6,
+        "low": 25543.3,
+        "close": 25728.55,
+        "prev_close": 25660.25,
+        "change_pct": 0.27,
+        "sma20": 25793.56,
+        "sma50": 24551.68,
+        "sma200": 24010.2,
+        "sessions": 239,
+        "pe": null,
+        "source": {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/%5ENSEI/"
+        }
+      },
+      {
+        "index": "Nifty Bank",
+        "open": 63697.2,
+        "high": 64037.0,
+        "low": 63229.0,
+        "close": 63909.6,
+        "prev_close": 63579.75,
+        "change_pct": 0.52,
+        "sma20": 63899.43,
+        "sma50": 59824.33,
+        "sma200": 57058.93,
+        "sessions": 239,
+        "pe": null,
+        "source": {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/%5ENSEBANK/"
+        }
+      }
+    ],
+    "vix": {
+      "close": 13.39,
+      "change_pct": -5.44,
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EINDIAVIX/"
+      }
+    },
+    "trend": {
+      "index": "NIFTY 50",
+      "points": [
+        {
+          "date": "2026-11-18",
+          "close": 25227.95
+        },
+        {
+          "date": "2026-11-19",
+          "close": 25514.3
+        },
+        {
+          "date": "2026-11-20",
+          "close": 25800.6
+        },
+        {
+          "date": "2026-11-23",
+          "close": 25349.65
+        },
+        {
+          "date": "2026-11-25",
+          "close": 25819.25
+        },
+        {
+          "date": "2026-11-26",
+          "close": 25884.5
+        },
+        {
+          "date": "2026-11-27",
+          "close": 25607.2
+        },
+        {
+          "date": "2026-11-30",
+          "close": 26150.55
+        },
+        {
+          "date": "2026-12-01",
+          "close": 25893.25
+        },
+        {
+          "date": "2026-12-02",
+          "close": 25670.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 25648.5
+        },
+        {
+          "date": "2026-12-04",
+          "close": 25698.9
+        },
+        {
+          "date": "2026-12-07",
+          "close": 25921.2
+        },
+        {
+          "date": "2026-12-08",
+          "close": 25935.35
+        },
+        {
+          "date": "2026-12-09",
+          "close": 25963.35
+        },
+        {
+          "date": "2026-12-10",
+          "close": 25719.45
+        },
+        {
+          "date": "2026-12-11",
+          "close": 25921.8
+        },
+        {
+          "date": "2026-12-14",
+          "close": 25931.5
+        },
+        {
+          "date": "2026-12-15",
+          "close": 25900.6
+        },
+        {
+          "date": "2026-12-16",
+          "close": 25666.7
+        },
+        {
+          "date": "2026-12-17",
+          "close": 25660.25
+        },
+        {
+          "date": "2026-12-18",
+          "close": 25728.55
+        }
+      ],
+      "source": {
+        "name": "NSE daily index files",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI/"
+      }
+    },
+    "sources_label": "NSE daily index files; Yahoo Finance quote pages for 18 Dec",
+    "note": "Levels from NSE's daily index files (15 to 17 Dec now added from NSE's files); the 18 Dec levels are Yahoo Finance's closing quotes until NSE publishes its file, with the NIFTY 50 close confirmed by Business Standard and ANI. Averages are simple averages of the last 20, 50 and 200 closes, calculated by Kubeerra. These describe where prices have been; they are not a forecast, a signal or a recommendation."
+  }
+}

@@ -1,0 +1,359 @@
+KUBEERRA MARKET BRIEF · EVENING EDITION
+Friday 18 December 2026
+India: Close, Fri 18 Dec 2026 · Global: Closes, Asia Fri 18 Dec, Europe and US Thu 17 Dec
+
+AT A GLANCE
+NIFTY 50                   25,728.55  ▲ +0.27%
+Sensex                     83,654.40  ▲ +0.08%
+NIFTY Midcap 100           62,459.70  ▲ +0.57%
+NIFTY Smallcap 100         20,004.20  ▲ +0.83%
+Gold 24K · ₹/10 g · IBJA AM, 18 Dec     ₹1,25,615  ▲ +0.10%
+USD/INR · Thu 17 Dec           92.27  ▼ Rupee −0.15%
+- The NIFTY 50 rose 0.27% to 25,728.55 and the Sensex 0.08% to 83,654.40, ending the NIFTY's three-session fall. The Nifty Bank rose 0.52% to 63,909.60, the NIFTY Midcap 100 0.57% and the Smallcap 100 0.83% (Yahoo Finance; Business Standard; ANI).
+- Nifty PSU Bank rose 3.13% after a CNBC-TV18 report that the government is weighing a higher foreign investment limit for state-run banks, and Nifty Pharma rose 1.48%. BSE (+9.21%), Sun Pharma (+4.62%) and Cipla (+4.54%) led the NIFTY 50's gainers; realty fell 1.83%.
+- Foreign institutions bought a net ₹1,472.66 crore on Thu 17 Dec and domestic institutions ₹1,350.49 crore (provisional; Friday's figures were not yet out). The rupee ended Thursday at 92.27 a dollar (PTI).
+- Brent settled 4.04% higher at $89.66 a barrel on Thursday after attacks on tankers and was near $89.08 on Friday afternoon. IBJA's morning gold rate was ₹1,25,615 per 10 g, 0.10% above Thursday morning's, and silver ₹1,48,065 per kg, 0.55% lower.
+- In November, equity funds took a net ₹6,929 crore, 79% less than in October, while silver ETFs took ₹9,278 crore and gold ETFs ₹9,077 crore (AMFI).
+
+IN THIS ISSUE
+1. Markets: Market snapshot, Top gainers and losers, Technical snapshot, Sector scoreboard, Flows, rupee and bonds
+2. Market drivers: What is driving markets, How global markets reach India, Events and data ahead
+3. Global markets: The US session, World markets, Global events
+4. Gold and silver: Gold and silver prices
+5. Companies: Big movers, Corporate actions, IPO desk, More news
+6. Mutual funds: Mutual fund corner, Talk to us, Learn
+7. Calendar: Day ahead
+Important disclosures (at the end)
+
+============================================================
+PART 1 OF 7 · MARKETS
+Indian indices, the day's biggest movers, levels, sectors, flows and the rupee
+============================================================
+
+1.1 · MARKET SNAPSHOT
+The NIFTY 50 rose 0.27% to 25,728.55, ending a three-session fall, as PSU bank and pharma shares gained and small caps rose 0.83%
+NIFTY 50               25,728.55     +68.30   +0.27%
+BSE Sensex             83,654.40     +67.85   +0.08%
+Nifty Bank             63,909.60    +329.85   +0.52%
+NIFTY Midcap 100       62,459.70    +352.95   +0.57%
+NIFTY Smallcap 100     20,004.20    +165.05   +0.83%
+Data as of Close, Fri 18 Dec 2026. Sources: Yahoo Finance, ANI via The Tribune
+
+1.2 · TOP GAINERS AND LOSERS
+NIFTY 50, Close, Fri 18 Dec 2026. Ranked by change on the day; not a recommendation.
+Gainers:
+- BSE: +9.21% (₹4,317.10), Revised derivatives order-message charges reported (DSIJ)
+- Sun Pharmaceutical: +4.62% (₹2,170.80), Pharma shares rose as a group
+- Cipla: +4.54% (₹1,589.50), Pharma shares rose as a group
+Losers:
+- InterGlobe Aviation (IndiGo): −2.24% (₹5,582.00)
+- Bharti Airtel: −1.75% (₹2,002.40)
+- Axis Bank: −1.70% (₹1,405.40)
+Sources: Yahoo Finance quote pages, ANI via The Tribune, Business Standard, DSIJ
+
+1.3 · TECHNICAL SNAPSHOT
+The NIFTY 50 closed above its 50-day and 200-day averages and below its 20-day average
+NIFTY 50 on 18 Dec 2026: opened 25,709.60, low 25,543.30, high 25,819.60, closed 25,728.55.
+NIFTY 50: close 25,728.55; 20-day average 25,793.56 (close −0.25%); 50-day average 24,551.68 (close +4.79%); 200-day average 24,010.20 (close +7.16%).
+Nifty Bank: close 63,909.60; 20-day average 63,899.43 (close +0.02%); 50-day average 59,824.33 (close +6.83%); 200-day average 57,058.93 (close +12.01%).
+India VIX closed at 13.39 (−5.44%).
+NIFTY 50 over the last 22 closes (18 Nov to 18 Dec): lowest 25,227.95, highest 26,150.55, latest 25,728.55.
+Levels from NSE's daily index files (15 to 17 Dec now added from NSE's files); the 18 Dec levels are Yahoo Finance's closing quotes until NSE publishes its file, with the NIFTY 50 close confirmed by Business Standard and ANI. Averages are simple averages of the last 20, 50 and 200 closes, calculated by Kubeerra. These describe where prices have been; they are not a forecast, a signal or a recommendation.
+Source: NSE daily index files; Yahoo Finance quote pages for 18 Dec
+
+1.4 · SECTOR SCOREBOARD
+Nifty PSU Bank rose 3.13% and pharma 1.48%, while realty fell 1.83% and media 0.46%
+Strongest: Nifty PSU Bank +3.13%; Nifty Pharma +1.48%; Nifty IT +1.35%; Nifty Financial Services +0.54%
+Weakest: Nifty Realty −1.83%; Nifty Media −0.46%; Nifty Infrastructure −0.14%; Nifty Auto −0.14%
+Change on the day, Close, Fri 18 Dec 2026. Source: Yahoo Finance index quote pages
+
+1.5 · FLOWS, RUPEE AND BONDS
+Foreign institutions were provisional net buyers of ₹1,473 crore on Thu 17 Dec and domestic institutions of ₹1,350 crore; Friday's provisional figures were not yet published
+FII net (provisional): +₹1,473 cr. Net buyers in the cash market on Thu 17 Dec (provisional exchange data), after net buying of ₹1,984.41 crore on Wed 16 Dec. Friday's provisional figures were not yet published. Source: Upstox, PTI via Business Standard
+DII net (provisional): +₹1,350 cr. Net buyers on Thu 17 Dec (provisional), after net selling of ₹426.36 crore on Wed 16 Dec. Friday's provisional figures were not yet published. Source: Upstox
+USD/INR: ₹92.27. Thursday's close, 14 paise weaker than Wednesday's 92.13 (PTI; Reuters gives Thursday's close as 92.29). Friday's close was not yet published: the rupee opened at 92.23 and was near 92.27 in the morning (PTI; Reuters). Source: PTI via Business Standard, Reuters via Business Recorder
+10-year G-Sec yield: 7.24% (▲ +2.7 bp). 7.2385% at Thursday's close, against 7.2115% on Wednesday (SquawkNews). It was 7.2356% in early trade on Friday; Friday's close was not yet published. Source: SquawkNews
+Brent crude: $89.08 (▼ −0.65%). Friday afternoon reading, 0.65% below Thursday's settlement of $89.66, which was up 4.04% after attacks on tankers (The National; Reuters). Friday's settlement comes after this brief. Source: The National, Reuters via Euronext
+
+============================================================
+PART 2 OF 7 · MARKET DRIVERS
+Crude and other local factors, how global markets reach India, and the events and data ahead
+============================================================
+
+2.1 · WHAT IS DRIVING MARKETS
+Geojit linked the gains to PSU banks and healthcare, which offset concern over crude; a report on foreign ownership of state-run banks lifted lenders
+- PSU banks rose on a report about foreign investment limits: CNBC-TV18 reported that the government is considering raising the foreign investment limit in public sector banks to 49% from 20% through the Banking Corporate Governance Reforms Bill, 2026; Upstox, citing the report, said voting rights would likely stay capped at 10%. It is a proposal, not a decision. Nifty PSU Bank rose 3.13%, and SBI was among the NIFTY 50's gainers (ANI). (Upstox News, CNBC-TV18 via TradingView, ANI via The Tribune)
+- Pharma and healthcare led, crude weighed: Geojit's Vinod Nair said gains in PSU banks and healthcare offset concern over the rebound in crude prices (Business Standard). Nifty Pharma rose 1.48%. Moves in large NIFTY 50 constituents such as SBI and Sun Pharma reach index funds that track the index. (Business Standard, ANI via The Tribune)
+- Crude near $89 after tanker attacks: Brent settled 4.04% higher at $89.66 on Thursday after Iran hit at least eight tankers in 24 hours (Reuters), and was at $89.08 on Friday afternoon, heading for a weekly gain of about 5.5% (The National). Crude reaches India through the import bill, the rupee and fuel inflation. (The National, Reuters via Euronext)
+- The rupee held near 92.3: Reuters said the rupee's recovery stalled on Friday on company dollar demand, higher oil and year-end caution. CR Forex's Amit Pabari expected USD/INR to stay in a range, with high crude and a firm dollar as pressures (PTI). The rupee sets the local cost of imports such as crude and gold. (Reuters via Business Recorder, PTI via Deccan Herald)
+- Rooftop solar portal pause hit module makers: The PM Surya Ghar portal stopped taking new applications from 10 Dec; Energética India reported applications nearing the scheme's target of one crore households. Waaree Energies fell 8.28% and Premier Energies 7.22% (Upstox). Scheme demand reaches the order books of domestic solar makers. (Upstox News, Energética India)
+
+2.2 · HOW GLOBAL MARKETS REACH INDIA
+- US shares rose on Thursday: On Thursday the S&P 500 gained 3.2% and the Nasdaq Composite 4.1%, led by chipmakers; AP called it the S&P 500's second-best day of the year. US technology moves reach Indian IT shares and global risk appetite; Nifty IT rose 1.35% on Friday. (AP via Yahoo Finance, New York Post via AOL)
+- Fed officials pointed to more rises: Cleveland Fed's Beth Hammack and New York Fed's John Williams made hawkish comments, and CME FedWatch showed an 85% chance of a January rise (Reuters). The US 10-year yield rose to about 4.99% on Thursday (Babypips). US rates reach India through the dollar, the rupee and foreign flows. (Reuters via Business Recorder, Babypips)
+- The Bank of Japan raised rates: The BoJ raised its policy rate to 1.5%, the highest since 1995, on a 7 to 2 vote on Friday; the Nikkei 225 still rose 1.20% (Reuters; dpa). Japanese rates reach global funding costs and flows into Asian markets, including India. (Reuters via The Star, dpa via Yahoo Finance)
+
+2.3 · EVENTS AND DATA AHEAD
+- Tue 22 Dec: SEBI board meeting. On the agenda, according to Informist as reported by Business Today: governance of market infrastructure institutions, additional disclosures by foreign portfolio investors, SME IPOs and the use of issue proceeds. (Business Today)
+- Wed 23 Dec: US GDP and PCE inflation. The US third-quarter GDP (third estimate) and November PCE inflation are scheduled for Wednesday evening, India time. US data reach India through US yields, the dollar and foreign flows. (Finance Calendar, Fedratecalc)
+- Fri 25 Dec: Markets closed for Christmas. NSE and BSE are closed; trading resumes on Monday 28 Dec. (Kotak Neo)
+- 26 to 27 Jan: Next Federal Reserve meeting. The Fed raised its target range to 4.00% to 4.25% on 9 Dec, and its median projection implies two more quarter-point rises in 2027 (Advisor Perspectives). (Advisor Perspectives)
+Expectations are those of the named sources, not of Kubeerra, which makes no forecast.
+
+============================================================
+PART 3 OF 7 · GLOBAL MARKETS
+The US session, world indices, rates and global events
+============================================================
+
+3.1 · THE US SESSION
+US shares rose on Thursday, the S&P 500 by 3.2% and the Nasdaq by 4.1%; on Friday the Nikkei rose 1.20% after the Bank of Japan raised rates
+- The session: On Thursday the Dow rose 2.2% to 48,973.79, the S&P 500 3.2% to 7,196.60 and the Nasdaq Composite 4.1% to 24,420.18. AP called it the S&P 500's second-best day of the year. (AP via Yahoo Finance, AP via WSVN)
+- Chipmakers led: Nvidia rose 11.8% and AMD 11.6% after Commerce Secretary Howard Lutnick defended Nvidia's chief executive before a Senate committee and Treasury Secretary Scott Bessent said chip exports to China could eventually be allowed (New York Post). (New York Post via AOL)
+- Company news: Oracle rose 7.4% after its quarterly results, Moderna 13.5% on cancer vaccine trial data and CarMax 13.7% after its results, while Lennar fell 4.8% (AP). (AP via WSVN)
+- Yields and the dollar: The 10-year Treasury yield rose to about 4.99% from 4.90% (Babypips; AP put it at 4.98%), and the dollar index fell 0.51% to 106.04 from Wednesday's 21-month high (Babypips). (Babypips, AP via WSVN)
+
+3.2 · WORLD MARKETS
+US · Dow Jones                 48,973.79   +2.20%  (Close, 17 Dec)
+US · S&P 500                    7,196.60   +3.20%  (Close, 17 Dec)
+US · Nasdaq Composite          24,420.18   +4.10%  (Close, 17 Dec)
+Europe · FTSE 100              10,596.25   +0.95%  (Close, 17 Dec)
+Europe · DAX                   25,175.51   +1.42%  (Close, 17 Dec)
+Europe · CAC 40                 8,074.45   +0.77%  (Close, 17 Dec)
+Asia · Nikkei 225              60,482.35   +1.20%  (Close, 18 Dec)
+Asia · Hang Seng               22,006.64   +0.61%  (Close, 18 Dec)
+Asia · Shanghai Composite       3,619.74   +0.10%  (Close, 18 Dec)
+Asia · Kospi                    5,150.48   −0.06%  (Close, 18 Dec)
+Rates · US 10-year yield           4.99%  
+Rates · Dollar index              106.04  
+Asian closes are for Fri 18 Dec; European and US closes for Thu 17 Dec. The FTSE 100's percentage is worked out from its reported points change. The US 10-year yield and the dollar index are Thursday readings.
+Sources: AP via Yahoo Finance, Yahoo Finance UK, dpa-AFX via ARIVA.DE, AFP via Boursorama, dpa via Yahoo Finance, Seoul Economic Daily, Babypips, AP via WSVN, PTI via Business Standard
+
+3.3 · GLOBAL EVENTS
+- Bank of Japan raised its rate to 1.5%: On Fri 18 Dec the BoJ raised its policy rate by a quarter point to 1.5%, the highest since 1995, on a 7 to 2 vote. Oxford Economics' Shigeto Nagai expects another rise in April (Al Jazeera). Yen funding costs reach global risk appetite and flows into India. (Reuters via The Star, Al Jazeera)
+- ECB raised, Bank of England held: On 17 Dec the ECB raised its deposit rate by a quarter point to 2.75%, and the Bank of England kept Bank Rate at 4% on a 5 to 4 vote (Investing.com; Babypips). Global rates reach India through the dollar, bond yields and foreign flows. (Investing.com, Babypips)
+- Tanker attacks in the Gulf: Iran hit at least eight tankers in 24 hours on 17 Dec, the most in a day since the war began in February, and Brent settled 4% higher (Reuters). Crude reaches India through the import bill, the rupee and inflation. (Reuters via Euronext)
+
+============================================================
+PART 4 OF 7 · GOLD AND SILVER
+IBJA rates in rupees, international prices and what moved them
+============================================================
+
+4.1 · GOLD AND SILVER PRICES
+IBJA's morning gold rate was 0.10% above Thursday morning's and silver 0.55% lower; Reuters said spot gold was on track for a second weekly fall
+Gold 999 (₹ per 10 g): ₹1,25,615 (+0.10% from ₹1,25,494 on 17 Dec 2026 AM). IBJA AM rate, 18 Dec 2026.
+Silver 999 (₹ per kg): ₹1,48,065 (−0.55% from ₹1,48,890 on 17 Dec 2026 AM). IBJA AM rate, 18 Dec 2026.
+Spot gold, 18 Dec: $3,672 (▼ −0.60%). $3,672.29 an ounce during Asian trading on Fri 18 Dec, down 0.6% (Reuters). Source: Reuters via Business Recorder, dpa via Yahoo Finance
+Spot silver, 18 Dec: $43 (▼ −1.60%). $42.73 an ounce during Asian trading on Fri 18 Dec, down 1.6% (Reuters). Source: Reuters via Business Recorder
+- IBJA's morning rates on Fri 18 Dec were ₹1,25,615 per 10 g for gold 999 and ₹1,48,065 per kg for silver 999, ₹121 higher and ₹825 lower than Thursday morning's; the afternoon rates were not yet published. Thursday's afternoon rates were ₹1,25,548 and ₹1,49,272. IBJA's rates exclude GST and making charges. (IBJA)
+- Reuters said spot gold was on track for a second weekly fall, as hawkish comments from Fed officials strengthened expectations of more US rate rises; CME FedWatch showed an 85% chance of a January rise. Silver was also heading for a second weekly fall. (Reuters via Business Recorder)
+- Swiss gold exports rose 16% from October in November, and shipments to India reached a 13-month high, Reuters reported. Gold pays no interest, so its price is often compared with the dollar and bond yields. (Reuters via Business Recorder)
+IBJA rates are reference rates without GST and making charges. Expectations, where given, are those of the named sources. Source: IBJA
+
+============================================================
+PART 5 OF 7 · COMPANIES
+Results, big single-day moves, corporate actions, IPOs and other news
+============================================================
+
+5.1 · BIG MOVERS
+- Waaree Energies: −8.28%. The PM Surya Ghar rooftop solar portal stopped taking new applications (Upstox) (Yahoo Finance, Upstox News)
+- National Fertilizers: +7.44%. Its board approved a ₹10,382 crore urea plant at Nangal (Upstox) (Yahoo Finance, Upstox News)
+- Black Box: +7.42%. An additional order of about USD 140 million from a US-based customer was reported (Trade Brains) (Yahoo Finance, Trade Brains)
+- Premier Energies: −7.22%. The same PM Surya Ghar portal pause (Upstox) (Yahoo Finance, Upstox News)
+Reported moves and reasons; not a recommendation.
+
+5.2 · CORPORATE ACTIONS
+GAIL's dividend record date is 22 Dec, Vedanta Aluminium's board considers a buyback on 22 Dec, and Bosch's split and bonus record date is 23 Dec
+- Tue 22 Dec (record date): GAIL (India), Interim dividend of ₹5 a share for FY27; approved by the board on 16 Dec. Source: Angel One, DSIJ
+- Tue 22 Dec (board meeting): Vedanta Aluminium Metal, Board to consider a share buyback proposal; size, price and method not yet announced. Source: Upstox News
+- Wed 23 Dec (record date): Bosch, Stock split 1:5 (one ₹10 share into five ₹2 shares) and bonus issue 3:1, so one existing share becomes 20; approved by shareholders by postal ballot (result 17 Dec); bonus allotment 24 Dec, with the bonus shares expected to trade from 28 Dec. Source: DSIJ, Angel One
+Reported dates only; not a recommendation.
+
+5.3 · IPO DESK
+Atomberg Technologies listed 30.71% above its issue price on NSE and PRISM (OYO's parent) 3.85% above; Svatantra Microfin and Sillverton Industries closed, and Anjali Labtech opened
+
+Atomberg Technologies (Listed)
+Listed on 18 Dec at ₹166 on NSE, 30.71% above the issue price of ₹127, and at ₹164.90 on BSE, 29.84% above
+Subscribed 132.55 times overall: non-institutional investors 146.41 times, qualified institutions 143.61 times, retail 82.16 times
+₹1,329.26 crore (fresh issue ₹424.69 crore and an offer for sale of ₹904.57 crore)
+Source: Upstox News, Inc42
+
+PRISM (OYO's parent) (Listed)
+Listed on 18 Dec at ₹13.50 on NSE and BSE, 3.85% above the issue price of ₹13
+Subscribed 1.74 times overall: retail 2.64 times, qualified institutions 1.58 times, non-institutional investors 1.46 times
+₹3,350 crore, all a fresh issue
+Source: Upstox News, Inc42
+
+Svatantra Microfin (Closed)
+Bidding closed on 18 Dec; allotment Mon 21 Dec; listing expected Wed 23 Dec on NSE and BSE
+Subscribed 1.92 times overall near the end of bidding (NSE data): qualified institutions 4.44 times, non-institutional investors 1.46 times, retail 0.68 times
+Price band ₹104 to ₹110 a share; ₹2,115 crore (fresh issue ₹1,365 crore and an offer for sale of ₹750 crore)
+Source: Upstox News
+
+Sillverton Industries (Closed)
+Bidding closed on 18 Dec; allotment Mon 21 Dec; listing expected Wed 23 Dec
+Subscribed 6.70 times overall near the end of bidding (NSE data): non-institutional investors 15.57 times, retail 5.26 times, qualified institutions 2.43 times
+Price band ₹68 to ₹72 a share; ₹425 crore (fresh issue ₹255.80 crore and an offer for sale of ₹169.20 crore)
+Source: Upstox News
+
+Anjali Labtech (Open)
+Open 18 to 22 Dec; proposed listing 28 Dec
+Subscribed 2.44 times overall near the end of the first day (NSE data): non-institutional investors 5.31 times, retail 2.60 times, qualified institutions 0.01 times
+Price band ₹512 to ₹539 a share; ₹1,100 crore (fresh issue ₹925 crore and an offer for sale of ₹175 crore); minimum bid 27 shares
+Source: Upstox News
+
+Carlsberg India (Open)
+Open 17 to 21 Dec; allotment 22 Dec; listing expected 24 Dec
+Subscribed about 1.56 times overall by early afternoon on the second day, 18 Dec (exchange data); retail 1.61 times, qualified institutions 0.23 times
+Price band ₹404 to ₹425 a share; ₹3,672.80 crore, all an offer for sale; minimum bid 35 shares
+Source: Reuters via MarketScreener, Upstox News
+
+Hotel Polo Towers, Ujin Pharma and Appl Containers (Open)
+Open 17 to 21 Dec; allotment 22 Dec; listing expected 24 Dec
+Price bands: Hotel Polo Towers ₹255 to ₹268, Ujin Pharma ₹145 to ₹153, Appl Containers ₹774 to ₹819 a share
+Source: Upstox News (Hindi), Outlook Money
+Facts only. Kubeerra does not give views on IPO applications.
+
+5.4 · MORE NEWS
+
+[Corporate · Sector] Accenture's revenue for the quarter to November rose 4% in dollars to $19.44 billion
+New bookings were $21.45 billion, up 2% in dollars. Accenture kept its FY27 outlook of 3% to 6% revenue growth in local currency and lowered its earnings-per-share range to $14.11 to $14.53 because of currency effects (Accenture filing).
+Why it matters: Indian IT services firms compete for the same global clients, so Accenture's bookings are read as a sign of demand. Nifty IT rose 1.35% on Friday.
+Source: Accenture filing (SEC Form 8-K), Upstox News
+
+[Corporate · Sector] National Fertilizers' board approved a ₹10,382 crore urea plant at Nangal
+The gas-based brownfield plant would make 12.7 lakh tonnes a year, take about 36 months to build and replace the existing 5 lakh tonne plant there (Upstox, citing the exchange filing).
+Why it matters: Higher domestic urea output reaches India's fertiliser imports and the subsidy bill.
+Source: Upstox News
+
+[Policy · Sector] The PM Surya Ghar rooftop solar portal stopped taking new applications
+New registrations stopped from the night of 10 Dec; submitted applications are still processed. Energética India reported applications nearing the scheme's target of one crore households.
+Why it matters: Scheme demand supports orders for domestic solar module and cell makers.
+Source: Energética India, Upstox News
+
+[Mutual funds · On the radar] Union Mutual Fund named Pratik Dharmshi its Head of Equity
+Dharmshi, an equity fund manager at Union AMC since December 2024, will report to chief investment officer Harshad Patwardhan. He succeeds Sanjay Bembalkar, who is leaving (Cafemutual, 16 Dec). No effective date was given.
+Why it matters: A change in who leads a fund house's equity team is part of what investors can track in its scheme documents and announcements.
+Source: Cafemutual
+
+============================================================
+PART 6 OF 7 · MUTUAL FUNDS
+Industry data, new fund offers, rule changes, a lesson and how to reach us
+============================================================
+
+6.1 · MUTUAL FUND CORNER
+In November, equity funds took a net ₹6,929 crore, 79% less than in October, while silver ETFs took ₹9,278 crore and gold ETFs ₹9,077 crore
+Industry data, November 2026 (AMFI data released 10 Dec):
+- SIP contributions: ₹31,965 cr (▼ −0.61%). Down 0.6% from ₹32,160 crore in October, from about 9.99 crore contributing accounts; SIP assets stood at ₹19.47 lakh crore, about 21.9% of industry assets (Cafemutual)
+- Debt fund net flows: −₹28,667 cr. Net outflows in November, after net inflows in October: overnight funds had net outflows of ₹30,599 crore and money market funds of ₹17,234 crore, while liquid funds took ₹23,945 crore (Cafemutual; Upstox News)
+- Equity fund net inflows: ₹6,929 cr (▼ −79.00%). Down from ₹32,994 crore in October; equity redemptions rose 50.8% to ₹49,156 crore (Cafemutual; Upstox News)
+- Industry assets: ₹88.89 lakh cr (▲ +6.60%). Net assets at 30 Nov, up from ₹83.39 lakh crore at the end of October, while all funds together had net outflows of ₹4,179 crore (Cafemutual; Upstox News)
+Source: Cafemutual, Upstox News
+
+Category trends:
+- Small cap funds took a net ₹5,258 crore in November, mid cap ₹3,801 crore, flexi cap ₹3,122 crore, multi cap ₹1,719 crore and large and mid cap ₹1,264 crore (AMFI). (AMFI Monthly Note, November 2026)
+- Large cap funds had net outflows of ₹3,521 crore, thematic funds of ₹2,245 crore, ELSS funds of ₹1,283 crore and sectoral funds of ₹415 crore (AMFI). (AMFI Monthly Note, November 2026)
+- AMFI attributed the 6.6% rise in industry assets to mark-to-market gains, as all funds together had net outflows of ₹4,179 crore (AMFI). (AMFI Monthly Note, November 2026)
+- Debt funds had net outflows of ₹28,667 crore: overnight funds had net outflows of ₹30,599 crore and money market funds of ₹17,234 crore, while liquid funds took ₹23,945 crore (AMFI). (AMFI Monthly Note, November 2026)
+- Silver ETFs took a net ₹9,278 crore and gold ETFs ₹9,077 crore, against ₹3,092 crore and ₹3,474 crore in October; index funds had net outflows of ₹1,801 crore and equity ETFs of ₹825 crore (AMFI; Upstox News). (Upstox News)
+- Hybrid funds took a net ₹2,783 crore, with arbitrage funds at ₹5,845 crore (Cafemutual). (Cafemutual)
+- Folios rose by 17.87 lakh to 28.96 crore, and new SIP registrations (49.62 lakh) were fewer than SIP accounts discontinued or matured (50.87 lakh) (AMFI; Cafemutual). (Cafemutual)
+
+Know your categories, Liquid Fund: Under SEBI's categorisation circular of 26 Feb 2026, a liquid fund is an open-ended liquid scheme that may invest only in debt and money market securities with a maturity of up to 91 days (SEBI). Because its holdings mature within weeks, its value usually moves less with interest rates than that of longer-term debt funds, but it still carries risk: a downgrade or default by an issuer it holds can reduce its value. Each scheme's riskometer level is in its fund house's documents. (SEBI circular, 26 Feb 2026)
+
+New fund offers:
+- SBI MSCI India ETF: ETF tracking the MSCI India Index, 15 to 18 Dec (closed 18 Dec). Riskometer: Very High. (SBI Mutual Fund NFO presentation)
+- Tata Nifty Metal Index Fund: Index fund tracking the Nifty Metal Index, 10 to 24 Dec. Riskometer: Very High. (Tata Mutual Fund scheme page)
+- Tata Nifty Energy Index Fund: Index fund tracking the Nifty Energy Index, 10 to 24 Dec. Riskometer: Very High. (Tata Mutual Fund scheme page)
+- Axis Nifty MidSmallcap 400 Index Fund: Index fund tracking the Nifty MidSmallcap 400 Index, 14 to 28 Dec. Riskometer: Very High. (Axis Mutual Fund NFO page)
+Facts only, not a recommendation; each scheme's risks and terms are in its scheme information document (https://www.kubeerra.com/kim-sid-sai).
+
+Rule changes for investors:
+- SEBI, Circular of 15 Dec 2026; in effect the same day: Fund houses will publish staff pay in consolidated form, without names: combined pay for the CEO, CIO and COO, combined pay for the ten highest-paid employees, the number paid ₹1.02 crore or more a year, and the CEO's pay as a multiple of the median employee's. On request, unitholders can get the consolidated pay of the managers of schemes they hold (SEBI). (SEBI circular, 15 Dec 2026)
+- SEBI, Circular of 25 Nov 2026; from 24 Dec 2026: From 24 Dec, if a KYC registration agency already holds an investor's mobile number as verified and seeded with Aadhaar, verifying it again is optional for the intermediary. For mutual funds, the fund house or its registrar must tell the agency within five working days once an investor's account has had a zero balance across all folios for six months (SEBI). (SEBI circular, 25 Nov 2026)
+Read more: Kubeerra guide: How to read a mutual fund factsheet (https://www.kubeerra.com/blogs/how-to-read-a-mutual-fund-factsheet)
+
+6.2 · TALK TO US
+Questions about how mutual funds work?
+The Kubeerra team can explain how a scheme or category works, what it costs and the risks it carries, from the fund house's own documents. Dhariwal Securities is an AMFI-registered Mutual Fund Distributor, not a SEBI-registered Investment Adviser. You can also take the risk profile questionnaire on our website to see how much risk you are comfortable with.
+Kubeerra risk profile: https://www.kubeerra.com/tools/risk-profile
+Kubeerra mutual fund services: https://www.kubeerra.com/services/mutual-funds
+Phone +91 73042 11122 · dhariwal.securities@kubeerra.com
+
+6.3 · LEARN
+L-034: How fund assets can grow without new money
+A fund's assets change for two reasons: money that investors add or take out (net flows), and changes in the prices of what the fund already holds, called mark-to-market gains or losses.
+November shows the difference. All funds together had net outflows of ₹4,179 crore, yet industry assets rose 6.6% to ₹88.89 lakh crore, and AMFI attributed the rise to mark-to-market gains (AMFI). So when you read that assets grew, check the flow figures too: growth in assets does not by itself mean more money came in, and prices can move the other way.
+Read more: Kubeerra guide: How to read a mutual fund factsheet (https://www.kubeerra.com/blogs/how-to-read-a-mutual-fund-factsheet)
+Sources: AMFI Monthly Note, November 2026, Upstox News
+
+============================================================
+PART 7 OF 7 · CALENDAR
+Results, data releases, listings and holidays in the days ahead
+============================================================
+
+7.1 · DAY AHEAD
+Coming up: Monday 21 Dec to Tuesday 29 Dec
+Mon 21 Dec      Carlsberg India, Hotel Polo Towers, Ujin Pharma and Appl Containers IPOs close; Svatantra Microfin and Sillverton Industries allotments; Anjali Labtech IPO's second day. (Upstox News (Hindi), Upstox News)
+Tue 22 Dec      SEBI board meeting; NIFTY weekly options expiry; GAIL's dividend record date; Vedanta Aluminium Metal's board considers a buyback; Anjali Labtech IPO closes; Carlsberg India allotment. (Business Today, Ventura Securities, Upstox News)
+Wed 23 Dec      Bosch's record date for its split and bonus; Svatantra Microfin and Sillverton Industries expected to list; US third-quarter GDP and November PCE inflation (7:00 PM IST). (DSIJ, Upstox News, Finance Calendar)
+Thu 24 Dec      Carlsberg India, Hotel Polo Towers, Ujin Pharma and Appl Containers expected to list; Sensex weekly options expiry; SEBI's KYC changes take effect. (Upstox News, Ventura Securities)
+Fri 25 Dec      Markets closed for Christmas. (Kotak Neo)
+Mon 28 Dec      Anjali Labtech's proposed listing; Bosch's bonus shares expected to start trading. (Upstox News, DSIJ)
+Tue 29 Dec      NSE monthly equity derivatives expiry. (Ventura Securities)
+
+============================================================
+IMPORTANT DISCLOSURES
+Dhariwal Securities Private Limited · AMFI-registered Mutual Fund Distributor · ARN-369716 · EUIN E708284
+============================================================
+
+ABOUT THIS PUBLICATION
+The Kubeerra Market Brief is published by Dhariwal Securities Private Limited (Dhariwal Securities), which offers mutual fund distribution services under the brand Kubeerra. It is provided free of charge, for general market information and investor education only.
+The Brief is not investment advice, a research report or a research recommendation, and it is not an offer or a solicitation to buy, sell or hold any particular security, mutual fund scheme or other financial product. Dhariwal Securities makes no forecast, recommendation or guarantee in it; any forecast or expectation it reports belongs to the source named. It does not take into account the objectives, financial situation or needs of any reader.
+
+REGISTRATION AND CAPACITY
+Dhariwal Securities is an AMFI-registered Mutual Fund Distributor (ARN-369716; EUIN E708284). It is not a SEBI-registered Investment Adviser, Research Analyst or Portfolio Manager: it holds no registration under the SEBI (Investment Advisers) Regulations, 2013, the SEBI (Research Analysts) Regulations, 2014 or the SEBI (Portfolio Managers) Regulations, 2020. Its services are distribution only; it does not provide investment advisory, research or portfolio management services, and nothing in the Brief should be read as such. AMFI registration and the ARN do not mean that AMFI or SEBI endorses Dhariwal Securities or the Brief, and they do not assure any return.
+Receiving the Brief does not by itself create an advisory, fiduciary or client relationship with Dhariwal Securities, and it does not change the terms of any existing one.
+
+SOURCES AND ACCURACY
+Figures and news are compiled from public sources believed to be reliable, such as the stock exchanges, NSE Indices, AMFI, SEBI, the RBI, IBJA, company filings and the news organisations named in each section. Dhariwal Securities has not independently verified all of this information and makes no representation or warranty, express or implied, as to its accuracy, completeness or timeliness.
+Figures are as of the dates stated and can change. Provisional data, such as foreign and domestic institutional flows, is marked as provisional and may be revised. Dhariwal Securities has no obligation to update the Brief. Times are IST unless stated.
+
+HOW TO READ THE DATA
+Moving averages and other technical figures are calculated from published closing values. They describe where prices have been and are not signals, forecasts or recommendations.
+Statements about scheduled events and expectations are attributed to the institutions, polls or analysts that published them. They are not the views or forecasts of Dhariwal Securities.
+Gold and silver rates are IBJA reference rates, without GST and making charges, shown for information only; they are not dealing prices.
+
+COMPANIES AND SCHEMES MENTIONED
+Companies, securities, indices and mutual fund schemes appear only as reported facts, for example the day's largest gainers and losers, quarterly results or open new fund offers. A mention is not a recommendation, an endorsement or a rating, and no opinion is given on their prospects.
+Dhariwal Securities, its directors and its employees may hold, buy or sell investments in the securities or mutual fund schemes mentioned. Dhariwal Securities distributes schemes of many fund houses and may receive commission on investments in schemes or categories mentioned in the Brief; commission rates differ across schemes and fund houses, as set out in the commission disclosures on kubeerra.com.
+Riskometer levels are taken from each fund house's own documents as of the date stated and may change. Read the scheme information document, key information memorandum and statement of additional information before investing.
+
+RISKS
+Investments in the securities markets and in mutual funds are subject to market risks, including the possible loss of the amount invested. Past performance may or may not be sustained in future and is not a guarantee of future results. There is no assurance or guarantee of returns. Any return shown as an illustration is hypothetical and is not a promise or a forecast.
+
+COMMISSIONS AND DIRECT PLANS
+Dhariwal Securities receives commission from asset management companies on mutual fund investments made through it, as set out in the commission disclosures on kubeerra.com. Investors can also invest directly with fund houses through direct plans, which carry lower expense ratios because no distribution commission is paid.
+
+YOUR DECISIONS
+Make investment decisions on the basis of your own objectives, financial situation and tolerance for risk, after reading the offer documents. Where appropriate, consult a SEBI-registered Investment Adviser and a tax or legal professional before investing.
+
+LIMITATION OF LIABILITY
+To the fullest extent permitted by law, Dhariwal Securities, its directors, employees and associates accept no liability for any loss or damage of any kind, whether direct, indirect or consequential, arising from the use of, or reliance on, the Brief or any information in it.
+
+NAMES, MARKS AND SHARING
+Index names and trademarks belong to their owners, including NSE Indices Limited for the NIFTY indices and BSE Limited for the Sensex; their use does not imply endorsement. The Brief is intended for residents of India. It is not directed to, or intended for use by, any person in a jurisdiction where its distribution or use would be unlawful. It may be forwarded only in full, with these disclosures; the WhatsApp message and card are separate short versions, each with its own disclaimer.
+
+QUESTIONS AND COMPLAINTS
+Write to dhariwal.securities@kubeerra.com or to our Grievance Redressal Officer on +91 77383 03185 (also on WhatsApp), or follow the grievance redressal process on kubeerra.com. Complaints about a scheme may also be raised with the fund house concerned and, where those platforms allow, on SEBI's SCORES platform or the SMART ODR portal.
+
+Mutual Fund investments are subject to market risks, read all scheme related documents carefully.
+
+Phone +91 73042 11122 · WhatsApp +91 77383 03185 · dhariwal.securities@kubeerra.com
+Monday to Saturday, 10:30 AM to 6:00 PM
+21st Floor 2105, B Wing, Rudraksh Enclave, Tata Power GIC Staff Quarters, Press Enclave 63, Magathane, Borivali East, Mumbai 400066
+Disclaimer: https://www.kubeerra.com/disclaimer
+Commission disclosures: https://www.kubeerra.com/commission-disclosures
+Risk factors: https://www.kubeerra.com/risk-factors
+Investor charter: https://www.kubeerra.com/investor-charter
+Grievance redressal: https://www.kubeerra.com/grievance-redressal
+To stop receiving this brief, reply with “Unsubscribe” or write to dhariwal.securities@kubeerra.com.
