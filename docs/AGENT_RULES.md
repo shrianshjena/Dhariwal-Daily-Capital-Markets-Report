@@ -57,8 +57,9 @@
 - Cross-check headline figures against a second source and report whether they agree.
 - Record the date, and the time and timezone where relevant, for every figure.
 - A source's `name` is the publication only ("Upstox News", "Reuters via Business Recorder",
-  "ANI via The Tribune (citing Reuters)"); readers see it. Notes on what a page supports go in a
-  separate field, never in the name.
+  "ANI via The Tribune (citing Reuters)"); readers see it. Never a web address: "Investing", not
+  "Investing.com", because email apps turn a written address into a live link (D-039; the check
+  fails it). Notes on what a page supports go in a separate field, never in the name.
 - Summarise in your own words; no quote longer than 10 words; never copy headlines.
 - Facts only: no buy, sell or hold views, targets, forecasts, IPO opinions or grey market
   premium figures.

@@ -5,7 +5,9 @@ Limited (AMFI-registered Mutual Fund Distributor, ARN-369716). One structured is
 rendered to email HTML (classic Outlook, new Outlook, Outlook on the web, Gmail), an A4 PDF, a
 plain-text alternative and a WhatsApp snapshot card.
 
-Status: dry run 001 (29 Oct 2026) built and reviewed; RM pilot next. Owner and approver: Shriansh Jena.
+Status: client editions since 30 Oct 2026. From Mon 21 Dec 2026 the issue is prepared each weekday at
+8 PM IST and emailed at 7:00 AM on the next trading day by an Apps Script in the Kubeerra Google
+account (D-070; `docs/SENDING_GUIDE.md`). Owner and approver: Shriansh Jena.
 
 ## Layout
 
@@ -18,12 +20,13 @@ Status: dry run 001 (29 Oct 2026) built and reviewed; RM pilot next. Owner and a
     schema/issue.schema.json        the contract every issue file meets
     issues/                         one JSON file per issue
     deliverables/                   committed deliverables: pdf, gmail, outlook, whatsapp, text,
-                                    check-reports, reviews
+                                    check-reports, reviews, and send/ (the issue staged for 7:00 AM)
     templates/                      email, PDF and card templates
     render/                         the build script and number formatting
     checks/                         automated checks and the review report
     learn/                          the learning library
     hosting/                        static files for the email logo (deploy to Vercel)
+    tools/apps-script/              the 7:00 AM sender for the Kubeerra Google account
     tests/fixture-issue.json        synthetic issue for template tests (not real data)
 
 ## Commands
@@ -33,7 +36,7 @@ Status: dry run 001 (29 Oct 2026) built and reviewed; RM pilot next. Owner and a
     python3 render/build.py issues/2026-10-29.json             # Gmail summary and full Outlook HTML, text, PDF, card
     python3 checks/check_issue.py issues/2026-10-29.json
     python3 render/publish.py issues/2026-10-29.json           # copy deliverables into deliverables/
-    python3 render/gmail_draft.py prepare issues/2026-10-29.json  # files for the unsent Gmail draft
+    python3 render/send_prep.py issues/2026-10-29.json         # stage the issue for the 7:00 AM send
     python3 render/build.py tests/fixture-issue.json --no-previews   # template smoke test
 
 Outputs land in `out/<date>/` (not committed); `render/publish.py` copies each issue's deliverables
