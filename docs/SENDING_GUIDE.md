@@ -55,7 +55,7 @@ those clients from the label by hand.
 1. **GitHub token.** On GitHub, go to Settings, Developer settings, Personal access tokens,
    Fine-grained tokens, and generate a new token:
    - name "Kubeerra sender", expiry one year;
-   - repository access: only `dhariwal-daily-capital-markets-report`;
+   - repository access: only `Dhariwal-Daily-Capital-Markets-Report`;
    - permission: Contents, read-only.
 
    Copy the token.

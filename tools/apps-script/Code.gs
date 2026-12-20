@@ -17,7 +17,7 @@
  */
 
 const CONFIG = {
-  repo: 'shrianshjena/dhariwal-daily-capital-markets-report',
+  repo: 'shrianshjena/Dhariwal-Daily-Capital-Markets-Report',
   branch: 'main',
   manifestPath: 'deliverables/send/latest.json',
   contactLabel: 'Kubeerra Market Brief',
