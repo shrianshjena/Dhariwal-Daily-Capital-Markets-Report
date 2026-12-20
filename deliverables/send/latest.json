@@ -1,0 +1,25 @@
+{
+  "edition_date": "2026-12-18",
+  "edition_id": "2026-12-18",
+  "edition": "Evening edition",
+  "label": "Client edition 032",
+  "india_as_of": "Close, Fri 18 Dec 2026",
+  "subject": "Kubeerra Market Brief · Fri 18 Dec: NIFTY 50 ends three-session fall as PSU banks and pharma rise",
+  "pdf_name": "kubeerra-market-brief-2026-12-18.pdf",
+  "files": {
+    "body_html": "deliverables/send/2026-12-18/body.html",
+    "body_txt": "deliverables/send/2026-12-18/body.txt",
+    "logo_png": "deliverables/send/2026-12-18/logo.png",
+    "pdf": "deliverables/pdf/kubeerra-market-brief-2026-12-18.pdf"
+  },
+  "sha256": {
+    "body_html": "282b5d98e027ba846dd6ed5de8e1b9dd193a44819de144c5e9f9e3217e2f3d1d",
+    "body_txt": "71edd11866b76e2b3e1032c4fd11e6104f9845124d6257d378a866275acccdeb",
+    "logo_png": "7a6a078f58691a93379e1f7025fa5fc6416c415a149fbbc0dc044f78b4b5042b",
+    "pdf": "a9a02a58d42d88c365e3899773767bb0d160bfd04ceb28e88faa09f49817eae7"
+  },
+  "ready": true,
+  "not_ready_reason": "",
+  "staged_at": "2026-12-20T21:08:37+05:30",
+  "send_at": "2026-12-18T07:00:00+05:30"
+}

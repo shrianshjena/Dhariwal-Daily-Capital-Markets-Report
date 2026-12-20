@@ -1,58 +1,62 @@
 ---
 name: daily-market-report
-description: Produce one issue of the Kubeerra Market Brief: gather verified data with four agents, update the NSE index history, write the issue file, render the Gmail summary email, the full Outlook email, the PDF, the WhatsApp card and message, run the checks and an independent review, publish the deliverables to GitHub, hand Shriansh an approval pack and save an unsent Gmail draft with the PDF attached. Use for the scheduled evening run (from 15 Dec 2026, just after the NSE close) or a manual run.
+description: Produce one issue of the Kubeerra Market Brief: gather verified data with four agents, update the NSE index history, write the issue file, render the Gmail summary email, the full Outlook email, the PDF, the WhatsApp card and message, run the checks and an independent review, publish the deliverables to GitHub, hand Shriansh the pack and stage the issue for the 7:00 AM email send. Use for the scheduled 8 PM run (from 21 Dec 2026, after the NSE close) or a manual run.
 ---
 
 # Daily Kubeerra Market Brief
 
 Read `CLAUDE.md`, `docs/EDITORIAL.md` and the decision log in `docs/PROJECT_RECORD.md` first.
-Nothing in this procedure sends email or posts anything: Shriansh approves and sends.
+Nothing in this procedure sends email or posts anything, and it never creates a Gmail draft. The
+run stages the issue (step 9); the Kubeerra Apps Script emails it at 7:00 AM on the edition date
+to the clients under the Google Contacts label "Kubeerra Market Brief", only if it is marked
+ready, and Shriansh can stop a send with a HOLD email (owner, 20 Dec 2026; D-070).
 
 ## Inputs
 
-- Edition date (YYYY-MM-DD): today, in IST. From 15 Dec 2026 the brief is an evening edition
-  (D-067): it goes out on the day of the session it covers.
-- Session date: the same day, today's NSE session. Check NSE's trading holiday list; if today is
-  a weekend or an NSE holiday, there is no issue: say so in one line and stop.
-- `meta.edition` is "Evening edition". The next trading day (for the "Tomorrow" box and the
-  calendar) is the next NSE trading day after today.
+- Edition date (YYYY-MM-DD): the next NSE trading day after today, the morning clients receive
+  the issue at 7:00 AM (D-070, from 21 Dec 2026; the evening editions of 15 to 18 Dec went out on
+  the session day). Friday's issue is for Monday; before a trading holiday, it is for the next
+  trading day.
+- Session date: today, the NSE session that closed at 3:30 PM. Check NSE's trading holiday list;
+  if today is a weekend or an NSE holiday, there is no issue: say so in one line and stop.
+- `meta.edition` is "Morning edition": the masthead reads "Morning snapshot" and the events box
+  "Today", with the edition date's events. The first `day_ahead` entry is the edition date.
 
 ## Timing
 
-The scheduled run starts at 4:05 PM IST on weekdays, just after the NSE close at 3:30 PM (owner,
-15 Dec 2026; D-067; it ran at 7:10 AM until then). The approval pack should reach Shriansh by about
-5:00 PM IST, ready for WhatsApp and email, but completeness and accuracy come first (owner, 15 Dec
-2026; D-068): never hand off an issue with an index, key number or section missing that a morning
-edition carried. If gathering or the independent review is still running at 5:00 PM, send
-Shriansh one line saying what is left and when the pack will follow, then finish it.
-The Gmail draft comes after the hand-off, so it never delays the pack.
+The scheduled run starts at 8:00 PM IST on weekdays (owner, 20 Dec 2026; D-070; 4:05 PM from 15
+to 18 Dec, 7:10 AM before that), when NSE's daily files, the provisional FII/DII figures, IBJA's
+afternoon rates and the rupee and bond closes are out. Completeness and accuracy come first
+(D-068): never stage an issue with an index, key number or section missing that the previous
+issue carried. The pack should reach Shriansh by about midnight. The issue must be staged
+(step 9) by 6:30 AM; otherwise the 7:00 AM send reports "no brief today" and nothing goes out.
 
-**Figures published after the run (D-067, D-068).** Index and stock closes always come from the
-session just ended and are never left out (owner, 15 Dec 2026). For other figures, use what is
-published by about 4:45 PM; a figure not yet out may be the previous session's, labelled with its
+**Figures at 8 PM (D-067, D-068, D-070).** Index and stock closes always come from the session
+just ended and are never left out (owner, 15 Dec 2026). For other figures, use what is published
+when the issue is written; a figure not yet out may be the previous session's, labelled with its
 date. Never estimate a figure:
-- FII/DII: NSE's provisional figures for today usually come out later in the evening. If they are
-  not out, show the previous session's provisional figures, dated (for example "Mon 14 Dec,
-  provisional"), with the December-to-date totals if a source gives them.
-- IBJA: today's PM rates if published; otherwise today's AM rates, compared with the previous
+- FII/DII: NSE's provisional figures for today; if they are not out, the previous session's,
+  dated (for example "Mon 14 Dec, provisional"), with month-to-date totals if a source gives them.
+- IBJA: today's PM rates; if they are not published, today's AM rates, compared with the previous
   session's AM rates (like for like) and labelled as the morning rate.
-- Index closes: NSE's daily index file if it is out; otherwise official closing data for each of
-  the five snapshot indices (Yahoo Finance's quote pages, "At close" at about 3:40 PM, each close
+- Index closes: NSE's daily index file for today; if it cannot be opened, official closing data
+  for each of the five snapshot indices (Yahoo Finance's "At close" quote pages, each close
   checked against a second outlet; `docs/AGENT_RULES.md` lists the pages), added with
   `technicals.py add --outlet`, which checks every row against the previous close; a later run
-  adds NSE's file for that date. Sectors: at least six, from Angel One's NSE sectoral indices
-  table when NSE's file is not out.
-- Stock closes (gainers and losers, big movers, prices in stories): official closing prices, never
-  midday or intraday prices. A price labelled LTP in a report posted before about 3:40 PM can be
-  a last trade rather than the close, so check it on the stock's Yahoo Finance quote page.
-- The 10-year G-Sec yield and Brent: the close or settlement if published; otherwise the latest
-  reading, labelled as a late-afternoon reading with no clock time. Brent also gives the
-  previous settlement with its date.
-- Global: Asian closes for today; European and US closes for the previous session (the US
-  session ends at 2:30 AM IST), each dated; the US 10-year yield, the dollar index and spot gold
-  and silver as the latest readings, labelled.
-- `meta.india_as_of` is "Close, <today>"; `meta.global_as_of` names each region's date, for
-  example "Closes, Asia Tue 15 Dec, Europe and US Mon 14 Dec".
+  adds NSE's file for that date. Sectors: at least six, from NSE's file or Angel One's NSE
+  sectoral indices table.
+- Stock closes (gainers and losers, big movers, prices in stories): official closing prices
+  (NSE's bhavcopy, or the stock's Yahoo Finance quote page), never midday or intraday prices.
+- The rupee and the 10-year G-Sec yield: today's closes. Brent: the latest reading, labelled
+  with no clock time (the settlement comes at about 1:00 AM IST), and the previous settlement
+  with its date.
+- Global: Asian closes for today; European closes for today if published (Europe closes at about
+  10:00 PM IST in winter), otherwise the latest reading or the previous session's, labelled; US
+  closes for the previous session (the US session runs from 8:00 PM to 2:30 AM IST), each dated;
+  the US 10-year yield, the dollar index and spot gold and silver as the latest readings,
+  labelled.
+- `meta.india_as_of` is "Close, <session date>"; `meta.global_as_of` names each region's date,
+  for example "Closes, Asia and Europe Mon 21 Dec, US Fri 18 Dec".
 
 ## Web access
 
@@ -100,9 +104,9 @@ change; silver stays in the Gold and silver section (owner, 4 Dec; D-063). The *
 shows the same key numbers with Brent crude in US dollars a barrel in place of IBJA gold (owner,
 15 Dec; D-067), taken from the Brent tile in `flows` (give it a `change_pct` and an `as_of`, for
 example "15 Dec, late afternoon" or "14 Dec settlement"). It is 1080 px wide and only as tall as
-its content, with a box of scheduled events: "Tomorrow" in an evening edition (the next trading
-day's events, from the first `day_ahead` entry after today; "Next trading day" across a weekend
-or holiday), "Today" in a morning one (D-063, D-067). The masthead reads "Evening snapshot".
+its content, with a box of scheduled events: "Today" in a morning edition, with the edition date's events
+(from 21 Dec 2026, D-070), "Tomorrow" in an evening one (15 to 18 Dec, D-067). The masthead
+reads "Morning snapshot".
 
 ## The client edition (from 30 Oct 2026)
 
@@ -212,8 +216,8 @@ first, as "The week", in every format and as a strip on the card.
    key numbers in full rows (three across, or two across when there are four). The Gmail
    summary must stay under 96 KB (Gmail clips the email body at about 102 KB, which would hide
    the disclosures; the attached PDF does not count toward that limit); it is about 40 KB, and
-   the check warns above 50 KB, because the draft agent copies the body into the Gmail tool by
-   hand: shorten text rather than let it grow. The check report is written to
+   the check warns above 50 KB to leave room: shorten text rather than let it grow. The check
+   report is written to
    `deliverables/check-reports/<date>-check-report.md`.
 6. **Independent review.** Give `compliance-reviewer` the rendered `out/<date>/*.txt`, the
    Gmail summary (`-gmail.html`) and the WhatsApp caption. Run `fact-checker` three times in parallel, one per part of the issue
@@ -230,32 +234,22 @@ first, as "The week", in every format and as a strip on the card.
    into `deliverables/pdf`, `gmail`, `outlook`, `whatsapp` and `text`, and deletes deliverable
    files older than the 14 most recent issues (D-041). Check reports, review logs and issue
    files are never deleted.
-9. **Hand off.** Send Shriansh the PDF and the WhatsApp card for viewing
+9. **Stage the send (D-070).** `python3 render/send_prep.py issues/<date>.json`. It writes
+   `deliverables/send/<date>/` (the published Gmail summary with its logo inline, the logo and a
+   plain-text part), the manifest `deliverables/send/<date>.json` and `latest.json`, which the
+   Kubeerra Apps Script reads from GitHub at 7:00 AM on the edition date. It marks the issue
+   ready only when its check report has no FAIL and its review log exists (exit code 2 when it
+   is not ready); the Apps Script then emails each client under the Google Contacts label
+   "Kubeerra Market Brief" their own copy, or, for an issue not marked ready, tells Shriansh and
+   sends nothing. Never create a Gmail draft and never send email from the run.
+10. **Hand off.** Send Shriansh the PDF and the WhatsApp card for viewing
    (`display: "render"`), and as attachments (`display: "attach"`) the Gmail and Outlook HTML
    files, the WhatsApp message, the check report (suggested subject and the figures to confirm)
-   and the review log, with a three-line summary. No email preview images: the owner does not
-   need them (4 Dec 2026); the Gmail draft shows the email as readers will see it. Shriansh
-   approves and sends; see `docs/SENDING_GUIDE.md`.
-10. **Gmail draft (D-043, D-064).** After the hand-off:
-   - Run `python3 render/gmail_draft.py prepare issues/<date>.json`. It writes
-     `out/<date>/gmail-draft/`: body.html (the summary, about 40 KB), subject.txt,
-     attachments.json (the logo, inline and first, then the full PDF, each a file reference the
-     Gmail tool fills in), the fallbacks body-nologo.html and attachments-nologo.json, and the
-     check queries.
-   - Launch the `gmail-drafter` agent with the issue file path. It starts fresh, so the body fits
-     in its context: from 19 Nov to 3 Dec the runs could not copy the 83 to 95 KB emails into the
-     draft tool near the end of a long session, and the tool takes the body only as typed text.
-     It creates the draft addressed to dhariwal.securities@kubeerra.com (the tool attaches files
-     only to a draft with a recipient; Shriansh adds clients in Bcc) with the summary as the body
-     and the logo and PDF attached, then checks it with the Gmail searches from
-     `python3 render/gmail_draft.py queries issues/<date>.json`: the new draft must match every
-     query, which together require the PDF, the registration line, the standard warning and
-     every number in body.html. It deletes and recreates a draft that fails, once, falls back to
-     the lettered K tile if the logo cannot be attached, and never sends anything.
-   - If it reports DRAFT OK, send Shriansh the draft's view link in one line, saying that the PDF
-     is attached and whether the masthead carries the logo or the lettered tile. If it reports
-     DRAFT DELETED, tell Shriansh to use the Gmail HTML file with the PDF attached instead, as
-     the sending guide says. Never send the draft.
+   and the review log, with a three-line summary. End it with the send line: "This issue goes to
+   the clients under "Kubeerra Market Brief" at 7:00 AM on <edition date>. To stop it, email
+   HOLD from your address to kubeerra@dhariwalsecurities.com before 6:45 AM." If step 9 staged
+   it as not ready, say so instead and give the reason. No email preview images (4 Dec 2026).
+   See `docs/SENDING_GUIDE.md`.
 11. **Record.** Commit `issues/<date>.json`, `data/index-history.csv`, `learn/categories.json`,
     `deliverables/` (additions and deletions: `git add -A deliverables`) and the library update
     to `main` with the author
@@ -268,4 +262,5 @@ first, as "The week", in every format and as a strip on the card.
 - A figure that cannot be sourced is left out, never estimated.
 - If NSE provisional FII/DII data for the session is not out, show the previous session's
   provisional figures with their date and say so in the tile detail; do not use a guess.
-- If any FAIL remains, stop and report it rather than delivering the issue.
+- If any FAIL remains, still run step 9, which stages the issue as not ready so the 7:00 AM send
+  tells Shriansh instead of sending, commit, and report the FAIL in the hand-off.

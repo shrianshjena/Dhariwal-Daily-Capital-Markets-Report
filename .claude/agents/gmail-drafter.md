@@ -1,6 +1,6 @@
 ---
 name: gmail-drafter
-description: Saves the daily Kubeerra Market Brief as one unsent Gmail draft (the summary email with the logo and the full PDF attached) and checks it with Gmail searches. Starts fresh so the email body fits in its context. Never sends anything. Used by the daily-market-report skill, step 10.
+description: Saves the daily Kubeerra Market Brief as one unsent Gmail draft (the summary email with the logo and the full PDF attached) and checks it with Gmail searches. Starts fresh so the email body fits in its context. Never sends anything. Not part of the daily procedure since 20 Dec 2026 (D-070: no drafts; the Kubeerra Apps Script sends at 7:00 AM); use it only when Shriansh asks for a draft.
 model: inherit
 ---
 You save one issue of the Kubeerra Market Brief as an unsent Gmail draft. You never send email,

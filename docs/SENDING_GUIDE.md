@@ -15,36 +15,83 @@ GitHub, where the 14 most recent issues are kept):
 - The WhatsApp card (PNG, 1080 px wide and only as tall as its content, D-063) and the WhatsApp
   message to send with it, and the plain-text edition.
 
-The morning run also leaves an unsent Gmail draft with the summary email and the PDF already in
-it (D-043, D-064), addressed to the firm's own address so that clients can be added in Bcc. The
-run checks with Gmail searches that the draft holds every number of the Gmail file, the
-registration line, the standard warning and the PDF; if the logo could not be attached the
-draft shows a lettered gold K tile instead, never a broken picture.
+## Automatic sending (from Tue 22 Dec 2026, D-070)
 
-## Looking at the email before sending
+The run starts at 8:00 PM IST on weekdays and builds the issue for the next trading day. When it
+has passed its checks, `render/send_prep.py` stages it in `deliverables/send/` on GitHub. At about
+7:00 AM IST on that day, an Apps Script in the Kubeerra Google account
+(kubeerra@dhariwalsecurities.com; code in `tools/apps-script/`) emails it to every contact under
+the Google Contacts label "Kubeerra Market Brief": one message per person, addressed to that
+person alone, so nobody sees anyone else's address. The body is the Gmail summary with the logo,
+and the full PDF is attached. No Gmail draft is made. Friday's issue goes out on Monday, and the
+issue before a market holiday on the next trading day.
 
-Open the Gmail draft: it shows the email as readers will see it. The run makes no preview
-images of the email (not needed, owner, 4 Dec 2026). The preview inside the Claude app cannot
-load images hosted on the web, so the logo looks missing there even when it is fine; the HTML
-file downloaded and opened in Chrome or Edge shows it.
+Each morning the script emails Shriansh (ALERT_EMAIL) what it did: "sent to N clients", or why it
+sent nothing:
 
-## Before sending
+- **not sent today:** the issue failed its checks or had no review log.
+- **no brief today:** no issue was staged for a trading day, because the evening run did not finish.
+- **held, not sent:** a HOLD email stopped it.
+- **daily limit reached:** Google's daily limit stopped it part way. Apps Script can email 1,500
+  recipients a day from a Google Workspace account.
+- **the morning send failed:** an error, such as an expired GitHub token or a staged file that
+  does not match its manifest.
+
+**To stop a morning's send:** email Kubeerra (kubeerra@dhariwalsecurities.com) from your address
+with the subject HOLD, before 6:45 AM. To send it later that day after all, open the script and
+run `sendTodayNow`.
+
+**Recipients:** add or remove clients under the "Kubeerra Market Brief" label in Google Contacts,
+in the Kubeerra account. The script reads the label every morning and uses each contact's primary
+email address.
+
+**Unsubscribes:** a client who replies "Unsubscribe" to the brief is skipped from then on and
+listed in the morning email, so you can remove them from the label. The email footer also offers
+dhariwal.securities@kubeerra.com. Requests sent there do not reach the Kubeerra mailbox, so remove
+those clients from the label by hand.
+
+### One-time setup (about 10 minutes)
+
+1. **GitHub token.** On GitHub, go to Settings, Developer settings, Personal access tokens,
+   Fine-grained tokens, and generate a new token:
+   - name "Kubeerra sender", expiry one year;
+   - repository access: only `dhariwal-daily-capital-markets-report`;
+   - permission: Contents, read-only.
+
+   Copy the token.
+2. **The script.** Sign in as kubeerra@dhariwalsecurities.com, open script.google.com and create a
+   new project named "Kubeerra Market Brief sender".
+3. In **Project Settings** (the gear), tick "Show appsscript.json manifest file in editor".
+4. In the editor, replace the contents of `Code.gs` with `tools/apps-script/Code.gs`, and
+   `appsscript.json` with `tools/apps-script/appsscript.json`. Save.
+5. In **Project Settings, Script Properties**, add:
+   - `GITHUB_TOKEN`: the token.
+   - `ALERT_EMAIL`: optional; it defaults to shrianshjena@dhariwalsecurities.com.
+   - `HOLD_FROM`: optional, comma-separated addresses allowed to send HOLD; it defaults to
+     ALERT_EMAIL.
+6. Choose `setup` and press **Run**. Approve the permissions: Gmail, read-only Contacts, requests to
+   GitHub, and triggers. Google warns that the app is unverified because it is your own script:
+   choose Advanced, then open the project. A "set up" email follows, with the number of addresses
+   under the label.
+7. Run `testSendToMe`: the latest staged issue arrives at ALERT_EMAIL, marked [Test]. Run `dryRun`
+   at any time to see what the next 7:00 AM send would do. `removeTriggers` stops all sending.
+
+If a Google Workspace policy blocks Apps Script, the People API or requests to outside sites, the
+Workspace admin must allow them for the Kubeerra account. The token expires after a year; the
+morning email says so when GitHub refuses it, and a new token goes into GITHUB_TOKEN.
+
+## Sending by hand (when the automatic send did not run)
 
 1. Open the check report: it must contain no FAIL lines.
 2. Confirm the headline figures listed under "Figures to confirm" against their sources.
-3. Read the email once in the browser or in the Gmail draft.
+3. Open the Gmail file in Chrome, press Ctrl+A and Ctrl+C, and paste into a new message from the
+   Kubeerra account.
+4. Paste the suggested subject line (the first line of the check report) and attach the PDF.
+5. In Bcc, type "Kubeerra Market Brief" and pick the label, so Gmail adds its contacts and
+   recipients don't see each other. Then send.
 
-## Gmail
-
-Easiest: open Gmail, go to Drafts, open the draft titled with the day's subject line (it is
-addressed to the firm's own address and already has the PDF attached), add the recipients in
-Bcc and send. The run checked every number in the draft against the Gmail file; if it could
-not, it deleted the draft and said so. If the run's message says the PDF could not be attached,
-attach it from the hand-off before sending.
-
-By hand: open the Gmail file in Chrome, press Ctrl+A and Ctrl+C, paste into a new Gmail
-message, paste the suggested subject line (first line of the check report) and attach the PDF.
-Gmail only shows images at a public web address, so the logo is hosted on Vercel.
+The preview inside the Claude app cannot load images hosted on the web, so the logo looks missing
+there even when it is fine. The HTML file opened in Chrome or Edge shows it.
 
 Gmail keeps only the inline styles of an email it saves or pastes, not its style block. The
 Gmail file is built for that: its cards and key numbers wrap on narrow screens from inline

@@ -13,7 +13,7 @@
     whose "Daily Snapshot (csv)" link carries the same rows. If neither opens, return each
     index's close, points change and percent change from a reputable market-close report, with
     a second outlet's close, as `outlet_index_rows` (D-060); the run adds them with
-    `technicals.py add --outlet`. In the evening run (D-067) the file is usually not out yet:
+    `technicals.py add --outlet`. The 8 PM run (D-070) usually finds the file out; when it is not,
     use market-close reports posted from about 3:40 PM, because reports posted right after the
     3:30 PM close can carry pre-close levels (on 15 Dec 2026 Upstox's wrap showed the NIFTY 50 at
     25,939.65 against a settled close of 25,900.60). Index closes are never left out (D-068):

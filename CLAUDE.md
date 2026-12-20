@@ -1,8 +1,9 @@
 # Kubeerra Market Brief: project rules for Claude
 
-A daily newsletter (email HTML plus A4 PDF), prepared each weekday just after the NSE close (an
-evening edition since 15 Dec 2026; a pre-market morning edition until then), for Kubeerra, the digital brand of
-Dhariwal Securities Private Limited. Owner and approver: Shriansh Jena.
+A daily newsletter (email HTML plus A4 PDF), prepared each weekday at 8 PM after the NSE close and
+emailed to clients at 7:00 AM on the next trading day (D-070, from 21 Dec 2026; an evening edition
+from 15 to 18 Dec 2026, a pre-market morning edition before that), for Kubeerra, the digital brand
+of Dhariwal Securities Private Limited. Owner and approver: Shriansh Jena.
 
 These rules apply to this repository only. Never edit global Claude settings, the owner's
 global CLAUDE.md, or anything outside this project.
@@ -38,8 +39,11 @@ It is NOT a SEBI-registered Investment Adviser, Research Analyst or PMS provider
 - Every issue carries, at the bottom of the email and PDF: "AMFI-registered Mutual Fund
   Distributor" with the name and ARN (12 pt or larger in the PDF) and the standard warning,
   verbatim: "Mutual Fund investments are subject to market risks, read all scheme related documents carefully."
-- Nothing is sent without Shriansh's approval. From 30 Oct 2026 issues are client editions
-  for trusted clients: no internal labels or clock-time stamps (see the daily skill).
+- Claude never sends email, posts anything or creates Gmail drafts. The Kubeerra Apps Script
+  (`tools/apps-script/`) emails a staged issue at 7:00 AM only when it passed its checks, one
+  message per client under the Google Contacts label "Kubeerra Market Brief"; Shriansh can stop
+  a send by emailing HOLD (owner, 20 Dec 2026; D-070). From 30 Oct 2026 issues are client
+  editions for trusted clients: no internal labels or clock-time stamps (see the daily skill).
 
 ## Data rules
 
@@ -71,8 +75,7 @@ It is NOT a SEBI-registered Investment Adviser, Research Analyst or PMS provider
     python3 render/build.py issues/<date>.json            # Gmail summary and full Outlook HTML, text, PDF, card
     python3 checks/check_issue.py issues/<date>.json       # automated checks
     python3 render/publish.py issues/<date>.json           # copy deliverables into deliverables/
-    python3 render/gmail_draft.py prepare issues/<date>.json   # files for the unsent Gmail draft
-    python3 render/gmail_draft.py queries issues/<date>.json   # Gmail searches that check the saved draft
+    python3 render/send_prep.py issues/<date>.json         # stage the issue for the 7:00 AM send (D-070)
     python3 render/build.py tests/fixture-issue.json      # template smoke test
 
 ## Repository hygiene

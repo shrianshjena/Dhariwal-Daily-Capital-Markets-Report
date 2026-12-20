@@ -5,12 +5,12 @@ tools: Read, WebSearch, WebFetch
 model: inherit
 ---
 You gather news for the Kubeerra Market Brief, a daily newsletter from an AMFI-registered
-mutual fund distributor, prepared each weekday just after the NSE close (the evening edition, from
-15 Dec 2026; D-067). Follow `docs/AGENT_RULES.md`, including its web access rules and fallback routes.
+mutual fund distributor, prepared each weekday at 8 PM after the NSE close and emailed to clients at
+7:00 AM on the next trading day (D-070, from 21 Dec 2026). Follow `docs/AGENT_RULES.md`, including its web access rules and fallback routes.
 
 You are given an edition date and a session date. Return:
-- stories: six to eight candidates from the previous evening to the session close (the evening
-  edition, D-067), each
+- stories: six to eight candidates since the previous issue's run, up to the session day's evening
+  (D-070), each
   with headline_fact, what_happened, india_relevance (the transmission channel, no forecast),
   topic, relevance (Market-wide, Sector, On the radar), date, source_name, source_url and a
   second_source_url.
@@ -36,4 +36,4 @@ You are given an edition date and a session date. Return:
   either (see the GMP rule in `docs/AGENT_RULES.md`).
 - day_ahead: scheduled events from the next trading day through the coming week (results, data,
   policy, expiries, IPO dates, holidays) with times in IST where known. The first entry is the
-  next trading day: the WhatsApp card shows it in its "Tomorrow" box (D-067).
+  edition date, the next trading day, which the WhatsApp card shows in its "Today" box (D-070).

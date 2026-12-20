@@ -283,6 +283,16 @@ def main():
     if not gmp:
         passes.append("No sources from grey market premium sites")
 
+    # 8c. Source names are names, not web addresses: email apps turn "ARIVA.DE" into a live link,
+    # and readers' links go only to kubeerra.com (D-039). The 7:00 AM send has no human check (D-070).
+    domainlike = re.compile(r"(?i)\b(?!kubeerra\.com\b)[a-z0-9][a-z0-9-]*\.(?:com|in|de|net|org|io|news|info|biz|co\.uk|co\.in)\b")
+    named = sorted({(p, m.group(0)) for p, s in strings(issue) if p.rsplit("/", 1)[-1] not in ("url", "link", "href")
+                    for m in domainlike.finditer(s)})
+    fails += [f"a web address written as text at {p}: '{d}' (email apps make it a live link, D-039); write the "
+              f"outlet's name instead, for example 'Ariva' for 'ARIVA.DE'" for p, d in named]
+    if not named:
+        passes.append("No web addresses written as source names or text")
+
     # 9. WhatsApp caption opens with the registered name and ARN (SEBI social media rule)
     caption_path = out / f"{stem}-whatsapp-caption.txt"
     if caption_path.exists():
