@@ -1,0 +1,25 @@
+{
+  "edition_date": "2026-12-22",
+  "edition_id": "2026-12-22",
+  "edition": "Morning edition",
+  "label": "Client edition 033",
+  "india_as_of": "Close, Mon 21 Dec 2026",
+  "subject": "Kubeerra Market Brief · Tue 22 Dec: NIFTY 50 falls 0.65% as PSU banks and pharma weigh",
+  "pdf_name": "kubeerra-market-brief-2026-12-22.pdf",
+  "files": {
+    "body_html": "deliverables/send/2026-12-22/body.html",
+    "body_txt": "deliverables/send/2026-12-22/body.txt",
+    "logo_png": "deliverables/send/2026-12-22/logo.png",
+    "pdf": "deliverables/pdf/kubeerra-market-brief-2026-12-22.pdf"
+  },
+  "sha256": {
+    "body_html": "8c0708098d2e2b4352cc009990ab440761db0fc34a5cdf81b583a78c7000bb64",
+    "body_txt": "f6c81323bb1477522d89d76d50ae441395f9da55213eb5f74ea08bf9afb72d57",
+    "logo_png": "7a6a078f58691a93379e1f7025fa5fc6416c415a149fbbc0dc044f78b4b5042b",
+    "pdf": "10eb764d3f35003391754e319da2a73b68bb6e6efcfa83bb01491ccceaede1a5"
+  },
+  "ready": false,
+  "not_ready_reason": "2 check failure(s): Completeness (D-068), added by the run, not by the script: the FTSE 100, DAX, CAC 40, Hang Seng, Shanghai Composite and India VIX closes that the 18 Dec issue carried are missing; no IBJA rate for 21 Dec; Fact-check (D-070), added by the run, not by the script: the run's 100 web calls were used up, so figures were checked against the page extracts recorded today, not against the source pages",
+  "staged_at": "2026-12-21T20:11:56+05:30",
+  "send_at": "2026-12-22T07:00:00+05:30"
+}

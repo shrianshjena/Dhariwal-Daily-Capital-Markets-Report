@@ -1,0 +1,1599 @@
+{
+  "meta": {
+    "date": "2026-12-22",
+    "weekday": "Tuesday",
+    "edition": "Morning edition",
+    "issue_number": 33,
+    "label": "Client edition 033",
+    "audience": "client",
+    "india_as_of": "Close, Mon 21 Dec 2026",
+    "global_as_of": "Closes, Asia Mon 21 Dec, Europe and US Fri 18 Dec",
+    "preheader": "The NIFTY 50 fell 0.65% to 25,562.55 and the Nifty Bank 1.57% as PSU banks and pharma shares declined; mid caps fell 1.29%.",
+    "subject": "Kubeerra Market Brief · Tue 22 Dec: NIFTY 50 falls 0.65% as PSU banks and pharma weigh"
+  },
+  "brief": [
+    "The NIFTY 50 fell 0.65% to 25,562.55 and the Sensex 0.45% to 83,277.82 on Monday. The Nifty Bank fell 1.57% to 62,906.95, the NIFTY Midcap 100 1.29% and the Smallcap 100 0.91% (Upstox; DSIJ; Liquide).",
+    "Nifty PSU Bank fell 4.30%, its largest one-day fall in nearly nine months, after rising 3.13% on Friday (DSIJ). Pharma fell 1.47% and metal 1.61%; Nifty IT rose 0.15%. On NSE, 2,472 shares fell and 1,183 rose.",
+    "Foreign institutions bought a net ₹4,126.17 crore on Fri 18 Dec, while domestic institutions sold a net ₹150.79 crore (provisional; Monday's figures were not available). The rupee ended Monday provisionally at 92.42 a dollar, 4 paise weaker (PTI).",
+    "Brent was near $89.49 a barrel on Monday, 0.59% lower on the day (PTI). Spot gold eased to about $3,640 an ounce as the US 10-year yield rose back to about 5% (Kitco News).",
+    "In November, equity funds took a net ₹6,929 crore, 79% less than in October, while silver ETFs took ₹9,278 crore and gold ETFs ₹9,077 crore (Cafemutual; Upstox News, citing AMFI)."
+  ],
+  "snapshot": {
+    "headline": "The NIFTY 50 fell 0.65% to 25,562.55 as PSU banks, metal and pharma shares declined; the Nifty Bank fell 1.57%",
+    "as_of": "Close, Mon 21 Dec 2026",
+    "indices": [
+      {
+        "name": "NIFTY 50",
+        "close": 25562.55,
+        "change": -166.0,
+        "change_pct": -0.65,
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-21-ael-shares-tumble-5-dr-reddy-s-cipla-fall-4-titan-rises-2/article-205394/"
+        }
+      },
+      {
+        "name": "BSE Sensex",
+        "close": 83277.82,
+        "change": -376.58,
+        "change_pct": -0.45,
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-21-ael-shares-tumble-5-dr-reddy-s-cipla-fall-4-titan-rises-2/article-205394/"
+        }
+      },
+      {
+        "name": "Nifty Bank",
+        "close": 62906.95,
+        "change": -1002.65,
+        "change_pct": -1.57,
+        "source": {
+          "name": "Liquide",
+          "url": "https://blog.liquide.life/share-market-today-nifty-falls-166-points-sensex-ends-lower-as-banking-metal-and-pharma-stocks-drag-markets/"
+        }
+      },
+      {
+        "name": "NIFTY Midcap 100",
+        "close": 61653.45,
+        "change": -806.25,
+        "change_pct": -1.29,
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-21-ael-shares-tumble-5-dr-reddy-s-cipla-fall-4-titan-rises-2/article-205394/"
+        }
+      },
+      {
+        "name": "NIFTY Smallcap 100",
+        "close": 19822.5,
+        "change": -181.7,
+        "change_pct": -0.91,
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-21-ael-shares-tumble-5-dr-reddy-s-cipla-fall-4-titan-rises-2/article-205394/"
+        }
+      }
+    ],
+    "breadth": {
+      "advances": 1183,
+      "declines": 2472,
+      "unchanged": 103,
+      "source": {
+        "name": "DSIJ",
+        "url": "https://insights.dsij.in/dsijarticledetail/indian-markets-end-in-red-bank-nifty-cracks-over-1000-points-psu-bank-index-posts-sharpest-fall-in-nearly-9-months-61109"
+      }
+    }
+  },
+  "movers": {
+    "universe": "NIFTY 50",
+    "as_of": "Close, Mon 21 Dec 2026",
+    "gainers": [
+      {
+        "name": "Titan Company",
+        "change_pct": 1.7,
+        "close": 4742.0
+      },
+      {
+        "name": "Bharat Electronics",
+        "change_pct": 1.66,
+        "close": 426.15
+      },
+      {
+        "name": "Infosys",
+        "change_pct": 1.47,
+        "close": 1115.0
+      }
+    ],
+    "losers": [
+      {
+        "name": "Adani Enterprises",
+        "change_pct": -5.03,
+        "close": 2265.8,
+        "note": "A large block deal was reported (Upstox, citing CNBC-TV18)"
+      },
+      {
+        "name": "Dr. Reddy's Laboratories",
+        "change_pct": -4.24,
+        "close": 1327.0,
+        "note": "A US regulatory letter delayed its abatacept biosimilar (Business Today)"
+      },
+      {
+        "name": "Cipla",
+        "change_pct": -4.02,
+        "close": 1525.6
+      }
+    ],
+    "source": {
+      "name": "Angel One",
+      "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-21-2026-titan-company-and-bel-gain-while-adani-enterprises-drops-5"
+    },
+    "also": [
+      {
+        "name": "Liquide",
+        "url": "https://blog.liquide.life/share-market-today-nifty-falls-166-points-sensex-ends-lower-as-banking-metal-and-pharma-stocks-drag-markets/"
+      },
+      {
+        "name": "Upstox News",
+        "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-21-ael-shares-tumble-5-dr-reddy-s-cipla-fall-4-titan-rises-2/article-205394/"
+      },
+      {
+        "name": "Business Today",
+        "url": "https://businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-slip-will-markets-remain-rangebound-574761-2026-12-21"
+      }
+    ]
+  },
+  "flows": {
+    "headline": "Foreign institutions were provisional net buyers of ₹4,126 crore on Fri 18 Dec and domestic institutions net sellers of ₹151 crore; the rupee ended Monday 4 paise weaker at 92.42",
+    "as_of": "FII/DII: Fri 18 Dec; rupee: close Mon 21 Dec; bond yield: close Fri 18 Dec; Brent: Mon 21 Dec reading",
+    "tiles": [
+      {
+        "label": "FII net",
+        "value": 4126.17,
+        "format": "crore_signed",
+        "provisional": true,
+        "as_of": "Fri 18 Dec",
+        "detail": "Net buyers in the cash market on Fri 18 Dec (provisional exchange data), after net buying of ₹1,472.66 crore on Thu 17 Dec. The daily figures for 1 to 18 Dec add up to net buying of ₹9,140.09 crore. Monday's figures were not available",
+        "source": {
+          "name": "Upstox",
+          "url": "https://upstox.com/fii-dii-data/"
+        },
+        "also": [
+          {
+            "name": "PTI via Daily Excelsior",
+            "url": "https://www.dailyexcelsior.com/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar"
+          }
+        ]
+      },
+      {
+        "label": "DII net",
+        "value": -150.79,
+        "format": "crore_signed",
+        "provisional": true,
+        "as_of": "Fri 18 Dec",
+        "detail": "Net sellers on Fri 18 Dec (provisional), after net buying of ₹1,350.49 crore on Thu 17 Dec. The daily figures for 1 to 18 Dec add up to net buying of ₹24,805.88 crore. Monday's figures were not available",
+        "source": {
+          "name": "Upstox",
+          "url": "https://upstox.com/fii-dii-data/"
+        }
+      },
+      {
+        "label": "USD/INR",
+        "value": 92.42,
+        "format": "fx",
+        "prev": 92.38,
+        "as_of": "Mon 21 Dec",
+        "detail": "Monday's provisional close, 4 paise weaker than Friday's 92.38; it was the fourth fall in a row, 43 paise in all (PTI). Business Recorder gives 92.37 for Monday and 92.3050 for Friday",
+        "source": {
+          "name": "PTI via Daily Excelsior",
+          "url": "https://www.dailyexcelsior.com/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar"
+        },
+        "also": [
+          {
+            "name": "Business Recorder",
+            "url": "https://www.brecorder.com/news/40454619/indian-rupee-ends-subdued-trading-session-a-tad-lower-as-traders-gauge-oil-flows"
+          }
+        ]
+      },
+      {
+        "label": "10-year G-Sec yield",
+        "value": 7.22,
+        "format": "pct_level",
+        "change_bp": -1.9,
+        "as_of": "Close, 18 Dec",
+        "detail": "7.2191% at Friday's close, against 7.2385% on Thursday (SquawkNews). Monday's close was not available",
+        "source": {
+          "name": "SquawkNews",
+          "url": "https://squawknews.com/news/1101017-india-10-yr-benchmark-govt-bond-yield-ends-at-7-2191-previous-close-7-2385"
+        }
+      },
+      {
+        "label": "Brent crude",
+        "value": 89.49,
+        "format": "usd_bbl",
+        "change_pct": -0.59,
+        "as_of": "21 Dec, afternoon reading",
+        "detail": "Monday afternoon reading, 0.59% lower on the day (PTI); it was near $90.53 in the morning (The Boston Report). Monday's settlement was not available when this brief was prepared",
+        "source": {
+          "name": "PTI via Daily Excelsior",
+          "url": "https://www.dailyexcelsior.com/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar"
+        },
+        "also": [
+          {
+            "name": "PTI via Deccan Herald",
+            "url": "https://www.deccanherald.com/business/markets/stock-markets-decline-amid-elevated-crude-oil-prices-selling-in-psu-banks-4262300"
+          },
+          {
+            "name": "The Boston Report",
+            "url": "https://thebostonreport.com/2026/12/21/brent-crude-climbs-above-90-early-monday-as-ships-and-a-saudi-port-come-under-attack/"
+          }
+        ]
+      }
+    ]
+  },
+  "sectors": {
+    "headline": "Nifty IT rose 0.15% while Nifty PSU Bank fell 4.30%, metal 1.61% and pharma 1.47%",
+    "as_of": "Close, Mon 21 Dec 2026",
+    "items": [
+      {
+        "name": "Nifty IT",
+        "change_pct": 0.15
+      },
+      {
+        "name": "Nifty Realty",
+        "change_pct": -0.07
+      },
+      {
+        "name": "Nifty Auto",
+        "change_pct": -0.54
+      },
+      {
+        "name": "Nifty Energy",
+        "change_pct": -0.7
+      },
+      {
+        "name": "Nifty Financial Services",
+        "change_pct": -0.93
+      },
+      {
+        "name": "Nifty FMCG",
+        "change_pct": -1.11
+      },
+      {
+        "name": "Nifty Consumer Durables",
+        "change_pct": -1.2
+      },
+      {
+        "name": "Nifty Pharma",
+        "change_pct": -1.47
+      },
+      {
+        "name": "Nifty Bank",
+        "change_pct": -1.57
+      },
+      {
+        "name": "Nifty Metal",
+        "change_pct": -1.61
+      },
+      {
+        "name": "Nifty Cement",
+        "change_pct": -2.29
+      },
+      {
+        "name": "Nifty PSU Bank",
+        "change_pct": -4.3
+      }
+    ],
+    "source": {
+      "name": "Liquide; Angel One",
+      "url": "https://blog.liquide.life/share-market-today-nifty-falls-166-points-sensex-ends-lower-as-banking-metal-and-pharma-stocks-drag-markets/"
+    }
+  },
+  "outlook": {
+    "headline": "Geojit linked the fall in PSU banks to cybersecurity, rural asset quality and pension liability concerns; crude stayed near $90",
+    "drivers": [
+      {
+        "title": "PSU banks led the losses",
+        "text": "Geojit's Vinod Nair linked the fall in PSU banks to cybersecurity concerns, rural asset quality risks and potential pension liabilities (PTI). Religare Broking's Ajit Mishra pointed to delays in a proposed rise in the foreign investment limit (Business Today). HDFC Bank, SBI and ICICI Bank were the NIFTY 50's three largest drags (DSIJ), and these moves reach index funds through index weights.",
+        "source": {
+          "name": "PTI via Deccan Herald",
+          "url": "https://www.deccanherald.com/business/markets/stock-markets-decline-amid-elevated-crude-oil-prices-selling-in-psu-banks-4262300"
+        },
+        "also": [
+          {
+            "name": "Business Today",
+            "url": "https://businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-slip-will-markets-remain-rangebound-574761-2026-12-21"
+          },
+          {
+            "name": "DSIJ",
+            "url": "https://insights.dsij.in/dsijarticledetail/indian-markets-end-in-red-bank-nifty-cracks-over-1000-points-psu-bank-index-posts-sharpest-fall-in-nearly-9-months-61109"
+          }
+        ]
+      },
+      {
+        "title": "Crude stayed near $90",
+        "text": "Business Recorder said Brent hovered around $90 a barrel on concern over attacks on oil and gas facilities and tankers. PTI's reports had it at $89.49 to $89.52 on Monday afternoon, slightly lower on the day. Crude reaches India through the import bill, the rupee and fuel inflation.",
+        "source": {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454619/indian-rupee-ends-subdued-trading-session-a-tad-lower-as-traders-gauge-oil-flows"
+        },
+        "also": [
+          {
+            "name": "PTI via Daily Excelsior",
+            "url": "https://www.dailyexcelsior.com/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar"
+          },
+          {
+            "name": "PTI via Deccan Herald",
+            "url": "https://www.deccanherald.com/business/markets/stock-markets-decline-amid-elevated-crude-oil-prices-selling-in-psu-banks-4262300"
+          }
+        ]
+      },
+      {
+        "title": "Bond yields and profit booking",
+        "text": "Nair also cited elevated bond yields and profit booking, and said Indian shares fell despite positive global cues (PTI). Mishra cited profit-taking after the recent rebound (Business Today). Higher yields raise borrowing costs and the return on bonds relative to shares.",
+        "source": {
+          "name": "PTI via Deccan Herald",
+          "url": "https://www.deccanherald.com/business/markets/stock-markets-decline-amid-elevated-crude-oil-prices-selling-in-psu-banks-4262300"
+        },
+        "also": [
+          {
+            "name": "Business Today",
+            "url": "https://businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-slip-will-markets-remain-rangebound-574761-2026-12-21"
+          }
+        ]
+      },
+      {
+        "title": "The rupee fell for a fourth session",
+        "text": "The rupee ended provisionally at 92.42 a dollar, 4 paise weaker (PTI). Business Recorder said oil worries offset support from foreign inflows into shares in thin year-end trade. The rupee sets the local cost of imports such as crude and gold.",
+        "source": {
+          "name": "PTI via Daily Excelsior",
+          "url": "https://www.dailyexcelsior.com/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar"
+        },
+        "also": [
+          {
+            "name": "Business Recorder",
+            "url": "https://www.brecorder.com/news/40454619/indian-rupee-ends-subdued-trading-session-a-tad-lower-as-traders-gauge-oil-flows"
+          }
+        ]
+      },
+      {
+        "title": "Foreign institutions were net buyers on Friday",
+        "text": "Foreign institutions bought a net ₹4,126.17 crore of shares on Fri 18 Dec, according to provisional exchange data (Upstox; PTI). Foreign flows reach share prices directly and the rupee through dollar conversion.",
+        "source": {
+          "name": "Upstox",
+          "url": "https://upstox.com/fii-dii-data/"
+        },
+        "also": [
+          {
+            "name": "PTI via Deccan Herald",
+            "url": "https://www.deccanherald.com/business/markets/stock-markets-decline-amid-elevated-crude-oil-prices-selling-in-psu-banks-4262300"
+          }
+        ]
+      }
+    ],
+    "global_cues": [
+      {
+        "title": "US shares rose on Friday",
+        "text": "On Fri 18 Dec the Nasdaq Composite rose 1.92%, the S&P 500 1.46% and the Dow 1.23% (PTI). US technology moves reach Indian IT shares and global risk appetite; Nifty IT rose 0.15% on Monday while most sectors fell.",
+        "source": {
+          "name": "PTI via Deccan Herald",
+          "url": "https://www.deccanherald.com/business/markets/stock-markets-decline-amid-elevated-crude-oil-prices-selling-in-psu-banks-4262300"
+        },
+        "also": [
+          {
+            "name": "DSIJ",
+            "url": "https://insights.dsij.in/dsijarticledetail/indian-markets-end-in-red-bank-nifty-cracks-over-1000-points-psu-bank-index-posts-sharpest-fall-in-nearly-9-months-61109"
+          }
+        ]
+      },
+      {
+        "title": "Asian markets ended higher",
+        "text": "The Kospi, Nikkei 225, Shanghai Composite and Hang Seng all ended higher on Monday, and European markets were trading higher at the time of PTI's report. Asian moves reach India through regional fund flows and sentiment.",
+        "source": {
+          "name": "PTI via Deccan Herald",
+          "url": "https://www.deccanherald.com/business/markets/stock-markets-decline-amid-elevated-crude-oil-prices-selling-in-psu-banks-4262300"
+        }
+      },
+      {
+        "title": "Market pricing leaned towards another Fed rise",
+        "text": "Market pricing implied an 83% chance of a Federal Reserve rise at the January meeting, with another quarter point fully priced by June (Business Recorder). US rates reach India through the dollar, the rupee and foreign flows.",
+        "source": {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454619/indian-rupee-ends-subdued-trading-session-a-tad-lower-as-traders-gauge-oil-flows"
+        },
+        "also": [
+          {
+            "name": "Kitco News",
+            "url": "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "when": "Tue 22 Dec",
+        "title": "SEBI board meeting",
+        "text": "On the agenda, according to Informist as reported by Business Today on 15 Dec: governance of market infrastructure institutions, additional disclosures by foreign portfolio investors, SME IPOs and the use of issue proceeds.",
+        "source": {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/trending-stocks/story/sebi-board-to-meet-on-december-22-fpi-disclosures-sme-ipo-rules-among-key-proposals-573268-2026-12-15"
+        }
+      },
+      {
+        "when": "Wed 23 Dec",
+        "title": "US GDP and PCE inflation",
+        "text": "US third-quarter GDP (third estimate) and November PCE inflation are scheduled for Wednesday evening, India time. The median PCE forecast cited by Business Recorder is a 0.2% rise in November. US data reach India through US yields, the dollar and foreign flows.",
+        "source": {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454619/indian-rupee-ends-subdued-trading-session-a-tad-lower-as-traders-gauge-oil-flows"
+        },
+        "also": [
+          {
+            "name": "Finance Calendar",
+            "url": "https://www.financecalendar.com/?p=1312"
+          }
+        ]
+      },
+      {
+        "when": "Fri 25 Dec",
+        "title": "Markets closed for Christmas",
+        "text": "NSE and BSE are closed; trading resumes on Monday 28 Dec.",
+        "source": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/stock-market-holiday-2026-nse-bse-closed-on-december-25-for-christmas-december-trading-schedule/"
+        }
+      },
+      {
+        "when": "27 Jan",
+        "title": "Next Federal Reserve decision",
+        "text": "Market pricing implied an 83% chance of a rise (Business Recorder); Kitco News put it at about 84%, citing CME FedWatch.",
+        "source": {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454619/indian-rupee-ends-subdued-trading-session-a-tad-lower-as-traders-gauge-oil-flows"
+        },
+        "also": [
+          {
+            "name": "Kitco News",
+            "url": "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
+          }
+        ]
+      }
+    ]
+  },
+  "global": {
+    "headline": "US shares rose on Friday, the S&P 500 by 1.46% and the Nasdaq by 1.92%; on Monday the Nikkei rose 1.58% and the Kospi 2.72%",
+    "items": [
+      {
+        "region": "US",
+        "name": "Dow Jones",
+        "close": 49574.63,
+        "change_pct": 1.23,
+        "as_of": "Close, 18 Dec",
+        "source": {
+          "name": "CEO Economy",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+        }
+      },
+      {
+        "region": "US",
+        "name": "S&P 500",
+        "close": 7301.33,
+        "change_pct": 1.46,
+        "as_of": "Close, 18 Dec",
+        "source": {
+          "name": "CEO Economy",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+        }
+      },
+      {
+        "region": "US",
+        "name": "Nasdaq Composite",
+        "close": 24888.18,
+        "change_pct": 1.92,
+        "as_of": "Close, 18 Dec",
+        "source": {
+          "name": "CEO Economy",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+        }
+      },
+      {
+        "region": "Europe",
+        "name": "STOXX Europe 600",
+        "close": 643.73,
+        "change_pct": 1.1,
+        "as_of": "Close, 18 Dec",
+        "source": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/global-markets/world-stock-market-today-nikkei-225-kospi-and-hang-seng-rise-after-wall-street-rally-sensex-nifty-fall/"
+        }
+      },
+      {
+        "region": "Asia",
+        "name": "Nikkei 225",
+        "close": 61438.76,
+        "change_pct": 1.58,
+        "as_of": "Close, 21 Dec",
+        "source": {
+          "name": "Click2Houston",
+          "url": "https://www.click2houston.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rallied-to-their-best-3-day-stretch-since-april-2025/"
+        }
+      },
+      {
+        "region": "Asia",
+        "name": "Kospi",
+        "close": 5290.34,
+        "change_pct": 2.72,
+        "as_of": "Close, 21 Dec",
+        "source": {
+          "name": "Click2Houston",
+          "url": "https://www.click2houston.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rallied-to-their-best-3-day-stretch-since-april-2025/"
+        }
+      }
+    ],
+    "note": "Asian closes are for Mon 21 Dec; European and US closes for Fri 18 Dec. PTI reported that the Hang Seng and the Shanghai Composite also ended higher on Monday.",
+    "note_sources": [
+      {
+        "name": "PTI via Deccan Herald",
+        "url": "https://www.deccanherald.com/business/markets/stock-markets-decline-amid-elevated-crude-oil-prices-selling-in-psu-banks-4262300"
+      },
+      {
+        "name": "TokenPost",
+        "url": "https://www.tokenpost.com/news/investing/79375"
+      }
+    ],
+    "us": [
+      {
+        "title": "The session",
+        "text": "On Friday the Dow rose 1.23% to 49,574.63, the S&P 500 1.46% to 7,301.33 and the Nasdaq Composite 1.92% to 24,888.18. It completed the S&P 500's best three-day run since April 2025 (Click2Houston).",
+        "source": {
+          "name": "CEO Economy",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+        },
+        "also": [
+          {
+            "name": "Click2Houston",
+            "url": "https://www.click2houston.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rallied-to-their-best-3-day-stretch-since-april-2025/"
+          }
+        ]
+      },
+      {
+        "title": "The week",
+        "text": "For the week, the S&P 500 gained 3.33%, the Nasdaq Composite 5.51% and the Dow 1.19% (CEO Economy).",
+        "source": {
+          "name": "CEO Economy",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+        }
+      },
+      {
+        "title": "Company news",
+        "text": "Technology shares continued to recover from a recent decline (Kotak Neo). Micron fell 6.2% after reporting its quarterly results (Click2Houston; CEO Economy).",
+        "source": {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/global-markets/world-stock-market-today-nikkei-225-kospi-and-hang-seng-rise-after-wall-street-rally-sensex-nifty-fall/"
+        },
+        "also": [
+          {
+            "name": "Click2Houston",
+            "url": "https://www.click2houston.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rallied-to-their-best-3-day-stretch-since-april-2025/"
+          },
+          {
+            "name": "CEO Economy",
+            "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+          }
+        ]
+      },
+      {
+        "title": "Yields",
+        "text": "The 10-year Treasury yield slipped 1 basis point to 4.98% on Friday and the 2-year was unchanged at 4.81% (CEO Economy). The 10-year was at about 5% on Monday (Kitco News).",
+        "source": {
+          "name": "CEO Economy",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+        },
+        "also": [
+          {
+            "name": "Kitco News",
+            "url": "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
+          }
+        ]
+      }
+    ],
+    "extras": [
+      {
+        "label": "US 10-year yield",
+        "value": 4.98,
+        "format": "pct_level",
+        "change_bp": -1,
+        "as_of": "Close, 18 Dec",
+        "detail": "4.98% at Friday's close (CEO Economy); about 5% on Monday (Kitco News)",
+        "source": {
+          "name": "CEO Economy",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+        },
+        "also": [
+          {
+            "name": "Kitco News",
+            "url": "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
+          }
+        ]
+      },
+      {
+        "label": "Dollar index",
+        "value": 106.25,
+        "format": "level",
+        "as_of": "21 Dec reading",
+        "detail": "106.25 on Monday (PTI); Business Recorder gave 106.2 and Kitco News about 106.30",
+        "source": {
+          "name": "PTI via Daily Excelsior",
+          "url": "https://www.dailyexcelsior.com/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar"
+        },
+        "also": [
+          {
+            "name": "Business Recorder",
+            "url": "https://www.brecorder.com/news/40454619/indian-rupee-ends-subdued-trading-session-a-tad-lower-as-traders-gauge-oil-flows"
+          },
+          {
+            "name": "Kitco News",
+            "url": "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "title": "Ships hit in the Strait of Hormuz",
+        "text": "A tanker and a bulk carrier caught fire on Sunday after being struck by projectiles, according to the UK Maritime Trade Operations agency (The Boston Report). India imports most of its oil, so supply risk reaches the import bill, the rupee and inflation.",
+        "source": {
+          "name": "The Boston Report",
+          "url": "https://thebostonreport.com/2026/12/21/brent-crude-climbs-above-90-early-monday-as-ships-and-a-saudi-port-come-under-attack/"
+        }
+      },
+      {
+        "title": "Red Sea port attack",
+        "text": "The Saudi-led coalition accused the Houthis of hitting a pier at Jazan's industrial port; producers have largely kept oil flows near prewar levels (The Boston Report). Red Sea risk reaches India through crude and freight costs.",
+        "source": {
+          "name": "The Boston Report",
+          "url": "https://thebostonreport.com/2026/12/21/brent-crude-climbs-above-90-early-monday-as-ships-and-a-saudi-port-come-under-attack/"
+        }
+      },
+      {
+        "title": "Fed official pointed to tighter policy",
+        "text": "New York Fed President John Williams said on Friday that inflation pressures point to a more restrictive stance (Kitco News). Higher US rates narrow the yield gap with India and can influence foreign flows and the rupee.",
+        "source": {
+          "name": "Kitco News",
+          "url": "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
+        }
+      }
+    ]
+  },
+  "metals": {
+    "headline": "Spot gold and silver eased on Monday as the US 10-year yield rose back to about 5%; the latest IBJA rates available are for Fri 18 Dec",
+    "ibja": {
+      "date": "18 Dec 2026",
+      "session": "AM",
+      "gold_999_10g": 125615.0,
+      "gold_prev": 125494.0,
+      "silver_999_kg": 148065.0,
+      "silver_prev": 148890.0,
+      "prev_date": "17 Dec 2026 AM",
+      "source": {
+        "name": "IBJA",
+        "url": "https://www.ibjarates.com/"
+      },
+      "also": [
+        {
+          "name": "Meltvalue (republishing IBJA)",
+          "url": "https://meltvalue.com/in/ibja-rates"
+        }
+      ]
+    },
+    "international": [
+      {
+        "label": "Spot gold, 21 Dec",
+        "value": 3640.3,
+        "format": "usd_oz",
+        "change_pct": -0.45,
+        "detail": "$3,640.30 an ounce in early US trading on Mon 21 Dec, down 0.45% (Kitco News)",
+        "source": {
+          "name": "Kitco News",
+          "url": "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
+        }
+      },
+      {
+        "label": "Spot silver, 21 Dec",
+        "value": 42.51,
+        "format": "usd_oz",
+        "change_pct": -0.62,
+        "detail": "$42.51 an ounce in early US trading on Mon 21 Dec, down 0.62% (Kitco News)",
+        "source": {
+          "name": "Kitco News",
+          "url": "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
+        }
+      }
+    ],
+    "commentary": [
+      {
+        "text": "The IBJA rates shown are Friday morning's; Monday's were not available when this brief was prepared. Friday afternoon's gold 999 rate was ₹1,24,974 per 10 g, against ₹1,25,548 on Thursday afternoon. IBJA's rates exclude GST and making charges.",
+        "source": {
+          "name": "Meltvalue (republishing IBJA)",
+          "url": "https://meltvalue.com/in/ibja-rates"
+        }
+      },
+      {
+        "text": "Gold and silver eased on Monday as the US 10-year Treasury yield rose back to about 5% and shares extended their recovery. Gold fell about 2% last week as markets expected further Federal Reserve tightening (Kitco News).",
+        "source": {
+          "name": "Kitco News",
+          "url": "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
+        }
+      },
+      {
+        "text": "India's gold imports rose 76% month on month to $9.68 billion in November, and Indian gold ETFs drew about $1 billion, their strongest monthly inflow since January (Kitco News). Gold pays no interest, so its price is often compared with the dollar and bond yields.",
+        "source": {
+          "name": "Kitco News",
+          "url": "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
+        }
+      }
+    ]
+  },
+  "results": [],
+  "big_movers": [
+    {
+      "company": "Belrise Industries",
+      "change_pct": 13.54,
+      "close": null,
+      "reason": "It agreed to acquire AE Group (Aercal) from CAPZA (Upstox)",
+      "source": {
+        "name": "Upstox News",
+        "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-21-ael-shares-tumble-5-dr-reddy-s-cipla-fall-4-titan-rises-2/article-205394/"
+      }
+    },
+    {
+      "company": "Bank of Maharashtra",
+      "change_pct": -6.55,
+      "close": null,
+      "reason": "It disclosed a cybersecurity incident; the bank said preliminary findings suggest no material impact on operations (Upstox)",
+      "source": {
+        "name": "Upstox News",
+        "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-21-ael-shares-tumble-5-dr-reddy-s-cipla-fall-4-titan-rises-2/article-205394/"
+      },
+      "also": [
+        {
+          "name": "DSIJ",
+          "url": "https://insights.dsij.in/dsijarticledetail/indian-markets-end-in-red-bank-nifty-cracks-over-1000-points-psu-bank-index-posts-sharpest-fall-in-nearly-9-months-61109"
+        }
+      ]
+    },
+    {
+      "company": "Bank of India",
+      "change_pct": -6.51,
+      "close": null,
+      "reason": "A cyber incident at its Kenya unit was reported, as PSU banks fell (Angel One)",
+      "source": {
+        "name": "Upstox News",
+        "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-21-ael-shares-tumble-5-dr-reddy-s-cipla-fall-4-titan-rises-2/article-205394/"
+      },
+      "also": [
+        {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-21-2026-titan-company-and-bel-gain-while-adani-enterprises-drops-5"
+        }
+      ]
+    }
+  ],
+  "corporate_actions": {
+    "window": "Tue 22 Dec to Wed 30 Dec",
+    "headline": "GAIL's shares go ex-dividend on 22 Dec, Vedanta Aluminium's board considers a buyback the same day, and Bosch's ex-date for its split and bonus is 23 Dec",
+    "note": "Reported dates only; not a recommendation.",
+    "items": [
+      {
+        "company": "GAIL (India)",
+        "action": "Interim dividend of ₹5 a share",
+        "date": "Tue 22 Dec (ex-date)",
+        "source": {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/market-updates/dividends-and-bonus-issues-this-week-december-21-26-2026-travelstack-tech-swara-baby-products-gail-and-other-stocks-in-focus"
+        }
+      },
+      {
+        "company": "Vedanta Aluminium Metal",
+        "action": "Board to consider a share buyback proposal",
+        "date": "Tue 22 Dec (board meeting)",
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/vedanta-aluminium-buyback-board-to-consider-share-repurchase-proposal-on-december-22-key-details-to-know/article-205245/"
+        }
+      },
+      {
+        "company": "Bosch",
+        "action": "Bonus issue 3:1 and stock split from ₹10 to ₹2 face value",
+        "date": "Wed 23 Dec (ex-date)",
+        "source": {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/market-updates/dividends-and-bonus-issues-this-week-december-21-26-2026-travelstack-tech-swara-baby-products-gail-and-other-stocks-in-focus"
+        }
+      },
+      {
+        "company": "Bambino Agro Industries",
+        "action": "Dividend of ₹1.60 a share",
+        "date": "Wed 23 Dec (ex-date)",
+        "source": {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/market-updates/dividends-and-bonus-issues-this-week-december-21-26-2026-travelstack-tech-swara-baby-products-gail-and-other-stocks-in-focus"
+        }
+      }
+    ]
+  },
+  "stories": [
+    {
+      "topic": "Economy",
+      "relevance": "Market-wide",
+      "headline": "India's composite PMI rose to 58.2 in December, reported as a seven-month high",
+      "what": "DSIJ reported on 19 Dec that private sector growth reached a seven-month high, with the composite purchasing managers' index (PMI) at 58.2.",
+      "why": "The PMI is an early monthly reading of business activity. A reading above 50 means activity grew from the previous month, and it feeds into how growth and interest rates are assessed.",
+      "source": {
+        "name": "DSIJ",
+        "url": "https://insights.dsij.in/dsijarticledetail/indias-private-sector-growth-hits-7-month-high-as-composite-pmi-rises-to-582-in-december-2026-61053"
+      }
+    },
+    {
+      "topic": "Corporate",
+      "relevance": "Sector",
+      "headline": "IndiGo has agreements with CFM for more than 1,000 aircraft engines",
+      "what": "The LEAP-1A engines are for 510 A320neo-family aircraft (DSIJ).",
+      "why": "Engine supply affects how fast an airline can add aircraft. InterGlobe Aviation, which runs IndiGo, is a NIFTY 50 company, so its shares reach index funds.",
+      "source": {
+        "name": "DSIJ",
+        "url": "https://insights.dsij.in/dsijarticledetail/sensex-falls-321-points-nifty-50-slips-below-25650-midcap-and-smallcap-stocks-under-pressure-61094"
+      }
+    },
+    {
+      "topic": "Corporate",
+      "relevance": "Sector",
+      "headline": "Aurobindo Pharma is taking a 70% stake in Lightning Intermediate I, LLC for $115.5 million in cash",
+      "what": "DSIJ listed the deal among company news on Monday morning.",
+      "why": "An overseas acquisition changes a drug maker's business mix and use of cash, and adds exposure to the dollar rate.",
+      "source": {
+        "name": "DSIJ",
+        "url": "https://insights.dsij.in/dsijarticledetail/sensex-falls-321-points-nifty-50-slips-below-25650-midcap-and-smallcap-stocks-under-pressure-61094"
+      }
+    },
+    {
+      "topic": "Corporate",
+      "relevance": "On the radar",
+      "headline": "Patanjali Foods paused its share buyback of up to ₹965 crore",
+      "what": "DSIJ reported the pause on Monday; its report gave no new timetable.",
+      "why": "A buyback returns company cash to shareholders, so a pause changes the timing of that payout.",
+      "source": {
+        "name": "DSIJ",
+        "url": "https://insights.dsij.in/dsijarticledetail/sensex-falls-321-points-nifty-50-slips-below-25650-midcap-and-smallcap-stocks-under-pressure-61094"
+      }
+    },
+    {
+      "topic": "Corporate",
+      "relevance": "On the radar",
+      "headline": "RailTel received a ₹316.12 crore letter of acceptance from India Post's financial services division",
+      "what": "DSIJ reported the order on Monday.",
+      "why": "Government technology spending reaches the order books of state-run telecom and IT contractors.",
+      "source": {
+        "name": "DSIJ",
+        "url": "https://insights.dsij.in/dsijarticledetail/sensex-falls-321-points-nifty-50-slips-below-25650-midcap-and-smallcap-stocks-under-pressure-61094"
+      }
+    }
+  ],
+  "ipos": {
+    "headline": "Sagar Defence Engineering, Supreet Chemicals and Krishna Buildspace open on 22 Dec; Anjali Labtech closes the same day",
+    "items": [
+      {
+        "company": "Sagar Defence Engineering",
+        "status": "Open",
+        "facts": [
+          "Open 22 to 24 Dec; allotment 28 Dec; listing expected 30 Dec on NSE and BSE",
+          "Price band ₹93 to ₹98 a share; minimum bid 153 shares",
+          "₹3,409.29 crore (fresh issue ₹1,199.79 crore and an offer for sale of ₹2,209.50 crore)"
+        ],
+        "source": {
+          "name": "CNBC-TV18 via TradingView",
+          "url": "https://www.tradingview.com/news/cnbctv:0da0d8e15094b:0/"
+        },
+        "also": [
+          {
+            "name": "Fintechbiznews",
+            "url": "https://fintechbiznews.com/exchanges-ipos-nfos/sagar-defences-ipo-opens-on-dec-22-"
+          }
+        ]
+      },
+      {
+        "company": "Supreet Chemicals",
+        "status": "Open",
+        "facts": [
+          "Open 22 to 24 Dec; allotment 28 Dec; listing expected 30 Dec",
+          "Price band ₹134 to ₹142 a share; minimum bid 105 shares",
+          "₹400 crore, all a fresh issue"
+        ],
+        "source": {
+          "name": "CNBC-TV18 via TradingView",
+          "url": "https://www.tradingview.com/news/cnbctv:0da0d8e15094b:0/"
+        }
+      },
+      {
+        "company": "Krishna Buildspace",
+        "status": "Open",
+        "facts": [
+          "Open 22 to 24 Dec; allotment 28 Dec; listing expected 30 Dec",
+          "Price band ₹129 to ₹136 a share; minimum bid 110 shares",
+          "₹134.64 crore (fresh issue ₹122.40 crore and an offer for sale of ₹12.24 crore)"
+        ],
+        "source": {
+          "name": "CNBC-TV18 via TradingView",
+          "url": "https://www.tradingview.com/news/cnbctv:0da0d8e15094b:0/"
+        }
+      },
+      {
+        "company": "Anjali Labtech",
+        "status": "Open",
+        "facts": [
+          "Closes 22 Dec",
+          "Subscribed 2.91 times overall in a report dated 20 Dec, before Monday's bidding"
+        ],
+        "source": {
+          "name": "CNBC-TV18 via TradingView",
+          "url": "https://www.tradingview.com/news/cnbctv:0da0d8e15094b:0/"
+        }
+      },
+      {
+        "company": "NDR InvIT Trust",
+        "status": "Open",
+        "facts": [
+          "Closes 22 Dec; an infrastructure investment trust, not a company share issue",
+          "Subscribed 0.05 times in a report dated 20 Dec"
+        ],
+        "source": {
+          "name": "CNBC-TV18 via TradingView",
+          "url": "https://www.tradingview.com/news/cnbctv:0da0d8e15094b:0/"
+        }
+      },
+      {
+        "company": "Carlsberg India, Hotel Polo Towers, Ujin Pharma and Appl Containers",
+        "status": "Closed",
+        "facts": [
+          "Bidding was due to close on 21 Dec; listing expected 24 Dec",
+          "In a report dated 20 Dec, before the last day: Appl Containers 3.73 times, Carlsberg India 2.32 times, Ujin Pharma 1.41 times and Hotel Polo Towers 0.09 times. Final figures were not confirmed"
+        ],
+        "source": {
+          "name": "CNBC-TV18 via TradingView",
+          "url": "https://www.tradingview.com/news/cnbctv:0da0d8e15094b:0/"
+        }
+      },
+      {
+        "company": "Svatantra Microfin and Sillverton Industries",
+        "status": "Closed",
+        "facts": [
+          "Listing expected 23 Dec"
+        ],
+        "source": {
+          "name": "CNBC-TV18 via TradingView",
+          "url": "https://www.tradingview.com/news/cnbctv:0da0d8e15094b:0/"
+        }
+      }
+    ],
+    "note": "Facts only. Kubeerra does not give views on IPO applications."
+  },
+  "mf": {
+    "headline": "In November, equity funds took a net ₹6,929 crore, 79% less than in October, while silver ETFs took ₹9,278 crore and gold ETFs ₹9,077 crore",
+    "period": "November 2026 (AMFI data released 10 Dec)",
+    "stats": [
+      {
+        "label": "SIP contributions",
+        "value": 31965,
+        "format": "crore",
+        "change_pct": -0.61,
+        "detail": "Down 0.6% from ₹32,160 crore in October, from about 9.99 crore contributing accounts; SIP assets stood at ₹19.47 lakh crore, about 21.9% of industry assets (Cafemutual)",
+        "source": {
+          "name": "Cafemutual",
+          "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+        }
+      },
+      {
+        "label": "Debt fund net flows",
+        "value": -28667.24,
+        "format": "crore_signed",
+        "flow": true,
+        "detail": "Net outflows in November, after net inflows in October: overnight funds had net outflows of ₹30,599 crore and money market funds of ₹17,234 crore, while liquid funds took ₹23,945 crore (Cafemutual; Upstox News)",
+        "source": {
+          "name": "Cafemutual",
+          "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+        },
+        "also": [
+          {
+            "name": "Upstox News",
+            "url": "https://upstox.com/news/personal-finance/mutual-funds/amfi-november-2026-data-equity-inflows-fall-79-to-rs-6-929-crore-as-aum-rises-to-rs-88-89-lakh-crore/article-204792/"
+          }
+        ]
+      },
+      {
+        "label": "Equity fund net inflows",
+        "value": 6929.26,
+        "format": "crore",
+        "flow": true,
+        "change_pct": -79.0,
+        "detail": "Down from ₹32,994 crore in October; equity redemptions rose 50.8% to ₹49,156 crore (Cafemutual; Upstox News)",
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/personal-finance/mutual-funds/amfi-november-2026-data-equity-inflows-fall-79-to-rs-6-929-crore-as-aum-rises-to-rs-88-89-lakh-crore/article-204792/"
+        },
+        "also": [
+          {
+            "name": "Cafemutual",
+            "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+          }
+        ]
+      },
+      {
+        "label": "Industry assets",
+        "value": 88.89,
+        "format": "lakh_crore",
+        "change_pct": 6.6,
+        "detail": "Net assets at 30 Nov, up from ₹83.39 lakh crore at the end of October, while all funds together had net outflows of ₹4,179 crore (Cafemutual; Upstox News)",
+        "source": {
+          "name": "Cafemutual",
+          "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+        },
+        "also": [
+          {
+            "name": "Upstox News",
+            "url": "https://upstox.com/news/personal-finance/mutual-funds/amfi-november-2026-data-equity-inflows-fall-79-to-rs-6-929-crore-as-aum-rises-to-rs-88-89-lakh-crore/article-204792/"
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Small cap funds took a net ₹5,258 crore in November, mid cap ₹3,801 crore, flexi cap ₹3,122 crore, multi cap ₹1,719 crore and large and mid cap ₹1,264 crore (Cafemutual).",
+        "source": {
+          "name": "Cafemutual",
+          "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+        }
+      },
+      {
+        "text": "Large cap funds had net outflows of ₹3,521 crore, thematic funds of ₹2,245 crore, ELSS funds of ₹1,283 crore and sectoral funds of ₹415 crore (Cafemutual).",
+        "source": {
+          "name": "Cafemutual",
+          "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+        }
+      },
+      {
+        "text": "Industry assets rose 6.6% in the month even though all funds together had net outflows of ₹4,179 crore (Cafemutual; Upstox News).",
+        "source": {
+          "name": "Cafemutual",
+          "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+        }
+      },
+      {
+        "text": "Money market funds had net outflows of ₹17,234 crore and overnight funds of ₹30,599 crore, while liquid funds took ₹23,945 crore (Cafemutual).",
+        "source": {
+          "name": "Cafemutual",
+          "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+        }
+      },
+      {
+        "text": "Silver ETFs took a net ₹9,278 crore and gold ETFs ₹9,077 crore, against ₹3,092 crore and ₹3,474 crore in October; index funds had net outflows of ₹1,801 crore and equity ETFs of ₹825 crore (Upstox News).",
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/personal-finance/mutual-funds/amfi-november-2026-data-equity-inflows-fall-79-to-rs-6-929-crore-as-aum-rises-to-rs-88-89-lakh-crore/article-204792/"
+        }
+      },
+      {
+        "text": "Hybrid funds took a net ₹2,783 crore, with arbitrage funds at ₹5,845 crore, while balanced advantage or dynamic asset allocation funds had net outflows of ₹1,837 crore (Cafemutual).",
+        "source": {
+          "name": "Cafemutual",
+          "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+        }
+      },
+      {
+        "text": "Folios rose by 17.87 lakh to 28.96 crore, and new SIP registrations (49.62 lakh) were fewer than SIP accounts discontinued or matured (50.87 lakh) (Cafemutual).",
+        "source": {
+          "name": "Cafemutual",
+          "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+        }
+      }
+    ],
+    "nfos": [
+      {
+        "scheme": "Tata Nifty Metal Index Fund",
+        "fund_house": "Tata Mutual Fund",
+        "category": "Index fund tracking the Nifty Metal Index",
+        "dates": "10 to 24 Dec",
+        "min_investment": "₹5,000",
+        "riskometer": "Very High",
+        "source": {
+          "name": "Tata Mutual Fund scheme page",
+          "url": "https://www.tatamutualfund.com/mutual-funds/tata-nifty-metal-index-fund-direct-growth"
+        }
+      },
+      {
+        "scheme": "Tata Nifty Energy Index Fund",
+        "fund_house": "Tata Mutual Fund",
+        "category": "Index fund tracking the Nifty Energy Index",
+        "dates": "10 to 24 Dec",
+        "min_investment": null,
+        "riskometer": "Very High",
+        "source": {
+          "name": "Tata Mutual Fund scheme page",
+          "url": "https://www.tatamutualfund.com/mutual-funds/tata-nifty-metal-index-fund-direct-growth"
+        }
+      }
+    ],
+    "nfo_summary": {
+      "text": "Cafemutual's list, dated 18 Dec, shows 12 new fund offers open on 22 Dec. Two are named above, with riskometer levels read on the fund house's page on 21 Dec. The other ten, closing from 22 to 30 Dec, are not named because no fund house document giving their riskometer level was read on 21 Dec; they include index funds, ETFs, a fund of funds, a life cycle fund, a dynamic asset allocation fund, a contra fund, a money market fund and a fixed maturity plan. Offers that opened after 18 Dec may be missing. Each scheme's category, riskometer level and terms are in its scheme information document. This list is reported for information only and is not a recommendation.",
+      "source": {
+        "name": "Cafemutual",
+        "url": "https://cafemutual.com/news/nfo/38428-nfos-open-on-december-15"
+      }
+    },
+    "regulatory": [
+      {
+        "body": "SEBI",
+        "date": "Circular of 15 Dec 2026; in effect the same day",
+        "text": "Fund houses will publish staff pay in consolidated form, without names: combined pay for the CEO, CIO and COO, combined details for the ten highest-paid employees, the number paid ₹1.02 crore or more a year, and the CEO's pay as a multiple of the median employee's. On request, unitholders can get the consolidated pay of the managers of schemes they hold (SEBI).",
+        "source": {
+          "name": "SEBI circular, 15 Dec 2026",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797335074571.pdf"
+        }
+      },
+      {
+        "body": "SEBI",
+        "date": "Circular of 25 Nov 2026; from 24 Dec 2026",
+        "text": "From 24 Dec, if a KYC registration agency already holds an investor's mobile number as verified and seeded with Aadhaar, verifying it again is optional for the intermediary. For mutual funds, the fund house or its registrar must tell the agency within five working days once an investor's account has had a zero balance across all folios for six months (SEBI).",
+        "source": {
+          "name": "SEBI circular, 25 Nov 2026",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795605346389.pdf"
+        }
+      }
+    ],
+    "link": {
+      "name": "Kubeerra guide: How to read a mutual fund factsheet",
+      "url": "https://www.kubeerra.com/blogs/how-to-read-a-mutual-fund-factsheet"
+    },
+    "category_explainer": {
+      "category": "Overnight Fund",
+      "text": "Under SEBI's categorisation rules of 26 Feb 2026, an overnight fund is an open-ended debt scheme that invests in overnight securities, which mature in one day; it may also place up to 5% in government securities or treasury bills of up to 30 days for margin or collateral (Upstox News, citing SEBI). Because holdings mature the next day, changes in interest rates usually move its value less than that of funds holding longer-term debt. It is still a market-linked product, and its value can change. Each scheme's riskometer level is in its fund house's documents.",
+      "source": {
+        "name": "Upstox News",
+        "url": "https://upstox.com/news/personal-finance/mutual-funds/new-debt-mutual-fund-classification-rules-2026-what-changes-for-investors/article-190012"
+      }
+    }
+  },
+  "learn": {
+    "id": "L-035",
+    "title": "Why a sector index can move more than a broad one",
+    "paragraphs": [
+      "A broad index such as the NIFTY 50 holds companies from many sectors, so a fall in one group can be partly offset by others. A sector index holds one group only, so news about that group reaches nearly every company in it at once.",
+      "The last two sessions show the difference. Nifty PSU Bank rose 3.13% on Friday and fell 4.30% on Monday, while the NIFTY 50 rose 0.27% and fell 0.65% (DSIJ; Upstox). An index fund that tracks a sector follows that sector in both directions, so when reading a fund's documents, check which index it tracks and how concentrated that index is."
+    ],
+    "illustration": null,
+    "link": {
+      "name": "Kubeerra guide: Understanding risk",
+      "url": "https://www.kubeerra.com/blogs/understanding-risk-know-your-risk-profile"
+    },
+    "sources": [
+      {
+        "name": "DSIJ",
+        "url": "https://insights.dsij.in/dsijarticledetail/indian-markets-end-in-red-bank-nifty-cracks-over-1000-points-psu-bank-index-posts-sharpest-fall-in-nearly-9-months-61109"
+      },
+      {
+        "name": "Upstox News",
+        "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-21-ael-shares-tumble-5-dr-reddy-s-cipla-fall-4-titan-rises-2/article-205394/"
+      },
+      {
+        "name": "Upstox",
+        "url": "https://upstox.com/indices/nifty-bank-share-price/"
+      }
+    ]
+  },
+  "day_ahead_title": "Coming up: Tuesday 22 Dec to Wednesday 30 Dec",
+  "day_ahead": [
+    {
+      "time": "Tue 22 Dec",
+      "event": "SEBI board meeting; NIFTY weekly options expiry; GAIL ex-dividend; Vedanta Aluminium Metal's board considers a buyback; Sagar Defence Engineering, Supreet Chemicals and Krishna Buildspace IPOs open; Anjali Labtech IPO and NDR InvIT Trust offer close.",
+      "source": {
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/markets/trending-stocks/story/sebi-board-to-meet-on-december-22-fpi-disclosures-sme-ipo-rules-among-key-proposals-573268-2026-12-15"
+      },
+      "also": [
+        {
+          "name": "CNBC-TV18 via TradingView",
+          "url": "https://www.tradingview.com/news/cnbctv:0da0d8e15094b:0/"
+        },
+        {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/market-updates/dividends-and-bonus-issues-this-week-december-21-26-2026-travelstack-tech-swara-baby-products-gail-and-other-stocks-in-focus"
+        },
+        {
+          "name": "Ventura Securities",
+          "url": "https://www.venturasecurities.com/blog/fo-expiry-dates-in-december-2026-nse-bse-and-mcx-calendar/"
+        }
+      ]
+    },
+    {
+      "time": "Wed 23 Dec",
+      "event": "Bosch's ex-date for its split and bonus; Svatantra Microfin and Sillverton Industries expected to list; US third-quarter GDP and November PCE inflation (7:00 PM IST).",
+      "source": {
+        "name": "Angel One",
+        "url": "https://www.angelone.in/news/market-updates/dividends-and-bonus-issues-this-week-december-21-26-2026-travelstack-tech-swara-baby-products-gail-and-other-stocks-in-focus"
+      },
+      "also": [
+        {
+          "name": "CNBC-TV18 via TradingView",
+          "url": "https://www.tradingview.com/news/cnbctv:0da0d8e15094b:0/"
+        },
+        {
+          "name": "Finance Calendar",
+          "url": "https://www.financecalendar.com/?p=1312"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454619/indian-rupee-ends-subdued-trading-session-a-tad-lower-as-traders-gauge-oil-flows"
+        }
+      ]
+    },
+    {
+      "time": "Thu 24 Dec",
+      "event": "Carlsberg India, Hotel Polo Towers, Ujin Pharma and Appl Containers expected to list; Sagar Defence Engineering, Supreet Chemicals and Krishna Buildspace IPOs close; Sensex weekly options expiry; SEBI's KYC changes take effect.",
+      "source": {
+        "name": "CNBC-TV18 via TradingView",
+        "url": "https://www.tradingview.com/news/cnbctv:0da0d8e15094b:0/"
+      },
+      "also": [
+        {
+          "name": "Ventura Securities",
+          "url": "https://www.venturasecurities.com/blog/fo-expiry-dates-in-december-2026-nse-bse-and-mcx-calendar/"
+        },
+        {
+          "name": "SEBI circular, 25 Nov 2026",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795605346389.pdf"
+        }
+      ]
+    },
+    {
+      "time": "Fri 25 Dec",
+      "event": "Markets closed for Christmas.",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/stock-market-holiday-2026-nse-bse-closed-on-december-25-for-christmas-december-trading-schedule/"
+      }
+    },
+    {
+      "time": "Mon 28 Dec",
+      "event": "Allotments for Sagar Defence Engineering, Supreet Chemicals and Krishna Buildspace; Anjali Labtech's proposed listing; Bosch's bonus shares expected to start trading.",
+      "source": {
+        "name": "CNBC-TV18 via TradingView",
+        "url": "https://www.tradingview.com/news/cnbctv:0da0d8e15094b:0/"
+      },
+      "also": [
+        {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/ipo/anjali-labtech-ipo-fully-subscribed-on-day-1-check-price-band-and-lot-size/article-205283/"
+        },
+        {
+          "name": "DSIJ",
+          "url": "https://insights.dsij.in/dsijarticledetail/bosch-bonus-issue-1-share-to-become-20-record-date-december-23-61067"
+        }
+      ]
+    },
+    {
+      "time": "Tue 29 Dec",
+      "event": "NSE monthly equity derivatives expiry.",
+      "source": {
+        "name": "Ventura Securities",
+        "url": "https://www.venturasecurities.com/blog/fo-expiry-dates-in-december-2026-nse-bse-and-mcx-calendar/"
+      }
+    },
+    {
+      "time": "Wed 30 Dec",
+      "event": "Sagar Defence Engineering, Supreet Chemicals and Krishna Buildspace expected to list.",
+      "source": {
+        "name": "CNBC-TV18 via TradingView",
+        "url": "https://www.tradingview.com/news/cnbctv:0da0d8e15094b:0/"
+      },
+      "also": [
+        {
+          "name": "Fintechbiznews",
+          "url": "https://fintechbiznews.com/exchanges-ipos-nfos/sagar-defences-ipo-opens-on-dec-22-"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-21-ael-shares-tumble-5-dr-reddy-s-cipla-fall-4-titan-rises-2/article-205394/"
+    },
+    {
+      "name": "Liquide",
+      "url": "https://blog.liquide.life/share-market-today-nifty-falls-166-points-sensex-ends-lower-as-banking-metal-and-pharma-stocks-drag-markets/"
+    },
+    {
+      "name": "DSIJ",
+      "url": "https://insights.dsij.in/dsijarticledetail/indian-markets-end-in-red-bank-nifty-cracks-over-1000-points-psu-bank-index-posts-sharpest-fall-in-nearly-9-months-61109"
+    },
+    {
+      "name": "Angel One",
+      "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-21-2026-titan-company-and-bel-gain-while-adani-enterprises-drops-5"
+    },
+    {
+      "name": "Business Today",
+      "url": "https://businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-slip-will-markets-remain-rangebound-574761-2026-12-21"
+    },
+    {
+      "name": "Upstox",
+      "url": "https://upstox.com/fii-dii-data/"
+    },
+    {
+      "name": "PTI via Daily Excelsior",
+      "url": "https://www.dailyexcelsior.com/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar"
+    },
+    {
+      "name": "Business Recorder",
+      "url": "https://www.brecorder.com/news/40454619/indian-rupee-ends-subdued-trading-session-a-tad-lower-as-traders-gauge-oil-flows"
+    },
+    {
+      "name": "SquawkNews",
+      "url": "https://squawknews.com/news/1101017-india-10-yr-benchmark-govt-bond-yield-ends-at-7-2191-previous-close-7-2385"
+    },
+    {
+      "name": "PTI via Deccan Herald",
+      "url": "https://www.deccanherald.com/business/markets/stock-markets-decline-amid-elevated-crude-oil-prices-selling-in-psu-banks-4262300"
+    },
+    {
+      "name": "The Boston Report",
+      "url": "https://thebostonreport.com/2026/12/21/brent-crude-climbs-above-90-early-monday-as-ships-and-a-saudi-port-come-under-attack/"
+    },
+    {
+      "name": "Kitco News",
+      "url": "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
+    },
+    {
+      "name": "Business Today",
+      "url": "https://www.businesstoday.in/markets/trending-stocks/story/sebi-board-to-meet-on-december-22-fpi-disclosures-sme-ipo-rules-among-key-proposals-573268-2026-12-15"
+    },
+    {
+      "name": "Finance Calendar",
+      "url": "https://www.financecalendar.com/?p=1312"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-holiday-2026-nse-bse-closed-on-december-25-for-christmas-december-trading-schedule/"
+    },
+    {
+      "name": "CEO Economy",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/global-markets/world-stock-market-today-nikkei-225-kospi-and-hang-seng-rise-after-wall-street-rally-sensex-nifty-fall/"
+    },
+    {
+      "name": "Click2Houston",
+      "url": "https://www.click2houston.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rallied-to-their-best-3-day-stretch-since-april-2025/"
+    },
+    {
+      "name": "TokenPost",
+      "url": "https://www.tokenpost.com/news/investing/79375"
+    },
+    {
+      "name": "IBJA",
+      "url": "https://www.ibjarates.com/"
+    },
+    {
+      "name": "Meltvalue (republishing IBJA)",
+      "url": "https://meltvalue.com/in/ibja-rates"
+    },
+    {
+      "name": "Angel One",
+      "url": "https://www.angelone.in/news/market-updates/dividends-and-bonus-issues-this-week-december-21-26-2026-travelstack-tech-swara-baby-products-gail-and-other-stocks-in-focus"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/stocks/vedanta-aluminium-buyback-board-to-consider-share-repurchase-proposal-on-december-22-key-details-to-know/article-205245/"
+    },
+    {
+      "name": "DSIJ",
+      "url": "https://insights.dsij.in/dsijarticledetail/indias-private-sector-growth-hits-7-month-high-as-composite-pmi-rises-to-582-in-december-2026-61053"
+    },
+    {
+      "name": "DSIJ",
+      "url": "https://insights.dsij.in/dsijarticledetail/sensex-falls-321-points-nifty-50-slips-below-25650-midcap-and-smallcap-stocks-under-pressure-61094"
+    },
+    {
+      "name": "CNBC-TV18 via TradingView",
+      "url": "https://www.tradingview.com/news/cnbctv:0da0d8e15094b:0/"
+    },
+    {
+      "name": "Fintechbiznews",
+      "url": "https://fintechbiznews.com/exchanges-ipos-nfos/sagar-defences-ipo-opens-on-dec-22-"
+    },
+    {
+      "name": "Cafemutual",
+      "url": "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/personal-finance/mutual-funds/amfi-november-2026-data-equity-inflows-fall-79-to-rs-6-929-crore-as-aum-rises-to-rs-88-89-lakh-crore/article-204792/"
+    },
+    {
+      "name": "Tata Mutual Fund scheme page",
+      "url": "https://www.tatamutualfund.com/mutual-funds/tata-nifty-metal-index-fund-direct-growth"
+    },
+    {
+      "name": "Cafemutual",
+      "url": "https://cafemutual.com/news/nfo/38428-nfos-open-on-december-15"
+    },
+    {
+      "name": "SEBI circular, 15 Dec 2026",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797335074571.pdf"
+    },
+    {
+      "name": "SEBI circular, 25 Nov 2026",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795605346389.pdf"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/personal-finance/mutual-funds/new-debt-mutual-fund-classification-rules-2026-what-changes-for-investors/article-190012"
+    },
+    {
+      "name": "Upstox",
+      "url": "https://upstox.com/indices/nifty-bank-share-price/"
+    },
+    {
+      "name": "Ventura Securities",
+      "url": "https://www.venturasecurities.com/blog/fo-expiry-dates-in-december-2026-nse-bse-and-mcx-calendar/"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/ipo/anjali-labtech-ipo-fully-subscribed-on-day-1-check-price-band-and-lot-size/article-205283/"
+    },
+    {
+      "name": "DSIJ",
+      "url": "https://insights.dsij.in/dsijarticledetail/bosch-bonus-issue-1-share-to-become-20-record-date-december-23-61067"
+    }
+  ],
+  "technicals": {
+    "headline": "The NIFTY 50 closed above its 50-day and 200-day averages and below its 20-day average",
+    "as_of": "close, 21 Dec 2026",
+    "items": [
+      {
+        "index": "NIFTY 50",
+        "open": null,
+        "high": 25761.15,
+        "low": 25532.85,
+        "close": 25562.55,
+        "prev_close": 25728.55,
+        "change_pct": -0.65,
+        "sma20": 25781.65,
+        "sma50": 24618.3,
+        "sma200": 24010.53,
+        "sessions": 240,
+        "pe": null,
+        "source": {
+          "name": "Market-close report",
+          "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-21-ael-shares-tumble-5-dr-reddy-s-cipla-fall-4-titan-rises-2/article-205394/"
+        }
+      },
+      {
+        "index": "Nifty Bank",
+        "open": 63796.15,
+        "high": null,
+        "low": null,
+        "close": 62906.95,
+        "prev_close": 63909.6,
+        "change_pct": -1.57,
+        "sma20": 63813.01,
+        "sma50": 59992.17,
+        "sma200": 57067.52,
+        "sessions": 240,
+        "pe": null,
+        "source": {
+          "name": "Market-close report",
+          "url": "https://blog.liquide.life/share-market-today-nifty-falls-166-points-sensex-ends-lower-as-banking-metal-and-pharma-stocks-drag-markets/"
+        }
+      }
+    ],
+    "vix": null,
+    "trend": {
+      "index": "NIFTY 50",
+      "points": [
+        {
+          "date": "2026-11-19",
+          "close": 25514.3
+        },
+        {
+          "date": "2026-11-20",
+          "close": 25800.6
+        },
+        {
+          "date": "2026-11-23",
+          "close": 25349.65
+        },
+        {
+          "date": "2026-11-25",
+          "close": 25819.25
+        },
+        {
+          "date": "2026-11-26",
+          "close": 25884.5
+        },
+        {
+          "date": "2026-11-27",
+          "close": 25607.2
+        },
+        {
+          "date": "2026-11-30",
+          "close": 26150.55
+        },
+        {
+          "date": "2026-12-01",
+          "close": 25893.25
+        },
+        {
+          "date": "2026-12-02",
+          "close": 25670.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 25648.5
+        },
+        {
+          "date": "2026-12-04",
+          "close": 25698.9
+        },
+        {
+          "date": "2026-12-07",
+          "close": 25921.2
+        },
+        {
+          "date": "2026-12-08",
+          "close": 25935.35
+        },
+        {
+          "date": "2026-12-09",
+          "close": 25963.35
+        },
+        {
+          "date": "2026-12-10",
+          "close": 25719.45
+        },
+        {
+          "date": "2026-12-11",
+          "close": 25921.8
+        },
+        {
+          "date": "2026-12-14",
+          "close": 25931.5
+        },
+        {
+          "date": "2026-12-15",
+          "close": 25900.6
+        },
+        {
+          "date": "2026-12-16",
+          "close": 25666.7
+        },
+        {
+          "date": "2026-12-17",
+          "close": 25660.25
+        },
+        {
+          "date": "2026-12-18",
+          "close": 25728.55
+        },
+        {
+          "date": "2026-12-21",
+          "close": 25562.55
+        }
+      ],
+      "source": {
+        "name": "NSE daily index files",
+        "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-21-ael-shares-tumble-5-dr-reddy-s-cipla-fall-4-titan-rises-2/article-205394/"
+      }
+    },
+    "sources_label": "NSE daily index files; market-close reports for 21 Dec",
+    "note": "Levels from NSE's daily index files; the 21 Dec levels are from market-close reports until NSE publishes its file. Averages are simple averages of the last 20, 50 and 200 closes, calculated by Kubeerra. These describe where prices have been; they are not a forecast, a signal or a recommendation."
+  }
+}

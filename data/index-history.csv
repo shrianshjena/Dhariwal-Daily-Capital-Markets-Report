@@ -1194,3 +1194,7 @@ date,index,open,high,low,close,points_change,change_pct,pe,pb,div_yield,source_u
 2026-12-18,NIFTY BANK,63697.2,64037,63229,63909.6,329.85,0.52,,,,https://finance.yahoo.com/quote/%5ENSEBANK/
 2026-12-18,NIFTY MIDCAP 100,62280.15,62459.7,61871.6,62459.7,352.95,0.57,,,,https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS/
 2026-12-18,NIFTY SMALLCAP 100,19899.8,20004.95,19842.1,20004.2,165.05,0.83,,,,https://finance.yahoo.com/quote/%5ECNXSC/
+2026-12-21,NIFTY 50,,25761.15,25532.85,25562.55,-166,-0.65,,,,https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-21-ael-shares-tumble-5-dr-reddy-s-cipla-fall-4-titan-rises-2/article-205394/
+2026-12-21,NIFTY BANK,63796.15,,,62906.95,-1002.65,-1.57,,,,https://blog.liquide.life/share-market-today-nifty-falls-166-points-sensex-ends-lower-as-banking-metal-and-pharma-stocks-drag-markets/
+2026-12-21,NIFTY MIDCAP 100,62338.85,,,61653.45,-806.25,-1.29,,,,https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-21-ael-shares-tumble-5-dr-reddy-s-cipla-fall-4-titan-rises-2/article-205394/
+2026-12-21,NIFTY SMALLCAP 100,,,,19822.5,-181.7,-0.91,,,,https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-21-ael-shares-tumble-5-dr-reddy-s-cipla-fall-4-titan-rises-2/article-205394/

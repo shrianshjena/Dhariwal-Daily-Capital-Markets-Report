@@ -1,25 +1,25 @@
 {
-  "edition_date": "2026-12-18",
-  "edition_id": "2026-12-18",
-  "edition": "Evening edition",
-  "label": "Client edition 032",
-  "india_as_of": "Close, Fri 18 Dec 2026",
-  "subject": "Kubeerra Market Brief · Fri 18 Dec: NIFTY 50 ends three-session fall as PSU banks and pharma rise",
-  "pdf_name": "kubeerra-market-brief-2026-12-18.pdf",
+  "edition_date": "2026-12-22",
+  "edition_id": "2026-12-22",
+  "edition": "Morning edition",
+  "label": "Client edition 033",
+  "india_as_of": "Close, Mon 21 Dec 2026",
+  "subject": "Kubeerra Market Brief · Tue 22 Dec: NIFTY 50 falls 0.65% as PSU banks and pharma weigh",
+  "pdf_name": "kubeerra-market-brief-2026-12-22.pdf",
   "files": {
-    "body_html": "deliverables/send/2026-12-18/body.html",
-    "body_txt": "deliverables/send/2026-12-18/body.txt",
-    "logo_png": "deliverables/send/2026-12-18/logo.png",
-    "pdf": "deliverables/pdf/kubeerra-market-brief-2026-12-18.pdf"
+    "body_html": "deliverables/send/2026-12-22/body.html",
+    "body_txt": "deliverables/send/2026-12-22/body.txt",
+    "logo_png": "deliverables/send/2026-12-22/logo.png",
+    "pdf": "deliverables/pdf/kubeerra-market-brief-2026-12-22.pdf"
   },
   "sha256": {
-    "body_html": "282b5d98e027ba846dd6ed5de8e1b9dd193a44819de144c5e9f9e3217e2f3d1d",
-    "body_txt": "71edd11866b76e2b3e1032c4fd11e6104f9845124d6257d378a866275acccdeb",
+    "body_html": "8c0708098d2e2b4352cc009990ab440761db0fc34a5cdf81b583a78c7000bb64",
+    "body_txt": "f6c81323bb1477522d89d76d50ae441395f9da55213eb5f74ea08bf9afb72d57",
     "logo_png": "7a6a078f58691a93379e1f7025fa5fc6416c415a149fbbc0dc044f78b4b5042b",
-    "pdf": "a9a02a58d42d88c365e3899773767bb0d160bfd04ceb28e88faa09f49817eae7"
+    "pdf": "10eb764d3f35003391754e319da2a73b68bb6e6efcfa83bb01491ccceaede1a5"
   },
-  "ready": true,
-  "not_ready_reason": "",
-  "staged_at": "2026-12-20T21:08:37+05:30",
-  "send_at": "2026-12-18T07:00:00+05:30"
+  "ready": false,
+  "not_ready_reason": "2 check failure(s): Completeness (D-068), added by the run, not by the script: the FTSE 100, DAX, CAC 40, Hang Seng, Shanghai Composite and India VIX closes that the 18 Dec issue carried are missing; no IBJA rate for 21 Dec; Fact-check (D-070), added by the run, not by the script: the run's 100 web calls were used up, so figures were checked against the page extracts recorded today, not against the source pages",
+  "staged_at": "2026-12-21T20:11:56+05:30",
+  "send_at": "2026-12-22T07:00:00+05:30"
 }

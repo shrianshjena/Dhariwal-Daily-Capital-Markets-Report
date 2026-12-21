@@ -158,7 +158,7 @@ a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!important
 <td valign="top" style="padding-top:{{ 10 if loop.first else 4 }}px;{{ SANS }}font-size:16px;line-height:25px;{{ PC }}{{ LH }}">{{ b|t }}</td></tr>
 {% endfor %}
 </table>
-{% if glance %}{% set fxs = glance|selectattr("change_prefix", "defined")|list %}{% set FXC = fxs[0].get("close_on") if fxs else "" %}{{ para("Index closes for " ~ issue.snapshot.as_of|replace("Close, ", "")|replace("close, ", "") ~ (("; gold is the IBJA " ~ metals.session ~ " rate for " ~ metals.date ~ (("; USD/INR is the rupee's close on " ~ FXC ~ " (" ~ issue.meta.weekday ~ "'s close was not yet published)") if FXC else " and USD/INR the rupee's close")) if metals else "") ~ ". Sources are named in each section.", 12, 13, C.text.secondary) }}{% endif %}
+{% if glance %}{% set fxs = glance|selectattr("change_prefix", "defined")|list %}{% set FXC = fxs[0].get("close_on") if fxs else "" %}{{ para("Index closes for " ~ issue.snapshot.as_of|replace("Close, ", "")|replace("close, ", "") ~ (("; gold is the IBJA " ~ metals.session ~ " rate for " ~ metals.date ~ (("; USD/INR is the rupee's close on " ~ FXC ~ ((" (" ~ issue.meta.weekday ~ "'s close was not yet published)") if "evening" in (issue.meta.edition or issue.meta.edition_name or "")|lower else "")) if FXC else " and USD/INR the rupee's close")) if metals else "") ~ ". Sources are named in each section.", 12, 13, C.text.secondary) }}{% endif %}
 </td></tr>
 
 {#- In this issue -#}
