@@ -240,7 +240,10 @@ def metals_view(issue):
     return {"gold": ib["gold_999_10g"], "gold_prev": ib.get("gold_prev"), "gold_pct": pct(ib["gold_999_10g"], ib.get("gold_prev")),
             "silver": ib["silver_999_kg"], "silver_prev": ib.get("silver_prev"),
             "silver_pct": pct(ib["silver_999_kg"], ib.get("silver_prev")),
-            "date": ib["date"], "session": ib["session"], "prev_date": ib.get("prev_date"), "source": ib["source"]}
+            "date": ib["date"], "session": ib["session"], "prev_date": ib.get("prev_date"), "source": ib["source"],
+            # silver may carry an older rate than gold when its latest rate was not found (22 Dec 2026)
+            "s_date": ib.get("silver_date") or ib["date"], "s_session": ib.get("silver_session") or ib["session"],
+            "s_prev_date": ib.get("silver_prev_date") or ib.get("prev_date")}
 
 
 def week_rows(issue, tokens):

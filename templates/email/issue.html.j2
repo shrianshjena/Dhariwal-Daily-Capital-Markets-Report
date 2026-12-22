@@ -377,7 +377,7 @@ a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!important
 {{ sec("metals", mt.headline) }}
 <tr><td class="gut"{% if OL %} align="left"{% endif %} style="{{ TL }}padding:14px {{ G }}px 0{{ GP }};">
 {% set mtiles = [{"label": "Gold 999 · ₹ per 10 g", "value": "₹" ~ (metals.gold|group), "change_pct": metals.gold_pct, "detail": "IBJA " ~ metals.session ~ " rate, " ~ metals.date ~ ((" · " ~ "₹" ~ (metals.gold_prev|group) ~ " on " ~ metals.prev_date) if metals.gold_prev else "")},
-                 {"label": "Silver 999 · ₹ per kg", "value": "₹" ~ (metals.silver|group), "change_pct": metals.silver_pct, "detail": "IBJA " ~ metals.session ~ " rate, " ~ metals.date ~ ((" · " ~ "₹" ~ (metals.silver_prev|group) ~ " on " ~ metals.prev_date) if metals.silver_prev else "")}] %}
+                 {"label": "Silver 999 · ₹ per kg", "value": "₹" ~ (metals.silver|group), "change_pct": metals.silver_pct, "detail": "IBJA " ~ metals.s_session ~ " rate, " ~ metals.s_date ~ ((" · " ~ "₹" ~ (metals.silver_prev|group) ~ " on " ~ metals.s_prev_date) if metals.silver_prev else "")}] %}
 {% for f in mt.get("international", []) %}{% set _ = mtiles.append({"label": f.label, "value": f|figure, "change_pct": f.get("change_pct"), "detail": (f.get("as_of") or "") ~ " · " ~ names(f|srcs)}) %}{% endfor %}
 {{ tiles(mtiles, 2) }}
 {% for c in mt.commentary %}{{ item(c.get('title'), c.text, c|srcs) }}{% endfor %}

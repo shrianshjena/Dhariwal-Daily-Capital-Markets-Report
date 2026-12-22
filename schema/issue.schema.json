@@ -1399,6 +1399,22 @@
             },
             "also": {
               "$ref": "#/$defs/also"
+            },
+            "silver_date": {
+              "type": "string",
+              "description": "Date of the silver rate when older than the gold rate"
+            },
+            "silver_session": {
+              "enum": [
+                "AM",
+                "PM"
+              ]
+            },
+            "silver_prev_date": {
+              "type": [
+                "string",
+                "null"
+              ]
             }
           }
         },

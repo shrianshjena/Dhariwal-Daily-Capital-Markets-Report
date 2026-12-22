@@ -7,6 +7,10 @@
   move on to the next source rather than retrying the same address. Some sites refuse
   automated access whatever the permissions (BSE on 3 Dec). Never follow a redirect to a
   different, unfamiliar domain (on 3 Dec nseindia.com redirected to an unverified nseindia.in).
+  - The fetch tool (from 21 Dec 2026) opens only addresses that appeared in a search result or in a
+    page this agent has already fetched; an address written in the agent's prompt is refused
+    (PROVENANCE_REQUIRED). Search first for the page, then open it from the results: two calls per
+    page, so budget for it.
   - NSE daily index file: nsearchives.nseindia.com/content/indices/ind_close_all_DDMMYYYY.csv,
     published in the evening after the session; or NSE Indices' daily reports page
     (niftyindices.com/reports/daily-reports, found by searching "NSE Indices daily reports"),

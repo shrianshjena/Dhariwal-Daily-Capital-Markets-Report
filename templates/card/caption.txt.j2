@@ -59,9 +59,9 @@ Losers: {% for x in mv.losers %}{{ x.name }} {{ x.change_pct|pct }}{{ ", " if no
 {% endfor %}
 {% if metals %}
 
-*Gold and silver* ({{ metals.date }})
-• Gold 999, IBJA {{ metals.session }} rate: ₹{{ metals.gold|group }} per 10 g{% if metals.gold_pct is not none %} ({{ metals.gold_pct|arrow }} {{ metals.gold_pct|pct }}){% endif +%}
-• Silver 999, IBJA {{ metals.session }} rate: ₹{{ metals.silver|group }} per kg{% if metals.silver_pct is not none %} ({{ metals.silver_pct|arrow }} {{ metals.silver_pct|pct }}){% endif +%}
+*Gold and silver*{% if metals.s_date == metals.date %} ({{ metals.date }}){% endif +%}
+• Gold 999, IBJA {{ metals.session }} rate{% if metals.s_date != metals.date %} of {{ metals.date }}{% endif %}: ₹{{ metals.gold|group }} per 10 g{% if metals.gold_pct is not none %} ({{ metals.gold_pct|arrow }} {{ metals.gold_pct|pct }}){% endif +%}
+• Silver 999, IBJA {{ metals.s_session }} rate{% if metals.s_date != metals.date %} of {{ metals.s_date }}{% endif %}: ₹{{ metals.silver|group }} per kg{% if metals.silver_pct is not none %} ({{ metals.silver_pct|arrow }} {{ metals.silver_pct|pct }}){% endif +%}
 {% for f in issue.metals.get("international", []) %}
 • {{ f.label }}: {{ f|figure }}{% if f|chip %} ({{ f|chip }}){% endif +%}
 {% endfor %}

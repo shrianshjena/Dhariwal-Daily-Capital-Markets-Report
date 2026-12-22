@@ -65,4 +65,6 @@ date,session,gold_999_10g,silver_999_kg,source_url,note
 2026-12-17,AM,125494,148890,https://www.ibjarates.com/,"read 17 Dec 2026 from ibjarates.com (the current table, AM column; PM not yet published)"
 2026-12-18,AM,125615,148065,https://www.ibjarates.com/,"read 18 Dec 2026 from ibjarates.com (the current table, AM column; PM not yet published)"
 2026-12-17,PM,125548,149272,https://meltvalue.com/in/ibja-rates,"read 21 Dec 2026 from Meltvalue, which republishes IBJA (silver from its ibja-silver-rate page)"
-2026-12-18,PM,124974,,https://meltvalue.com/in/ibja-rates,"read 21 Dec 2026 from Meltvalue, which republishes IBJA; the silver PM rate was not found"
+2026-12-18,PM,124974,147330,https://meltvalue.com/in/ibja-rates,"read 21 Dec 2026 from Meltvalue, which republishes IBJA; silver PM rate read 22 Dec 2026 from Meltvalue's ibja-silver-rate page"
+2026-12-21,AM,125085,,https://meltvalue.com/in/ibja-rates.md,"read 22 Dec 2026 from Meltvalue, which republishes IBJA (gold only; silver not shown)"
+2026-12-21,PM,124890,,https://meltvalue.com/in/ibja-rates.md,"read 22 Dec 2026 from Meltvalue, which republishes IBJA (gold only; silver not shown); ibjarates.com could not be opened"

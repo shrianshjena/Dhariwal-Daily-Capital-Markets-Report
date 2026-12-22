@@ -1,25 +1,25 @@
 {
-  "edition_date": "2026-12-22",
-  "edition_id": "2026-12-22",
+  "edition_date": "2026-12-23",
+  "edition_id": "2026-12-23",
   "edition": "Morning edition",
-  "label": "Client edition 033",
-  "india_as_of": "Close, Mon 21 Dec 2026",
-  "subject": "Kubeerra Market Brief · Tue 22 Dec: NIFTY 50 falls 0.65% as PSU banks and pharma weigh",
-  "pdf_name": "kubeerra-market-brief-2026-12-22.pdf",
+  "label": "Client edition 034",
+  "india_as_of": "Close, Tue 22 Dec 2026",
+  "subject": "Kubeerra Market Brief · Wed 23 Dec: NIFTY 50 slips 0.38% as crude rises and small caps fall",
+  "pdf_name": "kubeerra-market-brief-2026-12-23.pdf",
   "files": {
-    "body_html": "deliverables/send/2026-12-22/body.html",
-    "body_txt": "deliverables/send/2026-12-22/body.txt",
-    "logo_png": "deliverables/send/2026-12-22/logo.png",
-    "pdf": "deliverables/pdf/kubeerra-market-brief-2026-12-22.pdf"
+    "body_html": "deliverables/send/2026-12-23/body.html",
+    "body_txt": "deliverables/send/2026-12-23/body.txt",
+    "logo_png": "deliverables/send/2026-12-23/logo.png",
+    "pdf": "deliverables/pdf/kubeerra-market-brief-2026-12-23.pdf"
   },
   "sha256": {
-    "body_html": "8c0708098d2e2b4352cc009990ab440761db0fc34a5cdf81b583a78c7000bb64",
-    "body_txt": "f6c81323bb1477522d89d76d50ae441395f9da55213eb5f74ea08bf9afb72d57",
+    "body_html": "5f4f753c17acff8192468bca43f8bde4d2491168627b192d1c8afaebc856ee94",
+    "body_txt": "f290bfdf79e2e97213ecd4c29c780c39336c8f6dd9407f61b3ce98e7ab240c8d",
     "logo_png": "7a6a078f58691a93379e1f7025fa5fc6416c415a149fbbc0dc044f78b4b5042b",
-    "pdf": "10eb764d3f35003391754e319da2a73b68bb6e6efcfa83bb01491ccceaede1a5"
+    "pdf": "cbab5df6df1177c0cbd34a0c25b76df5c97d95a7beafee4ea76ebe6d58271650"
   },
   "ready": false,
-  "not_ready_reason": "2 check failure(s): Completeness (D-068), added by the run, not by the script: the FTSE 100, DAX, CAC 40, Hang Seng, Shanghai Composite and India VIX closes that the 18 Dec issue carried are missing; no IBJA rate for 21 Dec; Fact-check (D-070), added by the run, not by the script: the run's 100 web calls were used up, so figures were checked against the page extracts recorded today, not against the source pages",
-  "staged_at": "2026-12-21T20:11:56+05:30",
-  "send_at": "2026-12-22T07:00:00+05:30"
+  "not_ready_reason": "1 check failure(s): Completeness (D-068), added by the run, not by the script: the Dow Jones, S&P 500 and Nasdaq Composite closing levels for Mon 21 Dec and a European close (the 22 Dec issue carried the STOXX Europe 600), which the previous issue carried, could not be sourced; the issue shows only the US percent changes. The run's web calls ran out before a page with them was found",
+  "staged_at": "2026-12-22T20:16:28+05:30",
+  "send_at": "2026-12-23T07:00:00+05:30"
 }

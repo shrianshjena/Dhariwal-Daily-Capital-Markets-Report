@@ -130,7 +130,7 @@
 {% if MT and metals and S.get("metals") %}{{ cardopen(S.metals.num, S.metals.title, MT.headline) }}
 {{ tab() }}
 {{ row(("Gold 999, IBJA " ~ metals.session ~ ", " ~ metals.date ~ ", per 10 g")|t, "₹" ~ (metals.gold|group), chg(metals.gold_pct) if metals.gold_pct is not none else "") }}
-{{ row(("Silver 999, IBJA " ~ metals.session ~ ", " ~ metals.date ~ ", per kg")|t, "₹" ~ (metals.silver|group), chg(metals.silver_pct) if metals.silver_pct is not none else "") }}
+{{ row(("Silver 999, IBJA " ~ metals.s_session ~ ", " ~ metals.s_date ~ ", per kg")|t, "₹" ~ (metals.silver|group), chg(metals.silver_pct) if metals.silver_pct is not none else "") }}
 {% for f in MT.get("international", []) %}{{ row(f.label|t, f|figure, fchip(f)) }}
 {% endfor %}</table>
 {{ src((MT.ibja|srcs) + (MT.get("international") or [])|map("srcs")|sum(start=[])) }}

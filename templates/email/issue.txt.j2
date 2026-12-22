@@ -211,7 +211,7 @@ Sources: {{ names(global_sources + (issue.global.get("extras", [])|unique_source
 {{ head("metals") }}
 {{ mt.headline }}
 Gold 999 (₹ per 10 g): ₹{{ metals.gold|group }}{% if metals.gold_pct is not none %} ({{ metals.gold_pct|pct }} from ₹{{ metals.gold_prev|group }} on {{ metals.prev_date }}){% endif %}. IBJA {{ metals.session }} rate, {{ metals.date }}.
-Silver 999 (₹ per kg): ₹{{ metals.silver|group }}{% if metals.silver_pct is not none %} ({{ metals.silver_pct|pct }} from ₹{{ metals.silver_prev|group }} on {{ metals.prev_date }}){% endif %}. IBJA {{ metals.session }} rate, {{ metals.date }}.
+Silver 999 (₹ per kg): ₹{{ metals.silver|group }}{% if metals.silver_pct is not none %} ({{ metals.silver_pct|pct }} from ₹{{ metals.silver_prev|group }} on {{ metals.s_prev_date }}){% endif %}. IBJA {{ metals.s_session }} rate, {{ metals.s_date }}.
 {% for f in mt.get("international", []) %}
 {{ f.label }}: {{ f|figure }}{% if f|chip %} ({{ f|chip }}){% endif %}. {{ f.detail }}. Source: {{ names(f|srcs) }}
 {% endfor %}
