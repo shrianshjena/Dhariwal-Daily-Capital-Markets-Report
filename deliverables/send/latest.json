@@ -1,25 +1,25 @@
 {
-  "edition_date": "2026-12-23",
-  "edition_id": "2026-12-23",
+  "edition_date": "2026-12-24",
+  "edition_id": "2026-12-24",
   "edition": "Morning edition",
-  "label": "Client edition 034",
-  "india_as_of": "Close, Tue 22 Dec 2026",
-  "subject": "Kubeerra Market Brief · Wed 23 Dec: NIFTY 50 slips 0.38% as crude rises and small caps fall",
-  "pdf_name": "kubeerra-market-brief-2026-12-23.pdf",
+  "label": "Client edition 035",
+  "india_as_of": "Close, Wed 23 Dec 2026",
+  "subject": "Kubeerra Market Brief · Thu 24 Dec: NIFTY 50 ends a two-day fall, up 0.24%, as crude eases",
+  "pdf_name": "kubeerra-market-brief-2026-12-24.pdf",
   "files": {
-    "body_html": "deliverables/send/2026-12-23/body.html",
-    "body_txt": "deliverables/send/2026-12-23/body.txt",
-    "logo_png": "deliverables/send/2026-12-23/logo.png",
-    "pdf": "deliverables/pdf/kubeerra-market-brief-2026-12-23.pdf"
+    "body_html": "deliverables/send/2026-12-24/body.html",
+    "body_txt": "deliverables/send/2026-12-24/body.txt",
+    "logo_png": "deliverables/send/2026-12-24/logo.png",
+    "pdf": "deliverables/pdf/kubeerra-market-brief-2026-12-24.pdf"
   },
   "sha256": {
-    "body_html": "5f4f753c17acff8192468bca43f8bde4d2491168627b192d1c8afaebc856ee94",
-    "body_txt": "f290bfdf79e2e97213ecd4c29c780c39336c8f6dd9407f61b3ce98e7ab240c8d",
+    "body_html": "3a7a713d11de46b26e8f9c247de66e826e23f18d34612ccece67b2849d7befce",
+    "body_txt": "ebec0d6e12e4be737e24efa284045d0c68a12ac211b6903bd54c3eaecc01eebb",
     "logo_png": "7a6a078f58691a93379e1f7025fa5fc6416c415a149fbbc0dc044f78b4b5042b",
-    "pdf": "cbab5df6df1177c0cbd34a0c25b76df5c97d95a7beafee4ea76ebe6d58271650"
+    "pdf": "9cde222d6f07088fcc765f469dee63d51dd05ad14ec9f7d588a6977c92a69442"
   },
-  "ready": false,
-  "not_ready_reason": "1 check failure(s): Completeness (D-068), added by the run, not by the script: the Dow Jones, S&P 500 and Nasdaq Composite closing levels for Mon 21 Dec and a European close (the 22 Dec issue carried the STOXX Europe 600), which the previous issue carried, could not be sourced; the issue shows only the US percent changes. The run's web calls ran out before a page with them was found",
-  "staged_at": "2026-12-22T20:16:28+05:30",
-  "send_at": "2026-12-23T07:00:00+05:30"
+  "ready": true,
+  "not_ready_reason": "",
+  "staged_at": "2026-12-23T20:16:07+05:30",
+  "send_at": "2026-12-24T07:00:00+05:30"
 }

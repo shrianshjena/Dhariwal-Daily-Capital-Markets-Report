@@ -1,0 +1,25 @@
+{
+  "edition_date": "2026-12-24",
+  "edition_id": "2026-12-24",
+  "edition": "Morning edition",
+  "label": "Client edition 035",
+  "india_as_of": "Close, Wed 23 Dec 2026",
+  "subject": "Kubeerra Market Brief · Thu 24 Dec: NIFTY 50 ends a two-day fall, up 0.24%, as crude eases",
+  "pdf_name": "kubeerra-market-brief-2026-12-24.pdf",
+  "files": {
+    "body_html": "deliverables/send/2026-12-24/body.html",
+    "body_txt": "deliverables/send/2026-12-24/body.txt",
+    "logo_png": "deliverables/send/2026-12-24/logo.png",
+    "pdf": "deliverables/pdf/kubeerra-market-brief-2026-12-24.pdf"
+  },
+  "sha256": {
+    "body_html": "3a7a713d11de46b26e8f9c247de66e826e23f18d34612ccece67b2849d7befce",
+    "body_txt": "ebec0d6e12e4be737e24efa284045d0c68a12ac211b6903bd54c3eaecc01eebb",
+    "logo_png": "7a6a078f58691a93379e1f7025fa5fc6416c415a149fbbc0dc044f78b4b5042b",
+    "pdf": "9cde222d6f07088fcc765f469dee63d51dd05ad14ec9f7d588a6977c92a69442"
+  },
+  "ready": true,
+  "not_ready_reason": "",
+  "staged_at": "2026-12-23T20:16:07+05:30",
+  "send_at": "2026-12-24T07:00:00+05:30"
+}
