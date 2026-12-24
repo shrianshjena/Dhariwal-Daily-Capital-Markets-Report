@@ -1,0 +1,25 @@
+{
+  "edition_date": "2026-12-28",
+  "edition_id": "2026-12-28",
+  "edition": "Morning edition",
+  "label": "Client edition 036",
+  "india_as_of": "Close, Thu 24 Dec 2026",
+  "subject": "Kubeerra Market Brief · Mon 28 Dec: NIFTY 50 falls 0.96% before the Christmas break as IT and FMCG weigh",
+  "pdf_name": "kubeerra-market-brief-2026-12-28.pdf",
+  "files": {
+    "body_html": "deliverables/send/2026-12-28/body.html",
+    "body_txt": "deliverables/send/2026-12-28/body.txt",
+    "logo_png": "deliverables/send/2026-12-28/logo.png",
+    "pdf": "deliverables/pdf/kubeerra-market-brief-2026-12-28.pdf"
+  },
+  "sha256": {
+    "body_html": "df2e68ae20f8d99693ca2b9db82947aaaf47850b212e003ca19108f394c3272f",
+    "body_txt": "5958d38c37147b2214bc6651a4c77e86f9482e65b48683b92c670311e83efc2f",
+    "logo_png": "7a6a078f58691a93379e1f7025fa5fc6416c415a149fbbc0dc044f78b4b5042b",
+    "pdf": "7bac3cdb8613f278b90ddca2c8713c53bd43d6d86cf38c3fd8b1b2b0b38d9c2d"
+  },
+  "ready": true,
+  "not_ready_reason": "",
+  "staged_at": "2026-12-24T20:12:20+05:30",
+  "send_at": "2026-12-28T07:00:00+05:30"
+}
