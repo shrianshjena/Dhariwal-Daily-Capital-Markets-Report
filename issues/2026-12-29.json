@@ -1,0 +1,1581 @@
+{
+  "meta": {
+    "date": "2026-12-29",
+    "weekday": "Tuesday",
+    "edition": "Morning edition",
+    "issue_number": 37,
+    "label": "Client edition 037",
+    "audience": "client",
+    "india_as_of": "Close, Mon 28 Dec 2026",
+    "global_as_of": "Closes, Asia Mon 28 Dec (as reported by AP), US Thu 24 Dec; London closed on Mon 28 Dec",
+    "preheader": "The NIFTY 50 rose 0.44% to 25,390.65 on Monday as IT, realty and bank shares rose, while more shares fell than rose; the rupee ended at a provisional 93.51.",
+    "subject": "Kubeerra Market Brief · Tue 29 Dec: NIFTY 50 rises 0.44% as IT and banks gain; rupee ends 50 paise weaker"
+  },
+  "brief": [
+    "The NIFTY 50 rose 0.44% to 25,390.65 and the Sensex 0.41% to 82,519.08 on Monday, recovering from early losses. The Nifty Bank rose 0.66% and the NIFTY Midcap 100 0.35%, while the Smallcap 100 fell 0.38% (Angel One; Business Today; Marketcalls; DSIJ).",
+    "Nifty IT rose 0.92% and Nifty Realty 0.91%, while Nifty Media fell 1.37%. Breadth was weak: on NSE, 2,256 shares fell and 1,404 rose (Angel One).",
+    "The rupee ended 50 paise weaker at a provisional 93.51 a dollar, which Business Today described as its sharpest one-day percentage fall since 8 July (PTI; Business Today).",
+    "India's industrial output grew 2.8% in November, a 13-month low, after 14.2% in October (Business Standard, citing government data).",
+    "Asian shares fell on Monday, the Kospi 2.1% and the Hang Seng 1.4%, after the US Congress approved tighter limits on China's access to advanced chips (AP)."
+  ],
+  "snapshot": {
+    "headline": "The NIFTY 50 rose 0.44% to 25,390.65 as IT, realty and bank shares gained, while the Smallcap 100 fell 0.38%",
+    "as_of": "Close, Mon 28 Dec 2026",
+    "indices": [
+      {
+        "name": "NIFTY 50",
+        "close": 25390.65,
+        "change": 110.25,
+        "change_pct": 0.44,
+        "source": {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-28-2026-max-healthcare-institute-and-dr-reddy-s-gain-while-tata-consumer-drops-over-1"
+        }
+      },
+      {
+        "name": "BSE Sensex",
+        "close": 82519.08,
+        "change": 339.88,
+        "change_pct": 0.41,
+        "source": {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-higher-key-triggers-to-watch-in-final-week-of-2026-575970-2026-12-28"
+        }
+      },
+      {
+        "name": "Nifty Bank",
+        "close": 63391.75,
+        "change": 414.65,
+        "change_pct": 0.66,
+        "source": {
+          "name": "Marketcalls",
+          "url": "https://www.marketcalls.in/futures-and-options/post-market-report-28-december-2026.html"
+        }
+      },
+      {
+        "name": "NIFTY Midcap 100",
+        "close": 61081.35,
+        "change": 212.65,
+        "change_pct": 0.35,
+        "source": {
+          "name": "DSIJ",
+          "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-gains-110-points-sensex-rises-340-points-it-realty-and-banking-stocks-lead-rally-61245"
+        }
+      },
+      {
+        "name": "NIFTY Smallcap 100",
+        "close": 19667.7,
+        "change": -75.1,
+        "change_pct": -0.38,
+        "source": {
+          "name": "DSIJ",
+          "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-gains-110-points-sensex-rises-340-points-it-realty-and-banking-stocks-lead-rally-61245"
+        }
+      }
+    ],
+    "breadth": {
+      "advances": 1404,
+      "declines": 2256,
+      "unchanged": 122,
+      "source": {
+        "name": "Angel One",
+        "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-28-2026-max-healthcare-institute-and-dr-reddy-s-gain-while-tata-consumer-drops-over-1"
+      }
+    }
+  },
+  "movers": {
+    "universe": "NIFTY 50",
+    "as_of": "Close, Mon 28 Dec 2026",
+    "gainers": [
+      {
+        "name": "Max Healthcare Institute",
+        "change_pct": 2.3,
+        "close": 1120.4
+      },
+      {
+        "name": "Dr Reddy's Laboratories",
+        "change_pct": 2.18,
+        "close": 1358.5,
+        "note": "The company announced a change of chief executive (DSIJ)"
+      },
+      {
+        "name": "Adani Ports and SEZ",
+        "change_pct": 2.14,
+        "close": 1835.8
+      }
+    ],
+    "losers": [
+      {
+        "name": "Tata Consumer Products",
+        "change_pct": -1.33,
+        "close": 1124.8
+      },
+      {
+        "name": "Shriram Finance",
+        "change_pct": -1.18,
+        "close": 862.0
+      },
+      {
+        "name": "Adani Enterprises",
+        "change_pct": -1.02,
+        "close": 2263.5
+      }
+    ],
+    "source": {
+      "name": "Angel One",
+      "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-28-2026-max-healthcare-institute-and-dr-reddy-s-gain-while-tata-consumer-drops-over-1"
+    },
+    "also": [
+      {
+        "name": "DSIJ",
+        "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-gains-110-points-sensex-rises-340-points-it-realty-and-banking-stocks-lead-rally-61245"
+      },
+      {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-28-december-2026-bse-sensex-and-nifty-50-finish-higher-after-recovering-from-early-losses/"
+      }
+    ]
+  },
+  "flows": {
+    "headline": "The rupee ended 50 paise weaker at a provisional 93.51 on Monday; foreign institutions were provisional net sellers of ₹1,855.15 crore on Thu 24 Dec",
+    "as_of": "FII/DII: Thu 24 Dec; rupee: close Mon 28 Dec; bond yield: close Thu 24 Dec; Brent: Mon 28 Dec reading",
+    "tiles": [
+      {
+        "label": "FII net",
+        "value": -1855.15,
+        "format": "crore_signed",
+        "provisional": true,
+        "as_of": "Thu 24 Dec",
+        "detail": "Net sellers in the cash market on Thu 24 Dec (provisional exchange data), after small net buying of ₹14.33 crore on Wed 23 Dec. Monday's figures were not available when this brief was prepared",
+        "source": {
+          "name": "Upstox",
+          "url": "https://upstox.com/fii-dii-data/"
+        },
+        "also": [
+          {
+            "name": "Trendlyne",
+            "url": "https://trendlyne.com/macro-data/fii-dii/latest/cash-pastmonth/"
+          },
+          {
+            "name": "PTI via The Pioneer",
+            "url": "https://dailypioneer.com/business/rupee-plunges-50-paise-to-9351-against-us-dollar-as-crude-prices-middle-east-tensions-weigh"
+          }
+        ]
+      },
+      {
+        "label": "DII net",
+        "value": 2211.2,
+        "format": "crore_signed",
+        "provisional": true,
+        "as_of": "Thu 24 Dec",
+        "detail": "Net buyers on Thu 24 Dec (provisional), after net buying of ₹160.50 crore on Wed 23 Dec. Monday's figures were not available",
+        "source": {
+          "name": "Upstox",
+          "url": "https://upstox.com/fii-dii-data/"
+        },
+        "also": [
+          {
+            "name": "Trendlyne",
+            "url": "https://trendlyne.com/macro-data/fii-dii/latest/cash-pastmonth/"
+          }
+        ]
+      },
+      {
+        "label": "USD/INR",
+        "value": 93.51,
+        "format": "fx",
+        "prev": 93.01,
+        "detail": "Monday's provisional close, 50 paise weaker than Thursday's 93.01 (PTI; Business Today gives 93.49). PTI linked the fall to a firmer dollar, higher crude, tensions in the Middle East, high US yields and importers' dollar buying",
+        "source": {
+          "name": "PTI via The Pioneer",
+          "url": "https://dailypioneer.com/business/rupee-plunges-50-paise-to-9351-against-us-dollar-as-crude-prices-middle-east-tensions-weigh"
+        },
+        "also": [
+          {
+            "name": "Business Today",
+            "url": "https://businesstoday.in/markets/story/rupee-logs-sharpest-single-session-percentage-drop-in-over-five-months-heres-why-575981-2026-12-28"
+          }
+        ]
+      },
+      {
+        "label": "10-year G-Sec yield",
+        "value": 7.27,
+        "format": "pct_level",
+        "as_of": "Close, 24 Dec",
+        "detail": "7.2706% at Thursday's close, against 7.2417% on Wednesday 23 Dec, as given in a Monday-morning update (SquawkNews). Monday's close was not available when this brief was prepared",
+        "source": {
+          "name": "SquawkNews",
+          "url": "https://squawknews.com/news/1160827-india-10-yr-benchmark-govt-bond-yield-at-7-2710-previous-close-7-2706"
+        }
+      },
+      {
+        "label": "Brent crude",
+        "value": 90.98,
+        "format": "usd_bbl",
+        "change_pct": 0.2,
+        "as_of": "28 Dec, latest reading",
+        "detail": "Up 0.20% in futures trade during Indian hours on Monday (PTI); the later-dated March 2027 contract traded near $88.60 (Kotak Neo). Brent had settled at $90.80 on Thu 24 Dec, the last settlement before the Christmas break (The Nation)",
+        "source": {
+          "name": "PTI via The Pioneer",
+          "url": "https://dailypioneer.com/business/rupee-plunges-50-paise-to-9351-against-us-dollar-as-crude-prices-middle-east-tensions-weigh"
+        },
+        "also": [
+          {
+            "name": "The Nation (Thailand)",
+            "url": "https://www.nationthailand.com/news/world/40075037"
+          },
+          {
+            "name": "Kotak Neo",
+            "url": "https://www.kotakneo.com/news/market-news/closing-bell-28-december-2026-bse-sensex-and-nifty-50-finish-higher-after-recovering-from-early-losses/"
+          }
+        ]
+      }
+    ]
+  },
+  "sectors": {
+    "headline": "Nifty IT rose 0.92% and Realty 0.91%, while Nifty Media fell 1.37% and Metal 0.22%",
+    "as_of": "Close, Mon 28 Dec 2026",
+    "items": [
+      {
+        "name": "Nifty IT",
+        "change_pct": 0.92
+      },
+      {
+        "name": "Nifty Realty",
+        "change_pct": 0.91
+      },
+      {
+        "name": "Nifty Bank",
+        "change_pct": 0.66
+      },
+      {
+        "name": "Nifty Cement",
+        "change_pct": 0.65
+      },
+      {
+        "name": "Nifty Private Bank",
+        "change_pct": 0.6
+      },
+      {
+        "name": "Nifty Infrastructure",
+        "change_pct": 0.46
+      },
+      {
+        "name": "Nifty Energy",
+        "change_pct": 0.42
+      },
+      {
+        "name": "Nifty Financial Services",
+        "change_pct": 0.4
+      },
+      {
+        "name": "Nifty India Consumption",
+        "change_pct": 0.38
+      },
+      {
+        "name": "Nifty PSU Bank",
+        "change_pct": 0.37
+      },
+      {
+        "name": "Nifty FMCG",
+        "change_pct": 0.29
+      },
+      {
+        "name": "Nifty Auto",
+        "change_pct": 0.22
+      },
+      {
+        "name": "Nifty Commodities",
+        "change_pct": 0.22
+      },
+      {
+        "name": "Nifty Oil and Gas",
+        "change_pct": 0.18
+      },
+      {
+        "name": "Nifty Pharma",
+        "change_pct": 0.17
+      },
+      {
+        "name": "Nifty India Defence",
+        "change_pct": -0.12
+      },
+      {
+        "name": "Nifty Metal",
+        "change_pct": -0.22
+      },
+      {
+        "name": "Nifty MidSmall Healthcare",
+        "change_pct": -0.26
+      },
+      {
+        "name": "Nifty Media",
+        "change_pct": -1.37
+      }
+    ],
+    "source": {
+      "name": "Angel One; Marketcalls",
+      "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-28-2026-max-healthcare-institute-and-dr-reddy-s-gain-while-tata-consumer-drops-over-1"
+    }
+  },
+  "outlook": {
+    "headline": "Market reports linked Monday's rise to IT, realty and bank shares, while weaker Asian markets, a weaker rupee and foreign selling were in view",
+    "drivers": [
+      {
+        "title": "IT, realty and banks led",
+        "text": "IT, realty and bank shares led the gains, with ICICI Bank, Kotak Mahindra Bank and Bajaj Finance adding the most points to the NIFTY 50 and HDFC Bank the largest drag (DSIJ). Breadth was weak, with 2,256 NSE shares lower and 1,404 higher (Angel One). Banks and IT carry large weights in the NIFTY 50, so their moves reach index and large cap funds.",
+        "source": {
+          "name": "DSIJ",
+          "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-gains-110-points-sensex-rises-340-points-it-realty-and-banking-stocks-lead-rally-61245"
+        },
+        "also": [
+          {
+            "name": "Angel One",
+            "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-28-2026-max-healthcare-institute-and-dr-reddy-s-gain-while-tata-consumer-drops-over-1"
+          }
+        ]
+      },
+      {
+        "title": "Asian markets and chip curbs",
+        "text": "Geojit's Vinod Nair said Asian markets fell on US-China semiconductor export restrictions and that domestic triggers were lacking (Business Today). Regional risk appetite reaches India through foreign portfolio flows.",
+        "source": {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-higher-key-triggers-to-watch-in-final-week-of-2026-575970-2026-12-28"
+        },
+        "also": [
+          {
+            "name": "AP via KSAT",
+            "url": "https://www.ksat.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+          }
+        ]
+      },
+      {
+        "title": "Rupee at 93.51",
+        "text": "The rupee ended 50 paise weaker at a provisional 93.51 (PTI). LKP Securities' Jateen Trivedi said foreign institutional flows will be crucial for the rupee's near-term direction (Business Today). The rupee reaches import costs and foreign investors' returns.",
+        "source": {
+          "name": "PTI via The Pioneer",
+          "url": "https://dailypioneer.com/business/rupee-plunges-50-paise-to-9351-against-us-dollar-as-crude-prices-middle-east-tensions-weigh"
+        },
+        "also": [
+          {
+            "name": "Business Today",
+            "url": "https://businesstoday.in/markets/story/rupee-logs-sharpest-single-session-percentage-drop-in-over-five-months-heres-why-575981-2026-12-28"
+          }
+        ]
+      },
+      {
+        "title": "Crude near $91",
+        "text": "Brent futures were up 0.20% at $90.98 a barrel on Monday, after settling at $90.80 on Thursday (PTI; The Nation). Crude reaches India through the import bill, the rupee and fuel inflation.",
+        "source": {
+          "name": "PTI via The Pioneer",
+          "url": "https://dailypioneer.com/business/rupee-plunges-50-paise-to-9351-against-us-dollar-as-crude-prices-middle-east-tensions-weigh"
+        },
+        "also": [
+          {
+            "name": "The Nation (Thailand)",
+            "url": "https://www.nationthailand.com/news/world/40075037"
+          }
+        ]
+      },
+      {
+        "title": "Foreign investors sold before the holiday",
+        "text": "Foreign institutions sold a provisional net ₹1,855.15 crore on Thu 24 Dec, while domestic institutions bought ₹2,211.20 crore (Upstox; PTI). Foreign flows reach index levels and the rupee.",
+        "source": {
+          "name": "Upstox",
+          "url": "https://upstox.com/fii-dii-data/"
+        },
+        "also": [
+          {
+            "name": "PTI via The Pioneer",
+            "url": "https://dailypioneer.com/business/rupee-plunges-50-paise-to-9351-against-us-dollar-as-crude-prices-middle-east-tensions-weigh"
+          }
+        ]
+      }
+    ],
+    "global_cues": [
+      {
+        "title": "US shares rose on Thursday",
+        "text": "In a shortened Christmas Eve session the Dow Jones rose 0.86%, the S&P 500 0.71% and the Nasdaq Composite 0.63% (Anadolu Agency). US markets were closed on Fri 25 Dec. The overnight US session reaches India through foreign investors' risk appetite.",
+        "source": {
+          "name": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535"
+        },
+        "also": [
+          {
+            "name": "AP via WSLS",
+            "url": "https://www.wsls.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+          }
+        ]
+      },
+      {
+        "title": "Asia lower on Monday",
+        "text": "The Kospi fell 2.1%, the Hang Seng 1.4% and the Nikkei 225 0.5% as tighter US limits on chip exports to China weighed on AI-related shares, and US stock futures were lower (AP). Asian moves reach India through regional fund flows.",
+        "source": {
+          "name": "AP via KSAT",
+          "url": "https://www.ksat.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+        }
+      },
+      {
+        "title": "A firm dollar",
+        "text": "The dollar index was at 106.36, up 0.28%, during Indian trade on Monday (PTI). The dollar's level reaches India through the rupee and foreign portfolio flows.",
+        "source": {
+          "name": "PTI via The Pioneer",
+          "url": "https://dailypioneer.com/business/rupee-plunges-50-paise-to-9351-against-us-dollar-as-crude-prices-middle-east-tensions-weigh"
+        },
+        "also": [
+          {
+            "name": "Business Today",
+            "url": "https://businesstoday.in/markets/story/rupee-logs-sharpest-single-session-percentage-drop-in-over-five-months-heres-why-575981-2026-12-28"
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "when": "Tue 29 Dec",
+        "title": "Services index; monthly expiry; two IPOs on day 2",
+        "text": "MoSPI lists the Index of Services Production for 29 Dec, and NSE's December monthly equity derivatives contracts expire that day. The Transline Technologies and Oswal Cables IPOs are on their second day (DeshGujarat).",
+        "source": {
+          "name": "MoSPI",
+          "url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1796812454321-ARC%202026-27%20updated%20till%20November%202026.pdf"
+        },
+        "also": [
+          {
+            "name": "Ventura Securities",
+            "url": "https://www.venturasecurities.com/blog/fo-expiry-dates-in-december-2026-nse-bse-and-mcx-calendar/"
+          },
+          {
+            "name": "DeshGujarat",
+            "url": "https://deshgujarat.com/2026/12/22/transline-technologies-limited-ipo-to-open-on-dec-28/"
+          }
+        ]
+      },
+      {
+        "when": "Wed 30 Dec",
+        "title": "Sagar Defence listing; two IPOs close",
+        "text": "Sagar Defence Engineering is due to list on BSE and NSE (Angel One), and the Transline Technologies and Oswal Cables issues close (DeshGujarat).",
+        "source": {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/ipos/sagar-defence-engineering-limited-ipo-allotment-status"
+        },
+        "also": [
+          {
+            "name": "DeshGujarat",
+            "url": "https://deshgujarat.com/2026/12/22/transline-technologies-limited-ipo-to-open-on-dec-28/"
+          },
+          {
+            "name": "DeshGujarat",
+            "url": "https://deshgujarat.com/2026/12/23/oswal-cables-limited-initial-public-offer-to-open-on-dec-28/"
+          }
+        ]
+      },
+      {
+        "when": "Thu 31 Dec",
+        "title": "Fed meeting minutes",
+        "text": "Minutes of the Federal Reserve's December meeting are due on the afternoon of Wed 30 Dec in Washington, early on Thu 31 Dec in India, with US weekly jobless claims later on Thursday (FXEmpire). US rate expectations reach India through the dollar and foreign flows.",
+        "source": {
+          "name": "FXEmpire",
+          "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-fed-minutes-test-stock-market-recovery-in-holiday-shortened-week-1655502"
+        }
+      },
+      {
+        "when": "Fri 1 Jan",
+        "title": "NSE open; US markets closed",
+        "text": "1 January is not on NSE's 2027 holiday list, while US markets are closed for New Year's Day (NSE circular, 22 Dec 2026; FXEmpire).",
+        "source": {
+          "name": "NSE",
+          "url": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf"
+        },
+        "also": [
+          {
+            "name": "FXEmpire",
+            "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-fed-minutes-test-stock-market-recovery-in-holiday-shortened-week-1655502"
+          }
+        ]
+      },
+      {
+        "when": "Thu 7 Jan",
+        "title": "First advance estimates of GDP",
+        "text": "MoSPI's calendar lists the first advance estimates of GDP for 2026-27 on 7 Jan.",
+        "source": {
+          "name": "MoSPI",
+          "url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1796812454321-ARC%202026-27%20updated%20till%20November%202026.pdf"
+        }
+      },
+      {
+        "when": "Wed 27 Jan",
+        "title": "Next Federal Reserve decision",
+        "text": "The Federal Reserve's schedule sets its next decision for 26 to 27 Jan.",
+        "source": {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+        }
+      }
+    ]
+  },
+  "global": {
+    "headline": "Asian shares fell on Monday as US chip curbs weighed, led by the Kospi's 2.1% fall; US shares rose in Thursday's shortened session",
+    "items": [
+      {
+        "region": "US",
+        "name": "S&P 500",
+        "close": 7430.93,
+        "change_pct": 0.71,
+        "as_of": "Close, 24 Dec",
+        "source": {
+          "name": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535"
+        }
+      },
+      {
+        "region": "US",
+        "name": "Nasdaq Composite",
+        "close": 25187.15,
+        "change_pct": 0.63,
+        "as_of": "Close, 24 Dec",
+        "source": {
+          "name": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535"
+        }
+      },
+      {
+        "region": "US",
+        "name": "Dow Jones",
+        "close": 50539.15,
+        "change_pct": 0.86,
+        "as_of": "Close, 24 Dec",
+        "source": {
+          "name": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535"
+        }
+      },
+      {
+        "region": "Asia",
+        "name": "Kospi",
+        "close": 5139.09,
+        "change_pct": -2.1,
+        "as_of": "28 Dec, as reported by AP",
+        "source": {
+          "name": "AP via KSAT",
+          "url": "https://www.ksat.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+        }
+      },
+      {
+        "region": "Asia",
+        "name": "Nikkei 225",
+        "close": 59947.27,
+        "change_pct": -0.5,
+        "as_of": "28 Dec, as reported by AP",
+        "source": {
+          "name": "AP via KSAT",
+          "url": "https://www.ksat.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+        }
+      },
+      {
+        "region": "Asia",
+        "name": "Hang Seng",
+        "close": 22383.55,
+        "change_pct": -1.4,
+        "as_of": "28 Dec, as reported by AP",
+        "source": {
+          "name": "AP via KSAT",
+          "url": "https://www.ksat.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+        }
+      },
+      {
+        "region": "Asia",
+        "name": "Shanghai Composite",
+        "close": 3553.67,
+        "change_pct": -0.1,
+        "as_of": "28 Dec, as reported by AP",
+        "source": {
+          "name": "AP via KSAT",
+          "url": "https://www.ksat.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+        }
+      }
+    ],
+    "note": "US closes are for Thu 24 Dec, a shortened session; US markets were closed on Fri 25 Dec, and Monday's US session runs after this brief was prepared (Anadolu Agency). Asian figures are as AP reported them on Monday; AP did not say whether each was the closing level. London was closed on Monday and Australia was closed for a holiday; other European closing levels were not available when this brief was prepared (AP).",
+    "note_sources": [
+      {
+        "name": "Anadolu Agency",
+        "url": "https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535"
+      },
+      {
+        "name": "AP via KSAT",
+        "url": "https://www.ksat.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+      }
+    ],
+    "us": [
+      {
+        "title": "The session",
+        "text": "The Dow Jones rose 432.69 points (0.86%) to 50,539.15 on Thursday, the S&P 500 52.49 points (0.71%) to 7,430.93 and the Nasdaq Composite 158.19 points (0.63%) to 25,187.15, in a session shortened for Christmas Eve (Anadolu Agency).",
+        "source": {
+          "name": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535"
+        },
+        "also": [
+          {
+            "name": "AP via WSLS",
+            "url": "https://www.wsls.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+          }
+        ]
+      },
+      {
+        "title": "Technology shares",
+        "text": "Alphabet, Microsoft and Meta each gained about 1% and Nvidia 0.7%, while Micron fell 1.4% and AMD 1.3% (Anadolu Agency).",
+        "source": {
+          "name": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535"
+        }
+      },
+      {
+        "title": "Near the record",
+        "text": "AP noted that the S&P 500 was back within 5% of its record, after falling nearly 12% below it earlier in December.",
+        "source": {
+          "name": "AP via WSLS",
+          "url": "https://www.wsls.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+        }
+      },
+      {
+        "title": "Oil",
+        "text": "Brent settled at $90.80 a barrel on Thursday, up $0.15, its last settlement before the Christmas break (The Nation).",
+        "source": {
+          "name": "The Nation (Thailand)",
+          "url": "https://www.nationthailand.com/news/world/40075037"
+        }
+      }
+    ],
+    "extras": [
+      {
+        "label": "Dollar index",
+        "value": 106.36,
+        "format": "level",
+        "change_pct": 0.28,
+        "as_of": "28 Dec, latest reading",
+        "detail": "106.36, up 0.28%, during Indian trade on Monday (PTI)",
+        "source": {
+          "name": "PTI via The Pioneer",
+          "url": "https://dailypioneer.com/business/rupee-plunges-50-paise-to-9351-against-us-dollar-as-crude-prices-middle-east-tensions-weigh"
+        }
+      },
+      {
+        "label": "Yen per dollar",
+        "value": 162.77,
+        "format": "level",
+        "as_of": "28 Dec, latest reading",
+        "detail": "The dollar was at 162.77 yen and the euro at $1.0681 on Monday (AP)",
+        "source": {
+          "name": "AP via KSAT",
+          "url": "https://www.ksat.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+        }
+      }
+    ],
+    "events": [
+      {
+        "title": "US tightens limits on chips for China",
+        "text": "Both houses of the US Congress approved legislation strengthening limits on China's access to advanced chips, Beijing protested, and AI-related shares fell across Asia on Monday (AP). US technology sentiment reaches Indian IT shares, which earn much of their revenue in the US.",
+        "source": {
+          "name": "AP via KSAT",
+          "url": "https://www.ksat.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+        },
+        "also": [
+          {
+            "name": "Anadolu Agency",
+            "url": "https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535"
+          }
+        ]
+      },
+      {
+        "title": "US strikes on Cuba reported",
+        "text": "President Trump said the US had launched strikes aimed at Cuba's drone and missile programme; there was no immediate official confirmation from Cuba (AP). Geopolitical risk reaches India through crude prices, the dollar and the rupee.",
+        "source": {
+          "name": "AP via KSAT",
+          "url": "https://www.ksat.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+        }
+      },
+      {
+        "title": "US-China trade truce extended",
+        "text": "The US and China agreed to extend their Busan Accord trade truce by six months, to 10 July 2027 (Anadolu Agency). Global trade conditions reach India through risk appetite and foreign portfolio flows.",
+        "source": {
+          "name": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535"
+        }
+      },
+      {
+        "title": "Gulf supply risks in view",
+        "text": "President Trump said Washington had no immediate plan for further military action against Iran, while attacks on shipping near the Strait of Hormuz and Houthi claims of strikes on Saudi energy sites kept supply risks in view (The Nation). India imports most of its oil, so supply risk reaches the import bill, the rupee and inflation.",
+        "source": {
+          "name": "The Nation (Thailand)",
+          "url": "https://www.nationthailand.com/news/world/40075037"
+        }
+      }
+    ]
+  },
+  "metals": {
+    "headline": "IBJA's gold 999 rate was ₹1,24,728 per 10 g on Monday morning, ₹992 lower than Thursday morning's; silver was ₹1,46,746 per kg",
+    "ibja": {
+      "date": "28 Dec 2026",
+      "session": "AM",
+      "gold_999_10g": 124728.0,
+      "gold_prev": 125720.0,
+      "prev_date": "24 Dec 2026 AM",
+      "silver_999_kg": 146746.0,
+      "silver_prev": 147826.0,
+      "silver_date": "28 Dec 2026",
+      "silver_session": "AM",
+      "silver_prev_date": "24 Dec 2026 AM",
+      "source": {
+        "name": "IBJA",
+        "url": "https://ibjarates.com/index.aspx"
+      },
+      "also": [
+        {
+          "name": "Meltvalue (republishing IBJA)",
+          "url": "https://meltvalue.com/in/ibja-rates"
+        }
+      ]
+    },
+    "international": [
+      {
+        "label": "Spot gold",
+        "value": 3636.14,
+        "format": "usd_oz",
+        "change_pct": 0.32,
+        "as_of": "24 Dec, latest found",
+        "detail": "$3,636.14 an ounce, up 0.32% on Thursday (Anadolu Agency). A spot price, not the IBJA rate",
+        "source": {
+          "name": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535"
+        },
+        "also": [
+          {
+            "name": "USAGOLD",
+            "url": "https://www.usagold.com/daily-precious-metals-market-report-december-24-2026/"
+          }
+        ]
+      },
+      {
+        "label": "Spot silver",
+        "value": 43.11,
+        "format": "usd_oz",
+        "change_pct": 1.44,
+        "as_of": "24 Dec, latest found",
+        "detail": "$43.11 an ounce, up 1.44% on Thursday (USAGOLD)",
+        "source": {
+          "name": "USAGOLD",
+          "url": "https://www.usagold.com/daily-precious-metals-market-report-december-24-2026/"
+        }
+      }
+    ],
+    "commentary": [
+      {
+        "text": "The IBJA rates shown are Monday's morning rates, compared with Thursday's morning rates; Monday's afternoon rates were not yet published when IBJA's page was read. On Thursday IBJA's afternoon rates were ₹1,25,452 for gold and ₹1,47,800 for silver. IBJA's rates exclude GST and making charges.",
+        "source": {
+          "name": "IBJA",
+          "url": "https://ibjarates.com/index.aspx"
+        }
+      },
+      {
+        "text": "USAGOLD reported that gold edged up on Thursday as the dollar eased, while CME FedWatch pricing showed about an 85% chance of a quarter-point Fed rate rise in January. Gold pays no interest, so its price is often compared with bond yields and the dollar.",
+        "source": {
+          "name": "USAGOLD",
+          "url": "https://www.usagold.com/daily-precious-metals-market-report-december-24-2026/"
+        }
+      },
+      {
+        "text": "A weaker rupee raises the rupee price of imported gold and silver: the rupee ended at a provisional 93.51 a dollar on Monday, 50 paise weaker (PTI).",
+        "source": {
+          "name": "PTI via The Pioneer",
+          "url": "https://dailypioneer.com/business/rupee-plunges-50-paise-to-9351-against-us-dollar-as-crude-prices-middle-east-tensions-weigh"
+        }
+      }
+    ]
+  },
+  "results": [],
+  "big_movers": [],
+  "corporate_actions": {
+    "window": "Tue 29 Dec to Fri 1 Jan",
+    "headline": "Can Fin Homes and Vedanta Aluminium Metal's buyback have record dates on Tue 29 Dec, and Indian Oil's dividend goes ex-date on Wed 30 Dec",
+    "note": "Reported dates only; not a recommendation.",
+    "items": [
+      {
+        "company": "Can Fin Homes",
+        "action": "Interim dividend of ₹8.50 a share, payable 20 Jan",
+        "date": "Tue 29 Dec (ex-date and record date)",
+        "source": {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/dividend-stocks-rvnl-ircon-irctc-among-5-shares-to-turn-ex-date-this-week-check-vaml-buyback-record-date-575938-2026-12-28"
+        },
+        "also": [
+          {
+            "name": "Upstox News",
+            "url": "https://upstox.com/news/market-news/stocks/irctc-indian-oil-vedanta-aluminium-in-focus-list-of-upcoming-dividend-stocks-buybacks-stock-splits-this-week/article-205641/"
+          }
+        ]
+      },
+      {
+        "company": "Vedanta Aluminium Metal",
+        "action": "Buyback of up to 8 crore shares at ₹425 each, up to ₹3,400 crore, by tender offer",
+        "date": "Tue 29 Dec (record date, as reported by Upstox News)",
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/irctc-indian-oil-vedanta-aluminium-in-focus-list-of-upcoming-dividend-stocks-buybacks-stock-splits-this-week/article-205641/"
+        },
+        "also": [
+          {
+            "name": "Business Today",
+            "url": "https://www.businesstoday.in/markets/stocks/story/dividend-stocks-rvnl-ircon-irctc-among-5-shares-to-turn-ex-date-this-week-check-vaml-buyback-record-date-575938-2026-12-28"
+          }
+        ]
+      },
+      {
+        "company": "Indian Oil Corporation",
+        "action": "Interim dividend of ₹3 a share for 2026-27, payable 22 Jan",
+        "date": "Wed 30 Dec (ex-date and record date)",
+        "source": {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/dividend-stocks-rvnl-ircon-irctc-among-5-shares-to-turn-ex-date-this-week-check-vaml-buyback-record-date-575938-2026-12-28"
+        },
+        "also": [
+          {
+            "name": "Upstox News",
+            "url": "https://upstox.com/news/market-news/stocks/irctc-indian-oil-vedanta-aluminium-in-focus-list-of-upcoming-dividend-stocks-buybacks-stock-splits-this-week/article-205641/"
+          }
+        ]
+      },
+      {
+        "company": "Hypersoft Technologies",
+        "action": "Stock split, face value from ₹10 to ₹2",
+        "date": "Wed 30 Dec (record date, as reported by Upstox News)",
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/irctc-indian-oil-vedanta-aluminium-in-focus-list-of-upcoming-dividend-stocks-buybacks-stock-splits-this-week/article-205641/"
+        }
+      },
+      {
+        "company": "Rail Vikas Nigam",
+        "action": "Interim dividend of ₹1 a share, payable 23 Jan",
+        "date": "Thu 31 Dec (record date)",
+        "source": {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/dividend-stocks-rvnl-ircon-irctc-among-5-shares-to-turn-ex-date-this-week-check-vaml-buyback-record-date-575938-2026-12-28"
+        },
+        "also": [
+          {
+            "name": "Upstox News",
+            "url": "https://upstox.com/news/market-news/stocks/irctc-indian-oil-vedanta-aluminium-in-focus-list-of-upcoming-dividend-stocks-buybacks-stock-splits-this-week/article-205641/"
+          }
+        ]
+      },
+      {
+        "company": "IRCON International",
+        "action": "Interim dividend of ₹2 a share, payable 23 Jan",
+        "date": "Thu 31 Dec (record date)",
+        "source": {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/dividend-stocks-rvnl-ircon-irctc-among-5-shares-to-turn-ex-date-this-week-check-vaml-buyback-record-date-575938-2026-12-28"
+        },
+        "also": [
+          {
+            "name": "Upstox News",
+            "url": "https://upstox.com/news/market-news/stocks/irctc-indian-oil-vedanta-aluminium-in-focus-list-of-upcoming-dividend-stocks-buybacks-stock-splits-this-week/article-205641/"
+          }
+        ]
+      },
+      {
+        "company": "IRCTC",
+        "action": "Interim dividend of ₹6 a share",
+        "date": "Fri 1 Jan (record date)",
+        "source": {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/dividend-stocks-rvnl-ircon-irctc-among-5-shares-to-turn-ex-date-this-week-check-vaml-buyback-record-date-575938-2026-12-28"
+        },
+        "also": [
+          {
+            "name": "Upstox News",
+            "url": "https://upstox.com/news/market-news/stocks/irctc-indian-oil-vedanta-aluminium-in-focus-list-of-upcoming-dividend-stocks-buybacks-stock-splits-this-week/article-205641/"
+          }
+        ]
+      }
+    ]
+  },
+  "stories": [
+    {
+      "topic": "Economy",
+      "relevance": "Market-wide",
+      "headline": "Industrial output growth slowed to 2.8% in November, a 13-month low",
+      "what": "Government data released on 28 Dec showed industrial production grew 2.8% in November, after 14.2% in October; manufacturing grew 2.8%, mining contracted 4.7% and electricity rose 9.8% (Business Standard). Bank of Baroda's Madan Sabnavis had expected 5% (Business Standard).",
+      "why": "Industrial output feeds into estimates of economic growth and the earnings outlook for manufacturing companies.",
+      "source": {
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/economy/news/india-s-industrial-output-grows-2-8-in-november-shows-govt-data-126122800710_1.html"
+      }
+    },
+    {
+      "topic": "Corporate",
+      "relevance": "Sector",
+      "headline": "Dr Reddy's Laboratories announced a change of chief executive",
+      "what": "DSIJ reported that chief executive Erez Israeli will step down, effective 31 Mar 2027, and Business Today reported that co-chairman G V Prasad will oversee the business until a successor is named. The shares closed 2.18% higher on 28 Dec (Angel One).",
+      "why": "Dr Reddy's is a NIFTY 50 company and one of the larger pharma shares, so its news reaches the pharma sector and index funds.",
+      "source": {
+        "name": "DSIJ",
+        "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-gains-110-points-sensex-rises-340-points-it-realty-and-banking-stocks-lead-rally-61245"
+      },
+      "also": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-higher-key-triggers-to-watch-in-final-week-of-2026-575970-2026-12-28"
+        },
+        {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-28-2026-max-healthcare-institute-and-dr-reddy-s-gain-while-tata-consumer-drops-over-1"
+        }
+      ]
+    },
+    {
+      "topic": "Policy",
+      "relevance": "Sector",
+      "headline": "A proposed bill would raise the foreign investment limit in public sector banks to 49%",
+      "what": "The Banking Corporate Governance Reforms Bill, 2026, as reported by Kotak Neo on 18 Dec, would raise the ceiling on foreign investment in public sector banks from 20% to 49%.",
+      "why": "Foreign ownership limits govern how much index-linked foreign money a bank's shares can take in.",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/sectors/psu-bank-reforms-proposed-49-percent-foreign-investment-limit-could-open-india-state-owned-lenders-to-more-global-capital"
+      }
+    }
+  ],
+  "ipos": {
+    "headline": "The Transline Technologies and Oswal Cables IPOs opened on Monday, and Sagar Defence Engineering is due to list on Wed 30 Dec",
+    "note": "Facts only. Kubeerra does not give views on IPO applications.",
+    "items": [
+      {
+        "company": "Transline Technologies",
+        "status": "Open",
+        "facts": [
+          "Open 28 to 30 Dec; price band ₹252 to ₹265 a share; lot of 56 shares",
+          "Up to 1,61,91,500 shares, all an offer for sale",
+          "Book running lead manager: Motilal Oswal Investment Advisors"
+        ],
+        "source": {
+          "name": "DeshGujarat",
+          "url": "https://deshgujarat.com/2026/12/22/transline-technologies-limited-ipo-to-open-on-dec-28/"
+        }
+      },
+      {
+        "company": "Oswal Cables",
+        "status": "Open",
+        "facts": [
+          "Open 28 to 30 Dec; price band ₹100 to ₹106 a share; lot of 141 shares",
+          "A fresh issue of up to ₹300 crore and an offer for sale of up to 1,27,36,000 shares"
+        ],
+        "source": {
+          "name": "DeshGujarat",
+          "url": "https://deshgujarat.com/2026/12/23/oswal-cables-limited-initial-public-offer-to-open-on-dec-28/"
+        }
+      },
+      {
+        "company": "Sagar Defence Engineering",
+        "status": "Closed",
+        "facts": [
+          "Allotment on 28 Dec; listing on BSE and NSE due Wed 30 Dec",
+          "Subscribed 1.84 times overall by the evening of the last day, 24 Dec (retail 2.98 times, non-institutional investors 1.82 times, qualified institutions 1.47 times), figures that may change after exchange reconciliation (Angel One)",
+          "₹3,409.29 crore (fresh issue ₹1,199.79 crore and an offer for sale of ₹2,209.50 crore); price band ₹93 to ₹98"
+        ],
+        "source": {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/ipos/sagar-defence-engineering-limited-ipo-allotment-status"
+        }
+      }
+    ]
+  },
+  "mf": {
+    "headline": "In November, equity funds took a net ₹6,929 crore, down from ₹32,994 crore in October, while silver and gold ETFs took ₹18,355 crore together and industry assets rose to ₹88.89 lakh crore",
+    "period": "November 2026 (AMFI data released 10 Dec)",
+    "stats": [
+      {
+        "label": "SIP contributions",
+        "value": 31965,
+        "format": "crore",
+        "detail": "Against ₹32,160 crore in October, from 9.99 crore contributing accounts; SIP assets stood at ₹19.47 lakh crore, about 21.9% of industry assets (AMFI)",
+        "source": {
+          "name": "AMFI",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        "also": [
+          {
+            "name": "Fintechbiznews",
+            "url": "https://www.fintechbiznews.com/finserv-mf-amcs/equity-net-inflows-fell-to-rs6929-bn-the-lowest-since-may-2023"
+          }
+        ]
+      },
+      {
+        "label": "Debt fund net flows",
+        "value": -28667,
+        "format": "crore_signed",
+        "flow": true,
+        "detail": "Net outflows in November, after net inflows of ₹1,13,438 crore in October: overnight funds had net outflows of ₹30,599 crore and money market funds of ₹17,234 crore, while liquid funds took ₹23,945 crore (Fintechbiznews; AMFI)",
+        "source": {
+          "name": "Fintechbiznews",
+          "url": "https://www.fintechbiznews.com/finserv-mf-amcs/equity-net-inflows-fell-to-rs6929-bn-the-lowest-since-may-2023"
+        },
+        "also": [
+          {
+            "name": "AMFI",
+            "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+          },
+          {
+            "name": "Upstox News",
+            "url": "https://upstox.com/news/personal-finance/mutual-funds/amfi-november-2026-data-equity-inflows-fall-79-to-rs-6-929-crore-as-aum-rises-to-rs-88-89-lakh-crore/article-204792/"
+          }
+        ]
+      },
+      {
+        "label": "Equity fund net inflows",
+        "value": 6929.26,
+        "format": "crore",
+        "flow": true,
+        "change_pct": -79.0,
+        "detail": "Down from ₹32,994 crore in October; AMFI said the inflows came amid profit-booking during the market rally (AMFI)",
+        "source": {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/personal-finance/mutual-funds/amfi-november-2026-data-equity-inflows-fall-79-to-rs-6-929-crore-as-aum-rises-to-rs-88-89-lakh-crore/article-204792/"
+        },
+        "also": [
+          {
+            "name": "AMFI",
+            "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+          }
+        ]
+      },
+      {
+        "label": "Industry assets",
+        "value": 88.89,
+        "format": "lakh_crore",
+        "change_pct": 6.6,
+        "detail": "Net assets at 30 Nov, up from ₹83.39 lakh crore at the end of October; AMFI said mark-to-market gains outweighed net outflows of ₹4,179 crore across all funds",
+        "source": {
+          "name": "AMFI",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        "also": [
+          {
+            "name": "Upstox News",
+            "url": "https://upstox.com/news/personal-finance/mutual-funds/amfi-november-2026-data-equity-inflows-fall-79-to-rs-6-929-crore-as-aum-rises-to-rs-88-89-lakh-crore/article-204792/"
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "text": "Small cap funds took a net ₹5,258 crore in November, mid cap ₹3,801 crore and flexi cap ₹3,122 crore, while large cap funds had net outflows of ₹3,521 crore (AMFI).",
+        "source": {
+          "name": "AMFI",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        }
+      },
+      {
+        "text": "Debt funds had net outflows of ₹28,667 crore: overnight funds ₹30,599 crore and money market funds ₹17,234 crore, while liquid funds took ₹23,945 crore (Fintechbiznews).",
+        "source": {
+          "name": "Fintechbiznews",
+          "url": "https://www.fintechbiznews.com/finserv-mf-amcs/equity-net-inflows-fell-to-rs6929-bn-the-lowest-since-may-2023"
+        }
+      },
+      {
+        "text": "Hybrid funds took a net ₹2,783 crore, with arbitrage funds at ₹5,845 crore, while balanced advantage funds had net outflows of ₹1,837 crore and equity savings funds of ₹817 crore (Fintechbiznews).",
+        "source": {
+          "name": "Fintechbiznews",
+          "url": "https://www.fintechbiznews.com/finserv-mf-amcs/equity-net-inflows-fell-to-rs6929-bn-the-lowest-since-may-2023"
+        }
+      },
+      {
+        "text": "Silver ETFs took a net ₹9,278 crore and gold ETFs ₹9,077 crore, ₹18,355 crore together (AMFI).",
+        "source": {
+          "name": "AMFI",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        }
+      },
+      {
+        "text": "Index funds had net outflows of ₹1,801 crore and equity ETFs of ₹825 crore; all ETFs together took ₹16,486 crore (Fintechbiznews).",
+        "source": {
+          "name": "Fintechbiznews",
+          "url": "https://www.fintechbiznews.com/finserv-mf-amcs/equity-net-inflows-fell-to-rs6929-bn-the-lowest-since-may-2023"
+        }
+      },
+      {
+        "text": "There were 49.62 lakh new SIP registrations in November (Fintechbiznews), and SIP assets were ₹19.47 lakh crore (AMFI).",
+        "source": {
+          "name": "Fintechbiznews",
+          "url": "https://www.fintechbiznews.com/finserv-mf-amcs/equity-net-inflows-fell-to-rs6929-bn-the-lowest-since-may-2023"
+        }
+      },
+      {
+        "text": "Folios rose by 17.87 lakh to 28.96 crore, and AMFI's note counts 18 new schemes that raised about ₹3,089 crore in the month (AMFI).",
+        "source": {
+          "name": "AMFI",
+          "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        }
+      }
+    ],
+    "nfos": [
+      {
+        "scheme": "HDFC BSE Capital Markets ETF",
+        "fund_house": "HDFC Mutual Fund",
+        "category": "ETF tracking the BSE Capital Markets Index (TRI)",
+        "dates": "24 Dec to 4 Jan (closes on 4 Jan)",
+        "min_investment": "₹500",
+        "riskometer": "Very High",
+        "source": {
+          "name": "HDFC Mutual Fund scheme page",
+          "url": "https://www.hdfcfund.com/explore/nfo/hdfc-bse-capital-markets-etf/direct"
+        }
+      }
+    ],
+    "nfo_summary": {
+      "text": "Cafemutual's running list, as of 24 Dec, shows three new fund offers open on Tue 29 Dec, closing on 30 Dec, 31 Dec and 4 Jan. One is named above, with the riskometer level from the fund house's page; the other two are not named because no fund house document giving their riskometer level was read for this issue. Offers that opened after 24 Dec may be missing. Each scheme's category, riskometer level and terms are in its scheme information document. This list is reported for information only and is not a recommendation.",
+      "source": {
+        "name": "Cafemutual",
+        "url": "https://cafemutual.com/news/nfo/38428-nfos-open-on-december-24"
+      }
+    },
+    "regulatory": [
+      {
+        "body": "SEBI",
+        "date": "Circular of 15 Dec 2026, in force from that date",
+        "text": "Fund houses no longer publish individual employees' names and pay. Within a month of each financial year end they publish combined figures on their websites, including the total pay of the CEO, CIO and COO, the total pay of the ten highest-paid employees and the ratio of the CEO's pay to median pay. A unitholder can ask for the combined pay of the fund managers of schemes they hold (SEBI).",
+        "source": {
+          "name": "SEBI circular, 15 Dec 2026",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797335074571.pdf"
+        }
+      }
+    ],
+    "link": {
+      "name": "scheme information document",
+      "url": "https://www.kubeerra.com/kim-sid-sai"
+    },
+    "category_explainer": {
+      "category": "Gilt Fund",
+      "text": "Under SEBI's scheme categorisation, a gilt fund keeps at least 80% of its assets in government securities, across maturities; a gilt fund with 10 year constant duration keeps the same minimum with a portfolio whose Macaulay duration is 10 years (AMFI). Government securities carry little credit risk, but their prices move with interest rates, and the longer the duration, the larger those moves can be. Its value can fall as well as rise, and each scheme's riskometer level is in its fund house's documents.",
+      "source": {
+        "name": "AMFI",
+        "url": "https://amfiindia.com/investor-corner/knowledge-center/SEBI-categorization-of-mutual-fund-schemes.html"
+      }
+    },
+    "fund_news": [
+      {
+        "who": "Mutual fund industry",
+        "date": "25 Dec",
+        "text": "Cafemutual, citing an ETMutualFunds analysis, reported that five new fund houses entered the industry in 2026, and that funds' cash holdings fell by ₹27,834 crore over the year, from ₹2.07 lakh crore in December 2025 to ₹1.79 lakh crore in November 2026.",
+        "source": {
+          "name": "Cafemutual",
+          "url": "https://cafemutual.com/news/press-news/39668-mutual-funds-reduce-cash-allocation-by-over-rs-27800-crore-in-2026-5-new-amcs-enter-industry"
+        }
+      }
+    ]
+  },
+  "learn": {
+    "id": "L-039",
+    "title": "How a weaker rupee reaches prices and portfolios",
+    "paragraphs": [
+      "The rupee's exchange rate is the number of rupees one US dollar buys. On Monday the rupee ended at a provisional 93.51 a dollar, 50 paise weaker than Thursday's 93.01 (PTI), so each dollar cost more rupees.",
+      "Goods priced in dollars, such as crude oil and gold, then cost more in rupees even when their dollar prices do not change, which is one reason IBJA's rupee gold rate and the dollar spot price can move differently. For a foreign investor, returns from Indian shares shrink when they are converted back into a weaker rupee's worth of dollars, which is why flows and the currency are often read together. Funds that hold overseas shares are affected the other way, because their foreign holdings are worth more rupees."
+    ],
+    "illustration": null,
+    "link": {
+      "name": "Kubeerra guide: Understanding risk",
+      "url": "https://www.kubeerra.com/blogs/understanding-risk-know-your-risk-profile"
+    },
+    "sources": [
+      {
+        "name": "PTI via The Pioneer",
+        "url": "https://dailypioneer.com/business/rupee-plunges-50-paise-to-9351-against-us-dollar-as-crude-prices-middle-east-tensions-weigh"
+      }
+    ]
+  },
+  "day_ahead_title": "Coming up: Tuesday 29 Dec to Wednesday 27 Jan",
+  "day_ahead": [
+    {
+      "time": "Tue 29 Dec",
+      "event": "Index of Services Production (MoSPI); NSE monthly equity derivatives expiry; Can Fin Homes dividend and Vedanta Aluminium Metal buyback record dates; Transline Technologies and Oswal Cables IPOs, day 2; US house prices, 7:30 PM IST.",
+      "source": {
+        "name": "MoSPI",
+        "url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1796812454321-ARC%202026-27%20updated%20till%20November%202026.pdf"
+      },
+      "also": [
+        {
+          "name": "Ventura Securities",
+          "url": "https://www.venturasecurities.com/blog/fo-expiry-dates-in-december-2026-nse-bse-and-mcx-calendar/"
+        },
+        {
+          "name": "Upstox News",
+          "url": "https://upstox.com/news/market-news/stocks/irctc-indian-oil-vedanta-aluminium-in-focus-list-of-upcoming-dividend-stocks-buybacks-stock-splits-this-week/article-205641/"
+        },
+        {
+          "name": "DeshGujarat",
+          "url": "https://deshgujarat.com/2026/12/22/transline-technologies-limited-ipo-to-open-on-dec-28/"
+        }
+      ]
+    },
+    {
+      "time": "Wed 30 Dec",
+      "event": "Sagar Defence Engineering due to list; Transline Technologies and Oswal Cables IPOs close; Indian Oil dividend ex-date; US Chicago PMI, 8:15 PM IST.",
+      "source": {
+        "name": "Angel One",
+        "url": "https://www.angelone.in/news/ipos/sagar-defence-engineering-limited-ipo-allotment-status"
+      },
+      "also": [
+        {
+          "name": "DeshGujarat",
+          "url": "https://deshgujarat.com/2026/12/22/transline-technologies-limited-ipo-to-open-on-dec-28/"
+        },
+        {
+          "name": "DeshGujarat",
+          "url": "https://deshgujarat.com/2026/12/23/oswal-cables-limited-initial-public-offer-to-open-on-dec-28/"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/dividend-stocks-rvnl-ircon-irctc-among-5-shares-to-turn-ex-date-this-week-check-vaml-buyback-record-date-575938-2026-12-28"
+        }
+      ]
+    },
+    {
+      "time": "Thu 31 Dec",
+      "event": "Fed December meeting minutes, 12:30 AM IST; RVNL and IRCON dividend record date; US weekly jobless claims, 7:00 PM IST.",
+      "source": {
+        "name": "FXEmpire",
+        "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-fed-minutes-test-stock-market-recovery-in-holiday-shortened-week-1655502"
+      },
+      "also": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/dividend-stocks-rvnl-ircon-irctc-among-5-shares-to-turn-ex-date-this-week-check-vaml-buyback-record-date-575938-2026-12-28"
+        }
+      ]
+    },
+    {
+      "time": "Fri 1 Jan",
+      "event": "A normal trading day on NSE (not on its 2027 holiday list); IRCTC dividend record date; US markets closed for New Year's Day.",
+      "source": {
+        "name": "NSE",
+        "url": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf"
+      },
+      "also": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/dividend-stocks-rvnl-ircon-irctc-among-5-shares-to-turn-ex-date-this-week-check-vaml-buyback-record-date-575938-2026-12-28"
+        },
+        {
+          "name": "FXEmpire",
+          "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-fed-minutes-test-stock-market-recovery-in-holiday-shortened-week-1655502"
+        }
+      ]
+    },
+    {
+      "time": "Thu 7 Jan",
+      "event": "First advance estimates of GDP for 2026-27 (MoSPI).",
+      "source": {
+        "name": "MoSPI",
+        "url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1796812454321-ARC%202026-27%20updated%20till%20November%202026.pdf"
+      }
+    },
+    {
+      "time": "Wed 27 Jan",
+      "event": "Next Federal Reserve policy decision (Federal Reserve schedule, 26 to 27 Jan).",
+      "source": {
+        "name": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Angel One",
+      "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-28-2026-max-healthcare-institute-and-dr-reddy-s-gain-while-tata-consumer-drops-over-1"
+    },
+    {
+      "name": "Business Today",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-higher-key-triggers-to-watch-in-final-week-of-2026-575970-2026-12-28"
+    },
+    {
+      "name": "Marketcalls",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-28-december-2026.html"
+    },
+    {
+      "name": "DSIJ",
+      "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-gains-110-points-sensex-rises-340-points-it-realty-and-banking-stocks-lead-rally-61245"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/market-news/closing-bell-28-december-2026-bse-sensex-and-nifty-50-finish-higher-after-recovering-from-early-losses/"
+    },
+    {
+      "name": "Upstox",
+      "url": "https://upstox.com/fii-dii-data/"
+    },
+    {
+      "name": "Trendlyne",
+      "url": "https://trendlyne.com/macro-data/fii-dii/latest/cash-pastmonth/"
+    },
+    {
+      "name": "PTI via The Pioneer",
+      "url": "https://dailypioneer.com/business/rupee-plunges-50-paise-to-9351-against-us-dollar-as-crude-prices-middle-east-tensions-weigh"
+    },
+    {
+      "name": "Business Today",
+      "url": "https://businesstoday.in/markets/story/rupee-logs-sharpest-single-session-percentage-drop-in-over-five-months-heres-why-575981-2026-12-28"
+    },
+    {
+      "name": "SquawkNews",
+      "url": "https://squawknews.com/news/1160827-india-10-yr-benchmark-govt-bond-yield-at-7-2710-previous-close-7-2706"
+    },
+    {
+      "name": "The Nation (Thailand)",
+      "url": "https://www.nationthailand.com/news/world/40075037"
+    },
+    {
+      "name": "AP via KSAT",
+      "url": "https://www.ksat.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+    },
+    {
+      "name": "Anadolu Agency",
+      "url": "https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535"
+    },
+    {
+      "name": "AP via WSLS",
+      "url": "https://www.wsls.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+    },
+    {
+      "name": "MoSPI",
+      "url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1796812454321-ARC%202026-27%20updated%20till%20November%202026.pdf"
+    },
+    {
+      "name": "Ventura Securities",
+      "url": "https://www.venturasecurities.com/blog/fo-expiry-dates-in-december-2026-nse-bse-and-mcx-calendar/"
+    },
+    {
+      "name": "DeshGujarat",
+      "url": "https://deshgujarat.com/2026/12/22/transline-technologies-limited-ipo-to-open-on-dec-28/"
+    },
+    {
+      "name": "Angel One",
+      "url": "https://www.angelone.in/news/ipos/sagar-defence-engineering-limited-ipo-allotment-status"
+    },
+    {
+      "name": "DeshGujarat",
+      "url": "https://deshgujarat.com/2026/12/23/oswal-cables-limited-initial-public-offer-to-open-on-dec-28/"
+    },
+    {
+      "name": "FXEmpire",
+      "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-fed-minutes-test-stock-market-recovery-in-holiday-shortened-week-1655502"
+    },
+    {
+      "name": "NSE",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf"
+    },
+    {
+      "name": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+    },
+    {
+      "name": "IBJA",
+      "url": "https://ibjarates.com/index.aspx"
+    },
+    {
+      "name": "Meltvalue (republishing IBJA)",
+      "url": "https://meltvalue.com/in/ibja-rates"
+    },
+    {
+      "name": "USAGOLD",
+      "url": "https://www.usagold.com/daily-precious-metals-market-report-december-24-2026/"
+    },
+    {
+      "name": "Business Today",
+      "url": "https://www.businesstoday.in/markets/stocks/story/dividend-stocks-rvnl-ircon-irctc-among-5-shares-to-turn-ex-date-this-week-check-vaml-buyback-record-date-575938-2026-12-28"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/market-news/stocks/irctc-indian-oil-vedanta-aluminium-in-focus-list-of-upcoming-dividend-stocks-buybacks-stock-splits-this-week/article-205641/"
+    },
+    {
+      "name": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/india-s-industrial-output-grows-2-8-in-november-shows-govt-data-126122800710_1.html"
+    },
+    {
+      "name": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/sectors/psu-bank-reforms-proposed-49-percent-foreign-investment-limit-could-open-india-state-owned-lenders-to-more-global-capital"
+    },
+    {
+      "name": "AMFI",
+      "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+    },
+    {
+      "name": "Fintechbiznews",
+      "url": "https://www.fintechbiznews.com/finserv-mf-amcs/equity-net-inflows-fell-to-rs6929-bn-the-lowest-since-may-2023"
+    },
+    {
+      "name": "Upstox News",
+      "url": "https://upstox.com/news/personal-finance/mutual-funds/amfi-november-2026-data-equity-inflows-fall-79-to-rs-6-929-crore-as-aum-rises-to-rs-88-89-lakh-crore/article-204792/"
+    },
+    {
+      "name": "HDFC Mutual Fund scheme page",
+      "url": "https://www.hdfcfund.com/explore/nfo/hdfc-bse-capital-markets-etf/direct"
+    },
+    {
+      "name": "Cafemutual",
+      "url": "https://cafemutual.com/news/nfo/38428-nfos-open-on-december-24"
+    },
+    {
+      "name": "SEBI circular, 15 Dec 2026",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797335074571.pdf"
+    },
+    {
+      "name": "AMFI",
+      "url": "https://amfiindia.com/investor-corner/knowledge-center/SEBI-categorization-of-mutual-fund-schemes.html"
+    },
+    {
+      "name": "Cafemutual",
+      "url": "https://cafemutual.com/news/press-news/39668-mutual-funds-reduce-cash-allocation-by-over-rs-27800-crore-in-2026-5-new-amcs-enter-industry"
+    }
+  ],
+  "technicals": {
+    "headline": "The NIFTY 50 closed above its 50-day and 200-day averages and below its 20-day average",
+    "as_of": "close, 28 Dec 2026",
+    "items": [
+      {
+        "index": "NIFTY 50",
+        "open": 25280.8,
+        "high": null,
+        "low": null,
+        "close": 25390.65,
+        "prev_close": 25280.4,
+        "change_pct": 0.44,
+        "sma20": 25731.74,
+        "sma50": 24846.97,
+        "sma200": 24022.39,
+        "sessions": 244,
+        "pe": null,
+        "source": {
+          "name": "Market-close report",
+          "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-28-2026-max-healthcare-institute-and-dr-reddy-s-gain-while-tata-consumer-drops-over-1"
+        }
+      },
+      {
+        "index": "Nifty Bank",
+        "open": null,
+        "high": null,
+        "low": null,
+        "close": 63391.75,
+        "prev_close": 62977.1,
+        "change_pct": 0.66,
+        "sma20": 63774.69,
+        "sma50": 60614.7,
+        "sma200": 57137.11,
+        "sessions": 244,
+        "pe": null,
+        "source": {
+          "name": "Market-close report",
+          "url": "https://www.marketcalls.in/futures-and-options/post-market-report-28-december-2026.html"
+        }
+      }
+    ],
+    "vix": null,
+    "trend": {
+      "index": "NIFTY 50",
+      "points": [
+        {
+          "date": "2026-11-26",
+          "close": 25884.5
+        },
+        {
+          "date": "2026-11-27",
+          "close": 25607.2
+        },
+        {
+          "date": "2026-11-30",
+          "close": 26150.55
+        },
+        {
+          "date": "2026-12-01",
+          "close": 25893.25
+        },
+        {
+          "date": "2026-12-02",
+          "close": 25670.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 25648.5
+        },
+        {
+          "date": "2026-12-04",
+          "close": 25698.9
+        },
+        {
+          "date": "2026-12-07",
+          "close": 25921.2
+        },
+        {
+          "date": "2026-12-08",
+          "close": 25935.35
+        },
+        {
+          "date": "2026-12-09",
+          "close": 25963.35
+        },
+        {
+          "date": "2026-12-10",
+          "close": 25719.45
+        },
+        {
+          "date": "2026-12-11",
+          "close": 25921.8
+        },
+        {
+          "date": "2026-12-14",
+          "close": 25931.5
+        },
+        {
+          "date": "2026-12-15",
+          "close": 25900.6
+        },
+        {
+          "date": "2026-12-16",
+          "close": 25666.7
+        },
+        {
+          "date": "2026-12-17",
+          "close": 25660.25
+        },
+        {
+          "date": "2026-12-18",
+          "close": 25728.55
+        },
+        {
+          "date": "2026-12-21",
+          "close": 25562.55
+        },
+        {
+          "date": "2026-12-22",
+          "close": 25465.2
+        },
+        {
+          "date": "2026-12-23",
+          "close": 25526.0
+        },
+        {
+          "date": "2026-12-24",
+          "close": 25280.4
+        },
+        {
+          "date": "2026-12-28",
+          "close": 25390.65
+        }
+      ],
+      "source": {
+        "name": "NSE daily index files",
+        "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-28-2026-max-healthcare-institute-and-dr-reddy-s-gain-while-tata-consumer-drops-over-1"
+      }
+    },
+    "sources_label": "NSE daily index files; market-close reports for 28 Dec",
+    "note": "Levels from NSE's daily index files; the 28 Dec levels are from market-close reports until NSE publishes its file. Averages are simple averages of the last 20, 50 and 200 closes, calculated by Kubeerra. These describe where prices have been; they are not a forecast, a signal or a recommendation."
+  }
+}
