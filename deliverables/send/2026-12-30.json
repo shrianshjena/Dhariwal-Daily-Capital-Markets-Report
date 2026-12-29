@@ -1,0 +1,25 @@
+{
+  "edition_date": "2026-12-30",
+  "edition_id": "2026-12-30",
+  "edition": "Morning edition",
+  "label": "Client edition 038",
+  "india_as_of": "Close, Tue 29 Dec 2026",
+  "subject": "Kubeerra Market Brief · Wed 30 Dec: NIFTY 50 falls 0.46% on expiry day as PSU banks weigh; crude near $91",
+  "pdf_name": "kubeerra-market-brief-2026-12-30.pdf",
+  "files": {
+    "body_html": "deliverables/send/2026-12-30/body.html",
+    "body_txt": "deliverables/send/2026-12-30/body.txt",
+    "logo_png": "deliverables/send/2026-12-30/logo.png",
+    "pdf": "deliverables/pdf/kubeerra-market-brief-2026-12-30.pdf"
+  },
+  "sha256": {
+    "body_html": "7cd6dafc97c086d3303c0eceadf6aee701e1fb88bb84133a49b3c8fb84594a5d",
+    "body_txt": "d9d9e8e3b5ea7f449619cdfc022958a421c330ddcdb5fe47b144507e4b919f4a",
+    "logo_png": "7a6a078f58691a93379e1f7025fa5fc6416c415a149fbbc0dc044f78b4b5042b",
+    "pdf": "095e28ede872d9a7d1252c96a43fe4d23592cf696a00aa3dd0d52fbd97481765"
+  },
+  "ready": true,
+  "not_ready_reason": "",
+  "staged_at": "2026-12-29T20:20:22+05:30",
+  "send_at": "2026-12-30T07:00:00+05:30"
+}

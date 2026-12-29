@@ -37,5 +37,6 @@
   {"id": "L-036", "date": "2026-12-23", "title": "Why most shares can fall when the NIFTY 50 falls only a little", "issue": "issues/2026-12-23.json", "topics": ["market breadth", "index weights", "small caps", "riskometer"]},
   {"id": "L-037", "date": "2026-12-24", "title": "What an exit load is, and where to find it", "issue": "issues/2026-12-24.json", "topics": ["exit load", "scheme information document", "costs", "redemption"]},
   {"id": "L-038", "date": "2026-12-28", "title": "Why industry assets can rise in a month when money flows out", "issue": "issues/2026-12-28.json", "topics": ["assets under management", "net flows", "mark-to-market", "AMFI data"]},
-  {"id": "L-039", "date": "2026-12-29", "title": "How a weaker rupee reaches prices and portfolios", "issue": "issues/2026-12-29.json", "topics": ["rupee", "exchange rate", "foreign flows", "gold prices"]}
+  {"id": "L-039", "date": "2026-12-29", "title": "How a weaker rupee reaches prices and portfolios", "issue": "issues/2026-12-29.json", "topics": ["rupee", "exchange rate", "foreign flows", "gold prices"]},
+  {"id": "L-040", "date": "2026-12-30", "title": "How a government bond auction works, and why debt fund investors watch it", "issue": "issues/2026-12-30.json", "topics": ["government securities", "bond auction", "yields", "debt funds"]}
 ]

@@ -75,3 +75,6 @@ date,session,gold_999_10g,silver_999_kg,source_url,note
 2026-12-24,AM,125720,147826,https://ibjarates.com/index.aspx,"read 24 Dec 2026 from ibjarates.com current rates (stored copy of 24 Dec, 1:23 PM IST; PM column blank; block undated, taken as 24 Dec AM since the history runs to 23 Dec)"
 2026-12-24,PM,125452,147800,https://ibjarates.com/index.aspx,"read 28 Dec 2026 from ibjarates.com history tables (stored copy of 28 Dec, 12:20 PM IST); gold PM also on Meltvalue"
 2026-12-28,AM,124728,146746,https://ibjarates.com/index.aspx,"read 28 Dec 2026 from ibjarates.com current rates (stored copy of 28 Dec, 12:20 PM IST; PM not yet shown; block undated, taken as 28 Dec AM since the history runs to 24 Dec)"
+2026-12-28,PM,124745,146864,https://ibjarates.com/index.aspx,"read 29 Dec 2026 from ibjarates.com PM history table (fetched about 8:05 PM IST)"
+2026-12-29,AM,125345,148850,https://ibjarates.com/index.aspx,"read 29 Dec 2026 from ibjarates.com current rates block (fetched about 8:05 PM IST; history runs to 28 Dec, so taken as 29 Dec)"
+2026-12-29,PM,124505,148028,https://ibjarates.com/index.aspx,"read 29 Dec 2026 from ibjarates.com current rates block, PM column (fetched about 8:05 PM IST)"

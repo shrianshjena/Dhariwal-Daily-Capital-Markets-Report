@@ -1,25 +1,25 @@
 {
-  "edition_date": "2026-12-29",
-  "edition_id": "2026-12-29",
+  "edition_date": "2026-12-30",
+  "edition_id": "2026-12-30",
   "edition": "Morning edition",
-  "label": "Client edition 037",
-  "india_as_of": "Close, Mon 28 Dec 2026",
-  "subject": "Kubeerra Market Brief · Tue 29 Dec: NIFTY 50 rises 0.44% as IT and banks gain; rupee ends 50 paise weaker",
-  "pdf_name": "kubeerra-market-brief-2026-12-29.pdf",
+  "label": "Client edition 038",
+  "india_as_of": "Close, Tue 29 Dec 2026",
+  "subject": "Kubeerra Market Brief · Wed 30 Dec: NIFTY 50 falls 0.46% on expiry day as PSU banks weigh; crude near $91",
+  "pdf_name": "kubeerra-market-brief-2026-12-30.pdf",
   "files": {
-    "body_html": "deliverables/send/2026-12-29/body.html",
-    "body_txt": "deliverables/send/2026-12-29/body.txt",
-    "logo_png": "deliverables/send/2026-12-29/logo.png",
-    "pdf": "deliverables/pdf/kubeerra-market-brief-2026-12-29.pdf"
+    "body_html": "deliverables/send/2026-12-30/body.html",
+    "body_txt": "deliverables/send/2026-12-30/body.txt",
+    "logo_png": "deliverables/send/2026-12-30/logo.png",
+    "pdf": "deliverables/pdf/kubeerra-market-brief-2026-12-30.pdf"
   },
   "sha256": {
-    "body_html": "149aadd4c8cb99760b6b17b567f129c35ae3a68db87ba9e6cc860dc76bcefc3e",
-    "body_txt": "e17095ad5a8fd5002bf1c1df8a79e4501027d5b00b85d6ee81f87e7c3661f6a8",
+    "body_html": "7cd6dafc97c086d3303c0eceadf6aee701e1fb88bb84133a49b3c8fb84594a5d",
+    "body_txt": "d9d9e8e3b5ea7f449619cdfc022958a421c330ddcdb5fe47b144507e4b919f4a",
     "logo_png": "7a6a078f58691a93379e1f7025fa5fc6416c415a149fbbc0dc044f78b4b5042b",
-    "pdf": "623984a66d243087a2810a14d91234b1ea9a18c7b8a9caca83a2d9f7a264c039"
+    "pdf": "095e28ede872d9a7d1252c96a43fe4d23592cf696a00aa3dd0d52fbd97481765"
   },
   "ready": true,
   "not_ready_reason": "",
-  "staged_at": "2026-12-28T20:15:14+05:30",
-  "send_at": "2026-12-29T07:00:00+05:30"
+  "staged_at": "2026-12-29T20:20:22+05:30",
+  "send_at": "2026-12-30T07:00:00+05:30"
 }

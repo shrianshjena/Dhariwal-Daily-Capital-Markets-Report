@@ -11,6 +11,7 @@
     page this agent has already fetched; an address written in the agent's prompt is refused
     (PROVENANCE_REQUIRED). Search first for the page, then open it from the results: two calls per
     page, so budget for it.
+  - From the main session's shell (29 Dec 2026), curl opens nsearchives.nseindia.com directly (the daily index file and the bhavcopy, sec_bhavdata_full_DDMMYYYY.csv), ibjarates.com, Upstox's and Trendlyne's FII/DII pages; gatherers without a shell report what they could not open and the main session fills it.
   - NSE daily index file: nsearchives.nseindia.com/content/indices/ind_close_all_DDMMYYYY.csv,
     published in the evening after the session; or NSE Indices' daily reports page
     (niftyindices.com/reports/daily-reports, found by searching "NSE Indices daily reports"),
