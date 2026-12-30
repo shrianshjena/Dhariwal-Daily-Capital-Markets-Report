@@ -1,25 +1,25 @@
 {
-  "edition_date": "2026-12-30",
-  "edition_id": "2026-12-30",
+  "edition_date": "2026-12-31",
+  "edition_id": "2026-12-31",
   "edition": "Morning edition",
-  "label": "Client edition 038",
-  "india_as_of": "Close, Tue 29 Dec 2026",
-  "subject": "Kubeerra Market Brief · Wed 30 Dec: NIFTY 50 falls 0.46% on expiry day as PSU banks weigh; crude near $91",
-  "pdf_name": "kubeerra-market-brief-2026-12-30.pdf",
+  "label": "Client edition 039",
+  "india_as_of": "Close, Wed 30 Dec 2026",
+  "subject": "Kubeerra Market Brief · Thu 31 Dec: NIFTY 50 falls 0.78% as early gains fade; Brent eases to about $87",
+  "pdf_name": "kubeerra-market-brief-2026-12-31.pdf",
   "files": {
-    "body_html": "deliverables/send/2026-12-30/body.html",
-    "body_txt": "deliverables/send/2026-12-30/body.txt",
-    "logo_png": "deliverables/send/2026-12-30/logo.png",
-    "pdf": "deliverables/pdf/kubeerra-market-brief-2026-12-30.pdf"
+    "body_html": "deliverables/send/2026-12-31/body.html",
+    "body_txt": "deliverables/send/2026-12-31/body.txt",
+    "logo_png": "deliverables/send/2026-12-31/logo.png",
+    "pdf": "deliverables/pdf/kubeerra-market-brief-2026-12-31.pdf"
   },
   "sha256": {
-    "body_html": "7cd6dafc97c086d3303c0eceadf6aee701e1fb88bb84133a49b3c8fb84594a5d",
-    "body_txt": "d9d9e8e3b5ea7f449619cdfc022958a421c330ddcdb5fe47b144507e4b919f4a",
+    "body_html": "6d9e4f4c59236bd84828f4782c6dbc836af54e6ec3e109c110d99cb35b700a0e",
+    "body_txt": "d98a6b4c6e56346d812bdcbb6e113a6f23b9b7b90b1f838f662423d89cc40c29",
     "logo_png": "7a6a078f58691a93379e1f7025fa5fc6416c415a149fbbc0dc044f78b4b5042b",
-    "pdf": "095e28ede872d9a7d1252c96a43fe4d23592cf696a00aa3dd0d52fbd97481765"
+    "pdf": "c5c242879092a50cb980fad1ac0e64426c9569ec51dd0bf8db3e44f7669de50b"
   },
   "ready": true,
   "not_ready_reason": "",
-  "staged_at": "2026-12-29T20:20:22+05:30",
-  "send_at": "2026-12-30T07:00:00+05:30"
+  "staged_at": "2026-12-30T20:15:58+05:30",
+  "send_at": "2026-12-31T07:00:00+05:30"
 }

@@ -1224,3 +1224,8 @@ date,index,open,high,low,close,points_change,change_pct,pe,pb,div_yield,source_u
 2026-12-29,NIFTY BANK,63490.3,63522.9,62541.5,62849.75,-542,-0.86,13.89,1.89,1,https://nsearchives.nseindia.com/content/indices/ind_close_all_29122026.csv
 2026-12-29,NIFTY MIDCAP 100,60988.1,61146.3,60650.4,60947.5,-133.85,-0.22,27.37,3.88,0.89,https://nsearchives.nseindia.com/content/indices/ind_close_all_29122026.csv
 2026-12-29,NIFTY SMALLCAP 100,19680.5,19791.5,19606.4,19640.45,-27.25,-0.14,35,3.83,0.62,https://nsearchives.nseindia.com/content/indices/ind_close_all_29122026.csv
+2026-12-30,INDIA VIX,13.0975,13.6975,12.535,13.39,0.29,2.21,,,,https://nsearchives.nseindia.com/content/indices/ind_close_all_30122026.csv
+2026-12-30,NIFTY 50,25322.3,25496.3,25027.25,25078.65,-196.2,-0.78,20.43,3.08,1.36,https://nsearchives.nseindia.com/content/indices/ind_close_all_30122026.csv
+2026-12-30,NIFTY BANK,63037.95,63366.25,62397.25,62653.45,-196.3,-0.31,13.85,1.89,1,https://nsearchives.nseindia.com/content/indices/ind_close_all_30122026.csv
+2026-12-30,NIFTY MIDCAP 100,60842.1,61222.55,60158.4,60416.95,-530.55,-0.87,27.13,3.85,0.9,https://nsearchives.nseindia.com/content/indices/ind_close_all_30122026.csv
+2026-12-30,NIFTY SMALLCAP 100,19642.25,19741.35,19203.5,19259.55,-380.9,-1.94,34.33,3.75,0.63,https://nsearchives.nseindia.com/content/indices/ind_close_all_30122026.csv

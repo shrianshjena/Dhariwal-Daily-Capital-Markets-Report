@@ -78,3 +78,5 @@ date,session,gold_999_10g,silver_999_kg,source_url,note
 2026-12-28,PM,124745,146864,https://ibjarates.com/index.aspx,"read 29 Dec 2026 from ibjarates.com PM history table (fetched about 8:05 PM IST)"
 2026-12-29,AM,125345,148850,https://ibjarates.com/index.aspx,"read 29 Dec 2026 from ibjarates.com current rates block (fetched about 8:05 PM IST; history runs to 28 Dec, so taken as 29 Dec)"
 2026-12-29,PM,124505,148028,https://ibjarates.com/index.aspx,"read 29 Dec 2026 from ibjarates.com current rates block, PM column (fetched about 8:05 PM IST)"
+2026-12-30,AM,123766,145860,https://ibjarates.com/index.aspx,"read 30 Dec 2026 from ibjarates.com current rates block, AM column (fetched about 8:05 PM IST; history runs to 29 Dec, so taken as 30 Dec)"
+2026-12-30,PM,122846,144230,https://ibjarates.com/index.aspx,"read 30 Dec 2026 from ibjarates.com current rates block, PM column (fetched about 8:05 PM IST)"
