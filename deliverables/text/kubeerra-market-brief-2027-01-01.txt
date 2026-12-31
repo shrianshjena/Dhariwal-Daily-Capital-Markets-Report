@@ -1,0 +1,328 @@
+KUBEERRA MARKET BRIEF · MORNING EDITION
+Friday 1 January 2027
+India: Close, Thu 31 Dec 2026 · Global: Closes, Asia and Europe Thu 31 Dec, US Wed 30 Dec
+
+AT A GLANCE
+NIFTY 50                   25,309.90  ▲ +0.92%
+Sensex                     82,249.19  ▲ +0.86%
+NIFTY Midcap 100           60,870.75  ▲ +0.75%
+NIFTY Smallcap 100         19,322.55  ▲ +0.33%
+Gold 24K · ₹/10 g          ₹1,23,272  ▲ +0.35%
+USD/INR                        93.45  ▲ Rupee +0.28%
+- The NIFTY 50 rose 0.92% to 25,309.90 and the Sensex 0.86% to 82,249.19 on Thursday, the last session of 2026; the Nifty Bank rose 0.49%, the NIFTY Midcap 100 0.75% and the Smallcap 100 0.33% (NSE; Business Standard).
+- Nifty Metal rose 2.15% after a US tariff on refined copper imports lifted copper prices, Capital Markets 2.03% and Realty 1.98%, while Pharma fell 1.05%. On NSE, 2,420 shares rose and 1,231 fell (NSE; Angel One).
+- Brent crude rose about 6% to $89.31 a barrel (March contract) on reports that the US was weighing new strikes on Iran, and the rupee ended 26 paise stronger at a provisional 93.45 a dollar (Kotak Neo news; PTI).
+- IBJA's gold 999 rate was ₹1,23,272 per 10 g on Thursday afternoon, ₹426 higher than Wednesday afternoon's, and silver rose ₹2,232 to ₹1,46,462 per kg (IBJA).
+- Foreign institutions bought a provisional net ₹1,492.62 crore on Thursday and domestic institutions ₹1,282.50 crore (Trendlyne); NSE is open on Fri 1 Jan, while US markets are closed.
+
+IN THIS ISSUE
+1. Markets: Market snapshot, Top gainers and losers, Technical snapshot, Sector scoreboard, Flows, rupee and bonds
+2. Market drivers: What is driving markets, How global markets reach India, Events and data ahead
+3. Global markets: The US session, World markets, Global events
+4. Gold and silver: Gold and silver prices
+5. Companies: Big movers, Corporate actions, IPO desk, More news
+6. Mutual funds: Mutual fund corner, Talk to us, Learn
+7. Calendar: Day ahead
+Important disclosures (at the end)
+
+============================================================
+PART 1 OF 7 · MARKETS
+Indian indices, the day's biggest movers, levels, sectors, flows and the rupee
+============================================================
+
+1.1 · MARKET SNAPSHOT
+The NIFTY 50 rose 0.92% to 25,309.90 on the last session of 2026, led by metal, capital market and realty shares
+NIFTY 50               25,309.90    +231.25   +0.92%
+BSE Sensex             82,249.19    +702.77   +0.86%
+Nifty Bank             62,959.55    +306.10   +0.49%
+NIFTY Midcap 100       60,870.75    +453.80   +0.75%
+NIFTY Smallcap 100     19,322.55     +63.00   +0.33%
+Breadth on the NSE: 2,420 advanced, 1,231 declined.
+Data as of Close, Thu 31 Dec 2026. Sources: NSE, Business Standard
+
+1.2 · TOP GAINERS AND LOSERS
+NIFTY 50, Close, Thu 31 Dec 2026. Ranked by change on the day; not a recommendation.
+Gainers:
+- BSE: +4.64% (₹4,149.90), Nifty Capital Markets rose 2.03% (NSE)
+- Bajaj Auto: +4.23% (₹10,840.00), Nifty Auto rose 1.46% (NSE)
+- Hindalco Industries: +3.87% (₹908.95), Metal shares rose after the US tariff on refined copper imports (Angel One)
+Losers:
+- UltraTech Cement: −3.38% (₹11,590.00), Nifty Cement fell 0.80% (NSE)
+- Sun Pharmaceutical: −3.18% (₹2,136.00), Business Today put the fall in pharma shares down to profit-taking
+- Grasim Industries: −1.76% (₹3,120.20)
+Sources: NSE, Angel One, Liquide
+
+1.3 · TECHNICAL SNAPSHOT
+The NIFTY 50 closed above its 50-day and 200-day averages and below its 20-day average
+NIFTY 50 on 31 Dec 2026: opened 25,113.45, low 25,045.10, high 25,309.90, closed 25,309.90.
+NIFTY 50: close 25,309.90; 20-day average 25,629.22 (close −1.25%); 50-day average 24,979.59 (close +1.32%); 200-day average 24,037.00 (close +5.30%).
+Nifty Bank: close 62,959.55; 20-day average 63,560.79 (close −0.95%); 50-day average 61,041.11 (close +3.14%); 200-day average 57,225.66 (close +10.02%).
+India VIX closed at 13.37 (−0.17%).
+NIFTY 50 over the last 22 closes (1 Dec to 31 Dec): lowest 25,078.65, highest 25,963.35, latest 25,309.90.
+Levels from NSE's daily index files. Averages are simple averages of the last 20, 50 and 200 closes, calculated by Kubeerra. These describe where prices have been; they are not a forecast, a signal or a recommendation.
+Source: NSE daily index files
+
+1.4 · SECTOR SCOREBOARD
+Nifty Metal rose 2.15%, Capital Markets 2.03% and Realty 1.98%, while Pharma fell 1.05% and Cement 0.80%
+Strongest: Nifty Metal +2.15%; Nifty Capital Markets +2.03%; Nifty Realty +1.98%; Nifty MNC +1.49%
+Weakest: Nifty Pharma −1.05%; Nifty Cement −0.80%; Nifty Healthcare −0.57%; Nifty Consumer Durables −0.46%
+Change on the day, Close, Thu 31 Dec 2026. Source: NSE
+
+1.5 · FLOWS, RUPEE AND BONDS
+Foreign institutions were provisional net buyers of ₹1,492.62 crore on Thursday and domestic institutions of ₹1,282.50 crore; the rupee ended 26 paise stronger at a provisional 93.45
+FII net (provisional): +₹1,493 cr. Net buyers in the cash market on Thursday (provisional, Trendlyne), after net selling of ₹369.08 crore on Wed 30 Dec (Trendlyne; PTI). Source: Trendlyne, PTI via Deccan Herald
+DII net (provisional): +₹1,282 cr. Net buyers on Thursday (provisional, Trendlyne), after net buying of ₹2,479.38 crore on Wed 30 Dec (Trendlyne). Source: Trendlyne
+USD/INR: ₹93.45. Thursday's provisional close, 26 paise stronger than Wednesday's 93.71, after trading between 93.43 and 93.91; the rupee fell 3.90% in 2026, its ninth annual fall (PTI). Forex traders cited RBI intervention for the recovery (PTI). Source: PTI via DT Next, PTI via The Pioneer, Reuters via Business Recorder
+10-year G-Sec yield: 7.30%. 7.30% on Thursday, about 2 basis points higher than Wednesday, based on interbank quotes (Trading Economics). Source: Trading Economics
+Brent crude: $89.31 (▲ +5.92%). March contract, up 5.92% on Thursday (Kotak Neo news); Trading Economics put Brent about 6% higher near $89.5. The February contract, a different contract that expired on Thursday, had settled at $87.03 on Wed 30 Dec (Reuters). Reuters linked the rise to a report that the US was weighing new strikes on Iran. Source: Kotak Neo news, Trading Economics, Reuters via The Korea Times, Reuters via Sabq
+
+============================================================
+PART 2 OF 7 · MARKET DRIVERS
+Crude and other local factors, how global markets reach India, and the events and data ahead
+============================================================
+
+2.1 · WHAT IS DRIVING MARKETS
+Market reports linked Thursday's rise to metal shares after a US copper tariff and to buying after two lower sessions, while crude rose about 6%
+- Copper tariff lifted metal shares: Nifty Metal rose 2.15% (NSE). Business Today reported that Polycab India, Hindustan Copper, KEI Industries and RR Kabel rose after the US set a 15% tariff on refined copper imports from 1 Jan 2027, rising to 30% a year later, which lifted copper prices. Commodity prices reach metal and cable makers' realisations and the sector indices. (Business Today, NSE, Angel One)
+- Gains after two lower sessions: The NIFTY 50 rose 231.25 points after falling on Tuesday and Wednesday (NSE). Liquide attributed the rise to value buying, the RBI's Financial Stability Report on bank health and a firmer rupee. Both the NIFTY 50 and the Sensex ended 2026 more than 3% lower (Kotak Neo news). (Liquide, NSE, Kotak Neo news)
+- Crude rose about 6%: Brent's March contract rose 5.92% to $89.31 a barrel (Kotak Neo news). Reuters linked the rise to a New York Times report that the US was weighing new strikes on Iran. Crude reaches India through the import bill, the rupee and fuel inflation. (Kotak Neo news, Reuters via Sabq, Trading Economics)
+- Rupee firmer, institutions bought: The rupee ended 26 paise stronger at a provisional 93.45 (PTI); forex traders cited RBI intervention (PTI). Foreign institutions bought a provisional net ₹1,492.62 crore and domestic institutions ₹1,282.50 crore (Trendlyne). Flows reach index levels and the rupee. (PTI via DT Next, Trendlyne)
+- Fiscal deficit at 63.2% of the target: The Centre's fiscal deficit for April to November 2026 was ₹10.71 lakh crore, 63.2% of the 2026-27 Budget Estimate, against 62.3% a year earlier (CGA data via ANI and IANS). The 10-year G-Sec yield was 7.30% (Trading Economics), and ₹36,000 crore of government bonds go to auction on Fri 1 Jan (DSIJ). Government borrowing reaches bond yields and debt fund prices. (ANI via The Tribune, IANS via Free Press Journal, Trading Economics, DSIJ)
+
+2.2 · HOW GLOBAL MARKETS REACH INDIA
+- US shares fell on Wednesday: The S&P 500 fell 0.84%, the Dow Jones 0.98% and the Nasdaq Composite 0.83% on Wednesday, led by technology shares (AP). US markets are closed on Fri 1 Jan, so there is no US session before Friday's Indian open. The US session reaches India through foreign investors' risk appetite. (AP via La Nacion)
+- Asia mixed on Thursday: The Shanghai Composite rose 0.8% and the Hang Seng 0.2%, while Australia's S&P/ASX 200 fell 0.9%; Japan and South Korea were closed (AP). Asian moves reach India through regional fund flows. (AP via KSAT, RTHK)
+- US yields and the dollar higher: The US 10-year Treasury yield rose to 5.18% on Thursday and the dollar index rose above 107 (Trading Economics), after the Fed's latest minutes showed almost all policymakers considered further rate rises appropriate in 2027 (Trading Economics; AP). A stronger dollar reaches India through the rupee and foreign portfolio flows. (Trading Economics, AP via KSAT)
+
+2.3 · EVENTS AND DATA AHEAD
+- Fri 1 Jan: Bond auction; GST data; US markets closed. NSE is open (not on its 2027 holiday list), while US and Japanese markets are closed (AP). ₹36,000 crore of government bonds go to auction (DSIJ), India Macro Indicators lists GST collections at 5:00 PM IST, and IRCTC has a dividend record date (Business Today). (DSIJ, AP via KSAT, India Macro Indicators, Business Today)
+- Mon 4 Jan: Listings, PMI and a board meeting. Oswal Cables and Shriram Food Industry are due to list (Upstox News). India Macro Indicators lists the HSBC India manufacturing PMI at 10:30 AM IST, and Patanjali Foods' board meets on revised buyback terms (Angel One). (Upstox News, India Macro Indicators, Angel One)
+- Tue 5 Jan: US factory survey. Investrade lists the US ISM manufacturing index and job openings data at 8:30 PM IST. (Investrade)
+- Wed 6 Jan: India services PMI. India Macro Indicators lists the HSBC India services PMI at 10:30 AM IST. (India Macro Indicators)
+- Thu 7 Jan: First advance estimates of GDP. MoSPI's calendar lists the first advance estimates of GDP for 2026-27 on 7 Jan. (MoSPI)
+- Fri 8 Jan: US jobs report. Investrade lists the US December jobs report at 7:00 PM IST. US jobs data reach India through US yields and the dollar. (Investrade)
+Expectations are those of the named sources, not of Kubeerra, which makes no forecast.
+
+============================================================
+PART 3 OF 7 · GLOBAL MARKETS
+The US session, world indices, rates and global events
+============================================================
+
+3.1 · THE US SESSION
+US shares fell on Wednesday, led by technology shares, and on Thursday Shanghai rose 0.8% while Australia fell 0.9%
+- The session: The S&P 500 fell 61.96 points (0.84%) to 7,331.44 on Wednesday, the Dow Jones 493.43 points (0.98%) to 49,962.51 and the Nasdaq Composite 206.51 points (0.83%) to 24,729.82 (AP). (AP via La Nacion)
+- Technology shares led: AP reported that selling was widespread and led by technology shares, with Nvidia down 2.5% and Alphabet 1.2%, in light year-end volume; the S&P 500 was on course for a fourth monthly fall. (AP via La Nacion)
+- Fed minutes: Minutes of the Fed's December meeting, released on Wednesday, showed that nearly all policymakers believed further rate increases would be warranted in 2027, AP reported, which reinforced expectations of a rise as soon as January. (AP via KSAT)
+- Yields and the dollar: Trading Economics put the US 10-year yield at 5.18% on Thursday, up 10 basis points, and the dollar index above 107, a 22-month high; it said markets priced an 85% chance of a quarter-point Fed rise in January. (Trading Economics)
+
+3.2 · WORLD MARKETS
+US · S&P 500                    7,331.44   −0.84%  (Close, 30 Dec)
+US · Nasdaq Composite          24,729.82   −0.83%  (Close, 30 Dec)
+US · Dow Jones                 49,962.51   −0.98%  (Close, 30 Dec)
+Europe · FTSE 100              10,950.35    0.00%  (Close, 31 Dec (half day))
+Europe · CAC 40                 8,363.06   −0.50%  (31 Dec, latest reading)
+Asia · Hang Seng               22,773.48   +0.20%  (Close, 31 Dec (half day))
+Asia · Shanghai Composite       3,610.97   +0.80%  (Close, 31 Dec)
+Asia · S&P/ASX 200              8,994.50   −0.90%  (Close, 31 Dec (half day))
+Rates · US 10-year yield           5.18%  
+Rates · Dollar index              106.99  
+Rates · Yen per dollar            162.55  
+US closes are for Wed 30 Dec; US markets are closed on Fri 1 Jan. Japan and South Korea were closed on Thursday, Germany's market was shut all day and Hong Kong, Sydney and London closed early (AP). European and Asian figures are as AP reported them on Thursday; the FTSE 100 percentage is shown as AP described it, virtually unchanged.
+Sources: AP via La Nacion, AP via KSAT, Trading Economics, PTI via Deccan Herald
+
+3.3 · GLOBAL EVENTS
+- US copper tariff: The US set a 15% tariff on refined copper imports from 1 Jan 2027, doubling to 30% from the start of 2028, and copper futures rose sharply (AP; Business Today). Copper prices reach Indian metal, cable and appliance makers. (AP via KSAT, Business Today)
+- Iran strike reports: Brent rose more than 5% on Thursday after a New York Times report, cited by Reuters, that President Trump was weighing new strikes on Iran. Supply risks reach India through crude prices and the rupee. (Reuters via Sabq)
+- Fed minutes published: Minutes of the Fed's December meeting showed nearly all policymakers believed further rate rises would be warranted in 2027 (AP). US rates reach India through the dollar and foreign flows. (AP via KSAT)
+- New Year holidays: US, Japanese and other markets are closed on Fri 1 Jan, and Tokyo reopens on Mon 4 Jan (AP). Thinner trading abroad can reach regional flows. (AP via KSAT)
+
+============================================================
+PART 4 OF 7 · GOLD AND SILVER
+IBJA rates in rupees, international prices and what moved them
+============================================================
+
+4.1 · GOLD AND SILVER PRICES
+IBJA's gold 999 rate was ₹1,23,272 per 10 g on Thursday afternoon, ₹426 higher than Wednesday's, and silver rose ₹2,232 to ₹1,46,462 per kg
+Gold 999 (₹ per 10 g): ₹1,23,272 (+0.35% from ₹1,22,846 on 30 Dec 2026 PM). IBJA PM rate, 31 Dec 2026.
+Silver 999 (₹ per kg): ₹1,46,462 (+1.55% from ₹1,44,230 on 30 Dec 2026 PM). IBJA PM rate, 31 Dec 2026.
+Gold: $3,529 (▼ −0.40%). Spot gold at $3,528.97 an ounce on Wednesday afternoon in New York, down 0.4% (The Nation). A dollar price, not the IBJA rate. Source: The Nation (Thailand)
+Silver: $41 (▼ −1.30%). Spot silver at $40.61 an ounce on Wednesday, down 1.3% (The Nation). Source: The Nation (Thailand)
+- IBJA's morning rates on Thursday were ₹1,23,791 for gold and ₹1,47,008 for silver, so both ended the day a little below their morning rates. IBJA's rates exclude GST and making charges. (IBJA)
+- The Nation reported that gold was down more than 18% for 2026, its weakest year since 2013, as the Fed's minutes pointed to further rate rises and the dollar index held near a 22-month high. ING's Ewa Manthey expects a gradual recovery in 2027 without a return to record highs, The Nation reported. (The Nation (Thailand))
+- A firmer rupee lowers the rupee price of imported gold and silver: the rupee ended at a provisional 93.45 a dollar on Thursday, 26 paise stronger (PTI). (PTI via DT Next)
+IBJA rates are reference rates without GST and making charges. Expectations, where given, are those of the named sources. Source: IBJA
+
+============================================================
+PART 5 OF 7 · COMPANIES
+Results, big single-day moves, corporate actions, IPOs and other news
+============================================================
+
+5.1 · BIG MOVERS
+- Cupid: −32.15%. A second day of falls, after a 23.00% fall on Wednesday, following the stock's inclusion in NSE's futures and options segment; Upstox News reported a two-session fall of 44.6% during Thursday's trade (NSE; Upstox News). (Upstox News, NSE)
+- Patanjali Foods: +11.18%. The shares rose after falling 23.08% on Wednesday (NSE); the reports reviewed gave no reason for Thursday's move. The company halted its ₹965 crore buyback on 18 Dec to revisit the terms, and its board meets on 4 Jan to consider revised terms (Angel One). (NSE, Angel One)
+- Polycab India: +8.16%. Cable makers rose after the US set a tariff on refined copper imports, which lifted copper prices, Business Today reported. (Business Today, NSE)
+Reported moves and reasons; not a recommendation.
+
+5.2 · CORPORATE ACTIONS
+IRCTC has a dividend record date on Fri 1 Jan, and Patanjali Foods' board meets on revised buyback terms on Mon 4 Jan
+- Fri 1 Jan (record date): IRCTC, Interim dividend of ₹6 a share (300% of the ₹2 face value). Source: Business Today
+- Mon 4 Jan (board meeting): Patanjali Foods, Board meeting to consider revised terms for its ₹965 crore buyback, which it halted on 18 Dec to revisit the terms. Source: Angel One
+Reported dates only; not a recommendation.
+
+5.3 · IPO DESK
+The Transline Technologies, Oswal Cables and Shriram Food Industry IPOs closed with final subscriptions of 5.89 to 12.51 times; Oswal Cables and Shriram Food Industry are due to list on Mon 4 Jan
+
+Transline Technologies (Closed)
+Open 28 to 30 Dec; price band ₹252 to ₹265 a share; ₹429.07 crore, all an offer for sale
+Subscribed 12.20 times overall at close (NSE data via Upstox News); non-institutional investors 36.42 times, retail 7.86 times, qualified institutions 1.64 times (Upstox News)
+Allotment was due on 31 Dec; shares to list on BSE and NSE (Angel One)
+Source: Upstox News, Angel One
+
+Oswal Cables (Closed)
+Open 28 to 30 Dec; price band ₹100 to ₹106 a share; ₹435 crore: a ₹300 crore fresh issue and a ₹135 crore offer for sale (Angel One)
+Subscribed 5.89 times overall at close (non-institutional investors 14.01 times, retail 4.89 times, qualified institutions 1.44 times), as reported by Upstox News
+Listing on NSE and BSE due 4 Jan
+Source: Upstox News, Angel One
+
+Shriram Food Industry (Closed)
+Open 28 to 30 Dec; price band ₹52 to ₹57 a share; ₹150.43 crore (fresh issue ₹120.79 crore, offer for sale ₹29.64 crore)
+Subscribed 12.51 times overall at close (non-institutional investors 24.68 times, qualified institutions 23.03 times, retail 7.34 times), as reported by Upstox News
+Listing on NSE and BSE due 4 Jan
+Source: Upstox News, Angel One
+Facts only. Kubeerra does not give views on IPO applications.
+
+5.4 · MORE NEWS
+
+[Economy · Market-wide] The fiscal deficit reached 63.2% of the year's target by November
+The Centre's fiscal deficit for April to November 2026 was ₹10.71 lakh crore, 63.2% of the Budget Estimate, against 62.3% a year earlier. Capital expenditure was ₹7.54 lakh crore, 61.8% of the target, and net tax revenue ₹15.06 lakh crore, 52.5% (CGA data via ANI).
+Why it matters: The size of the deficit sets how much the government borrows, which reaches bond yields, debt fund prices and borrowing costs.
+Source: ANI via The Tribune, IANS via Free Press Journal
+
+[Markets · Market-wide] The NIFTY 50 and Sensex ended 2026 lower for the year
+Both benchmarks ended 2026 down more than 3% despite Thursday's gain (Kotak Neo news), and the rupee fell 3.90% over the year, its ninth annual fall (PTI). Reuters reported that Indian bonds had their weakest year in four.
+Why it matters: A year of lower index levels, a weaker rupee and higher yields shows how equity, debt and currency moves can coincide.
+Source: Kotak Neo news, PTI via DT Next, Reuters via Business Recorder
+
+============================================================
+PART 6 OF 7 · MUTUAL FUNDS
+Industry data, new fund offers, rule changes, a lesson and how to reach us
+============================================================
+
+6.1 · MUTUAL FUND CORNER
+In November, equity funds took a net ₹6,929 crore, down from ₹32,994 crore in October, while silver and gold ETFs took ₹18,355 crore together and industry assets rose to ₹88.89 lakh crore
+Industry data, November 2026 (AMFI data released 10 Dec):
+- SIP contributions: ₹31,965 cr. Against ₹32,160 crore in October, from 9.99 crore contributing accounts; SIP assets stood at ₹19.47 lakh crore, about 21.9% of industry assets (AMFI)
+- Debt fund net flows: −₹28,667 cr. Net outflows in November, after net inflows of ₹1,13,438 crore in October: overnight funds had net outflows of ₹30,599 crore and money market funds of ₹17,234 crore, while liquid funds took ₹23,945 crore (Fintechbiznews; AMFI)
+- Equity fund net inflows: ₹6,929 cr (▼ −79.00%). Down from ₹32,994 crore in October (AMFI)
+- Industry assets: ₹88.89 lakh cr (▲ +6.60%). Net assets at 30 Nov, up 6.6% on the month; AMFI said mark-to-market gains outweighed net outflows of ₹4,179 crore across all funds
+Source: AMFI, Fintechbiznews, Cafemutual, Upstox News
+
+Category trends:
+- Small cap funds took a net ₹5,258 crore in November, mid cap ₹3,801 crore and flexi cap ₹3,122 crore, while large cap funds had net outflows of ₹3,521 crore (AMFI). (AMFI)
+- Debt funds had net outflows of ₹28,667 crore: overnight funds ₹30,599 crore and money market funds ₹17,234 crore, while liquid funds took ₹23,945 crore (Fintechbiznews). (Fintechbiznews)
+- Hybrid funds took a net ₹2,783 crore, with arbitrage funds at ₹5,845 crore, while balanced advantage funds had net outflows of ₹1,837 crore and equity savings funds of ₹817 crore (Fintechbiznews). (Fintechbiznews)
+- Silver ETFs took a net ₹9,278 crore and gold ETFs ₹9,077 crore, ₹18,355 crore together (AMFI). (AMFI)
+- Index funds had net outflows of ₹1,801 crore and equity ETFs of ₹825 crore; all ETFs together took ₹16,486 crore (Fintechbiznews). (Fintechbiznews)
+- There were 49.62 lakh new SIP registrations in November (Fintechbiznews), and SIP assets were ₹19.47 lakh crore (AMFI). (Fintechbiznews)
+- Folios rose by 17.87 lakh to 28.96 crore, and AMFI's note counts 18 new schemes that raised about ₹3,089 crore in the month (AMFI). (AMFI)
+
+Know your categories, Arbitrage Fund: Under SEBI's scheme categorisation, an arbitrage fund is a hybrid scheme that follows an arbitrage strategy, with at least 65% in equity and equity-related instruments (AMFI). It typically buys a share in the cash market and sells it in the futures market at the same time, so its exposure to share price moves is largely offset. Its returns depend on the price gap between the two markets, which can narrow, and on the debt and money market holdings it keeps; each scheme's riskometer level is in its fund house's documents. In November, arbitrage funds took a net ₹5,845 crore (AMFI data via Cafemutual). (AMFI, Cafemutual)
+
+Fund house news:
+- Industry, 25 Dec: The number of fund houses rose from 49 in December 2025 to 54 in November 2026 with the entry of AlphaGrep, Ask, Carnelian, Choice and Monarch Networth Mutual Funds, Angel One reported, citing an ETMutualFunds analysis; two had launched no schemes by November. (Angel One)
+
+New fund offers:
+- HDFC BSE Capital Markets ETF: ETF tracking the BSE Capital Markets Index (TRI), 24 Dec to 4 Jan (closes on 4 Jan). Riskometer: Very High. (HDFC Mutual Fund scheme page)
+Facts only, not a recommendation; each scheme's risks and terms are in its scheme information document (https://www.kubeerra.com/kim-sid-sai).
+
+Rule changes for investors:
+- SEBI, Circular of 15 Dec 2026, in force from that date: Fund houses no longer publish individual employees' names and pay. Within a month of each financial year end they publish combined figures on their websites, including the total pay of the CEO, CIO and COO, the total pay of the ten highest-paid employees and the ratio of the CEO's pay to median pay. A unitholder can ask for the combined pay of the fund managers of schemes they hold (SEBI). (SEBI circular, 15 Dec 2026)
+- SEBI, Unit-based mandates by 31 Jan 2027; amount-based by 30 Apr 2027: Investors who hold mutual fund units in demat form can set standing instructions for systematic withdrawal (SWP) and systematic transfer (STP) plans, rolling out in stages: mandates for a set number of units by 31 Jan 2027 and for a set amount by 30 Apr 2027 (Upstox News). (Upstox News)
+Read more: scheme information document (https://www.kubeerra.com/kim-sid-sai)
+
+6.2 · TALK TO US
+Questions about how mutual funds work?
+The Kubeerra team can explain how a scheme or category works, what it costs and the risks it carries, from the fund house's own documents. Dhariwal Securities is an AMFI-registered Mutual Fund Distributor, not a SEBI-registered Investment Adviser. You can also take the risk profile questionnaire on our website to see how much risk you are comfortable with.
+Kubeerra risk profile: https://www.kubeerra.com/tools/risk-profile
+Kubeerra mutual fund services: https://www.kubeerra.com/services/mutual-funds
+Phone +91 73042 11122 · dhariwal.securities@kubeerra.com
+
+6.3 · LEARN
+L-042: What the fiscal deficit is, and why bond and debt fund investors watch it
+The fiscal deficit is the gap between what the central government spends and what it receives in a year, other than borrowing; the government borrows to fill it, mostly by selling bonds. Data released on 31 Dec put the deficit for April to November 2026 at ₹10.71 lakh crore, 63.2% of the full-year Budget Estimate (CGA data via ANI).
+More borrowing means more bonds for investors to buy, which is one of the things that can influence yields; on Fri 1 Jan the government auctions ₹36,000 crore of bonds (DSIJ). When yields rise, the prices of bonds already held fall, which reaches the net asset values of debt funds, more so for funds holding longer-dated bonds. A debt scheme's documents describe its duration and its riskometer level.
+Read more: Kubeerra guide: Understanding risk (https://www.kubeerra.com/blogs/understanding-risk-know-your-risk-profile)
+Sources: ANI via The Tribune, DSIJ
+
+============================================================
+PART 7 OF 7 · CALENDAR
+Results, data releases, listings and holidays in the days ahead
+============================================================
+
+7.1 · DAY AHEAD
+Coming up: Friday 1 Jan to Wednesday 27 Jan
+Fri 1 Jan       A normal trading day on NSE; IRCTC dividend record date; ₹36,000 crore government bond auction (7.06% GS 2041 and 7.43% GS 2076), settling on 4 Jan; GST collections, 5:00 PM IST; US and Japanese markets closed for New Year's Day. (DSIJ, Business Today, India Macro Indicators)
+Mon 4 Jan       Oswal Cables and Shriram Food Industry due to list; HSBC India manufacturing PMI, 10:30 AM IST; Patanjali Foods board meeting on its buyback; Tokyo reopens. (Upstox News, India Macro Indicators, Angel One)
+Tue 5 Jan       US ISM manufacturing index and job openings, 8:30 PM IST (Investrade). (Investrade)
+Wed 6 Jan       HSBC India services PMI, 10:30 AM IST (India Macro Indicators); US ADP private payrolls, 6:45 PM IST (Investrade). (India Macro Indicators, Investrade)
+Thu 7 Jan       First advance estimates of GDP for 2026-27 (MoSPI); US ISM services index, 8:30 PM IST (Investrade). (MoSPI, Investrade)
+Fri 8 Jan       US December jobs report, 7:00 PM IST (Investrade). (Investrade)
+Tue 12 Jan      TCS board meeting on December-quarter results; December consumer price inflation, 4:00 PM IST. (Marketcalls, India Macro Indicators)
+Wed 27 Jan      Next Federal Reserve policy decision (Federal Reserve schedule, 26 to 27 Jan); the January monthly derivatives expiry is on 25 Jan (Marketcalls). (Federal Reserve, Marketcalls)
+
+============================================================
+IMPORTANT DISCLOSURES
+Dhariwal Securities Private Limited · AMFI-registered Mutual Fund Distributor · ARN-369716 · EUIN E708284
+============================================================
+
+ABOUT THIS PUBLICATION
+The Kubeerra Market Brief is published by Dhariwal Securities Private Limited (Dhariwal Securities), which offers mutual fund distribution services under the brand Kubeerra. It is provided free of charge, for general market information and investor education only.
+The Brief is not investment advice, a research report or a research recommendation, and it is not an offer or a solicitation to buy, sell or hold any particular security, mutual fund scheme or other financial product. Dhariwal Securities makes no forecast, recommendation or guarantee in it; any forecast or expectation it reports belongs to the source named. It does not take into account the objectives, financial situation or needs of any reader.
+
+REGISTRATION AND CAPACITY
+Dhariwal Securities is an AMFI-registered Mutual Fund Distributor (ARN-369716; EUIN E708284). It is not a SEBI-registered Investment Adviser, Research Analyst or Portfolio Manager: it holds no registration under the SEBI (Investment Advisers) Regulations, 2013, the SEBI (Research Analysts) Regulations, 2014 or the SEBI (Portfolio Managers) Regulations, 2020. Its services are distribution only; it does not provide investment advisory, research or portfolio management services, and nothing in the Brief should be read as such. AMFI registration and the ARN do not mean that AMFI or SEBI endorses Dhariwal Securities or the Brief, and they do not assure any return.
+Receiving the Brief does not by itself create an advisory, fiduciary or client relationship with Dhariwal Securities, and it does not change the terms of any existing one.
+
+SOURCES AND ACCURACY
+Figures and news are compiled from public sources believed to be reliable, such as the stock exchanges, NSE Indices, AMFI, SEBI, the RBI, IBJA, company filings and the news organisations named in each section. Dhariwal Securities has not independently verified all of this information and makes no representation or warranty, express or implied, as to its accuracy, completeness or timeliness.
+Figures are as of the dates stated and can change. Provisional data, such as foreign and domestic institutional flows, is marked as provisional and may be revised. Dhariwal Securities has no obligation to update the Brief. Times are IST unless stated.
+
+HOW TO READ THE DATA
+Moving averages and other technical figures are calculated from published closing values. They describe where prices have been and are not signals, forecasts or recommendations.
+Statements about scheduled events and expectations are attributed to the institutions, polls or analysts that published them. They are not the views or forecasts of Dhariwal Securities.
+Gold and silver rates are IBJA reference rates, without GST and making charges, shown for information only; they are not dealing prices.
+
+COMPANIES AND SCHEMES MENTIONED
+Companies, securities, indices and mutual fund schemes appear only as reported facts, for example the day's largest gainers and losers, quarterly results or open new fund offers. A mention is not a recommendation, an endorsement or a rating, and no opinion is given on their prospects.
+Dhariwal Securities, its directors and its employees may hold, buy or sell investments in the securities or mutual fund schemes mentioned. Dhariwal Securities distributes schemes of many fund houses and may receive commission on investments in schemes or categories mentioned in the Brief; commission rates differ across schemes and fund houses, as set out in the commission disclosures on kubeerra.com.
+Riskometer levels are taken from each fund house's own documents as of the date stated and may change. Read the scheme information document, key information memorandum and statement of additional information before investing.
+
+RISKS
+Investments in the securities markets and in mutual funds are subject to market risks, including the possible loss of the amount invested. Past performance may or may not be sustained in future and is not a guarantee of future results. There is no assurance or guarantee of returns. Any return shown as an illustration is hypothetical and is not a promise or a forecast.
+
+COMMISSIONS AND DIRECT PLANS
+Dhariwal Securities receives commission from asset management companies on mutual fund investments made through it, as set out in the commission disclosures on kubeerra.com. Investors can also invest directly with fund houses through direct plans, which carry lower expense ratios because no distribution commission is paid.
+
+YOUR DECISIONS
+Make investment decisions on the basis of your own objectives, financial situation and tolerance for risk, after reading the offer documents. Where appropriate, consult a SEBI-registered Investment Adviser and a tax or legal professional before investing.
+
+LIMITATION OF LIABILITY
+To the fullest extent permitted by law, Dhariwal Securities, its directors, employees and associates accept no liability for any loss or damage of any kind, whether direct, indirect or consequential, arising from the use of, or reliance on, the Brief or any information in it.
+
+NAMES, MARKS AND SHARING
+Index names and trademarks belong to their owners, including NSE Indices Limited for the NIFTY indices and BSE Limited for the Sensex; their use does not imply endorsement. The Brief is intended for residents of India. It is not directed to, or intended for use by, any person in a jurisdiction where its distribution or use would be unlawful. It may be forwarded only in full, with these disclosures; the WhatsApp message and card are separate short versions, each with its own disclaimer.
+
+QUESTIONS AND COMPLAINTS
+Write to dhariwal.securities@kubeerra.com or to our Grievance Redressal Officer on +91 77383 03185 (also on WhatsApp), or follow the grievance redressal process on kubeerra.com. Complaints about a scheme may also be raised with the fund house concerned and, where those platforms allow, on SEBI's SCORES platform or the SMART ODR portal.
+
+Mutual Fund investments are subject to market risks, read all scheme related documents carefully.
+
+Phone +91 73042 11122 · WhatsApp +91 77383 03185 · dhariwal.securities@kubeerra.com
+Monday to Saturday, 10:30 AM to 6:00 PM
+21st Floor 2105, B Wing, Rudraksh Enclave, Tata Power GIC Staff Quarters, Press Enclave 63, Magathane, Borivali East, Mumbai 400066
+Disclaimer: https://www.kubeerra.com/disclaimer
+Commission disclosures: https://www.kubeerra.com/commission-disclosures
+Risk factors: https://www.kubeerra.com/risk-factors
+Investor charter: https://www.kubeerra.com/investor-charter
+Grievance redressal: https://www.kubeerra.com/grievance-redressal
+To stop receiving this brief, reply with “Unsubscribe” or write to dhariwal.securities@kubeerra.com.

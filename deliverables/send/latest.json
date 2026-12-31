@@ -1,25 +1,25 @@
 {
-  "edition_date": "2026-12-31",
-  "edition_id": "2026-12-31",
+  "edition_date": "2027-01-01",
+  "edition_id": "2027-01-01",
   "edition": "Morning edition",
-  "label": "Client edition 039",
-  "india_as_of": "Close, Wed 30 Dec 2026",
-  "subject": "Kubeerra Market Brief · Thu 31 Dec: NIFTY 50 falls 0.78% as early gains fade; Brent eases to about $87",
-  "pdf_name": "kubeerra-market-brief-2026-12-31.pdf",
+  "label": "Client edition 040",
+  "india_as_of": "Close, Thu 31 Dec 2026",
+  "subject": "Kubeerra Market Brief · Fri 1 Jan: NIFTY 50 rises 0.92% on the year's last session as metals lead; Brent up about 6%",
+  "pdf_name": "kubeerra-market-brief-2027-01-01.pdf",
   "files": {
-    "body_html": "deliverables/send/2026-12-31/body.html",
-    "body_txt": "deliverables/send/2026-12-31/body.txt",
-    "logo_png": "deliverables/send/2026-12-31/logo.png",
-    "pdf": "deliverables/pdf/kubeerra-market-brief-2026-12-31.pdf"
+    "body_html": "deliverables/send/2027-01-01/body.html",
+    "body_txt": "deliverables/send/2027-01-01/body.txt",
+    "logo_png": "deliverables/send/2027-01-01/logo.png",
+    "pdf": "deliverables/pdf/kubeerra-market-brief-2027-01-01.pdf"
   },
   "sha256": {
-    "body_html": "6d9e4f4c59236bd84828f4782c6dbc836af54e6ec3e109c110d99cb35b700a0e",
-    "body_txt": "d98a6b4c6e56346d812bdcbb6e113a6f23b9b7b90b1f838f662423d89cc40c29",
+    "body_html": "d996f781908c619529b2f57c4b31310f56a8f577c3889967c393fbeebc3a631e",
+    "body_txt": "569aac39a55414609a40ea49554d9923e65a12b152521f7cd5a2cbf6cf3819b7",
     "logo_png": "7a6a078f58691a93379e1f7025fa5fc6416c415a149fbbc0dc044f78b4b5042b",
-    "pdf": "c5c242879092a50cb980fad1ac0e64426c9569ec51dd0bf8db3e44f7669de50b"
+    "pdf": "532d9fad00086c98a377e1f550e3b0bbe047b4f7f07a360435fd20f61897e25e"
   },
   "ready": true,
   "not_ready_reason": "",
-  "staged_at": "2026-12-30T20:15:58+05:30",
-  "send_at": "2026-12-31T07:00:00+05:30"
+  "staged_at": "2026-12-31T20:15:07+05:30",
+  "send_at": "2027-01-01T07:00:00+05:30"
 }

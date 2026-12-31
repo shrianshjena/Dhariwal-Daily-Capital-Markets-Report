@@ -39,5 +39,6 @@
   {"id": "L-038", "date": "2026-12-28", "title": "Why industry assets can rise in a month when money flows out", "issue": "issues/2026-12-28.json", "topics": ["assets under management", "net flows", "mark-to-market", "AMFI data"]},
   {"id": "L-039", "date": "2026-12-29", "title": "How a weaker rupee reaches prices and portfolios", "issue": "issues/2026-12-29.json", "topics": ["rupee", "exchange rate", "foreign flows", "gold prices"]},
   {"id": "L-040", "date": "2026-12-30", "title": "How a government bond auction works, and why debt fund investors watch it", "issue": "issues/2026-12-30.json", "topics": ["government securities", "bond auction", "yields", "debt funds"]},
-  {"id": "L-041", "date": "2026-12-31", "title": "What an open offer is, and what it means for funds that own the shares", "issue": "issues/2026-12-31.json", "topics": ["open offer", "takeover rules", "index funds", "corporate actions"]}
+  {"id": "L-041", "date": "2026-12-31", "title": "What an open offer is, and what it means for funds that own the shares", "issue": "issues/2026-12-31.json", "topics": ["open offer", "takeover rules", "index funds", "corporate actions"]},
+  {"id": "L-042", "date": "2027-01-01", "title": "What the fiscal deficit is, and why bond and debt fund investors watch it", "issue": "issues/2027-01-01.json", "topics": ["fiscal deficit", "government borrowing", "bond yields", "debt funds"]}
 ]
