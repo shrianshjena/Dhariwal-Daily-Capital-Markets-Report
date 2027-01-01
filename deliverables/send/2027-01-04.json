@@ -1,0 +1,25 @@
+{
+  "edition_date": "2027-01-04",
+  "edition_id": "2027-01-04",
+  "edition": "Morning edition",
+  "label": "Client edition 041",
+  "india_as_of": "Close, Fri 1 Jan 2027",
+  "subject": "Kubeerra Market Brief · Mon 4 Jan: NIFTY 50 edges 0.14% lower on 2027's first session as crude tops $90",
+  "pdf_name": "kubeerra-market-brief-2027-01-04.pdf",
+  "files": {
+    "body_html": "deliverables/send/2027-01-04/body.html",
+    "body_txt": "deliverables/send/2027-01-04/body.txt",
+    "logo_png": "deliverables/send/2027-01-04/logo.png",
+    "pdf": "deliverables/pdf/kubeerra-market-brief-2027-01-04.pdf"
+  },
+  "sha256": {
+    "body_html": "fa10d53f979965018e7697d1a763bc9d7771e5df456ab885c4661d004f2e638a",
+    "body_txt": "b3238aa3102a65ffeeee6c0bb80ee2b61f65bbcb4a278b1bcaf9e3cc639d9d56",
+    "logo_png": "7a6a078f58691a93379e1f7025fa5fc6416c415a149fbbc0dc044f78b4b5042b",
+    "pdf": "965fd515f6537202c12d982eb17dfaa24af3eaa06b31fc2f6838a913bc4fa84f"
+  },
+  "ready": true,
+  "not_ready_reason": "",
+  "staged_at": "2027-01-01T20:16:57+05:30",
+  "send_at": "2027-01-04T07:00:00+05:30"
+}
